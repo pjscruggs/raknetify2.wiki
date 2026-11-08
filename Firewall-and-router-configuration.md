@@ -4,7 +4,29 @@ For players on the same local network, use the server's local address and allow 
 
 ## Choose the destination and port
 
-For a direct server connection, send UDP traffic to the Minecraft server. For Velocity or BungeeCord, send it to the proxy's listening port and keep backend access restricted to the proxy.
+### Direct server
+
+Send public UDP traffic to the machine running the Minecraft server with Raknetify2. The destination port is that server's RakNet UDP listener. Allow that port in the server machine's host firewall. Keep its existing TCP route for ordinary Minecraft connections.
+
+For example, if Raknetify2 listens on UDP `25570`, forward the public UDP port to the server's local address on port `25570`. The server's TCP port can stay at `25565`. See [direct-server listener settings](https://github.com/pjscruggs/raknetify2/wiki/Installation#a-separate-udp-listener-port) to choose a different UDP port.
+
+### Velocity or BungeeCord
+
+Send public UDP traffic to the machine running Velocity or BungeeCord with the Raknetify2 proxy plugin. Use the proxy's RakNet UDP listener as the forwarding destination. Keep the proxy's existing public TCP route for ordinary Minecraft connections.
+
+The proxy connects to backend Minecraft servers over TCP. Adding Raknetify2 to the proxy does not require opening backend gameplay UDP ports to players.
+
+| Connection | Access to allow |
+| --- | --- |
+| Players to the proxy | Public UDP to the RakNet listener, plus the existing public TCP listener |
+| Proxy to backend servers | Backend Minecraft TCP ports, reachable only from the intended proxy hosts |
+| Players directly to backend gameplay ports | Keep blocked, including through IPv6 |
+
+When the proxy and backends run directly on a dedicated machine you control, backend listeners can use loopback addresses with the proxy configured to reach them there. Across machines, restrict backend TCP access to the proxy hosts using a firewall or an isolated private network. Containers and managed hosts need equivalent restrictions for their network layout. See [Velocity's backend security guide](https://docs.papermc.io/velocity/security/) and [BungeeCord's firewall guide](https://www.spigotmc.org/wiki/firewall-guide/).
+
+Player forwarding and firewall restrictions work together. Direct backend access can bypass the proxy's login checks. For plugin installation, forwarding settings, and UDP port overrides, follow [Velocity and BungeeCord](https://github.com/pjscruggs/raknetify2/wiki/Velocity-and-BungeeCord).
+
+### Public and local port numbers
 
 The public port and the listener's port can differ when a router translates between them:
 
@@ -14,8 +36,6 @@ The public port and the listener's port can differ when a router translates betw
 | Router forwarding rule's external port | Public UDP port |
 | Router forwarding rule's internal port | RakNet listener's UDP port |
 | Host firewall's local port | RakNet listener's UDP port |
-
-See the [UDP listener settings by platform](https://github.com/pjscruggs/raknetify2/wiki/Installation#a-separate-udp-listener-port) if you need to change the port on the receiving machine.
 
 ## IPv4 port forwarding
 
@@ -48,7 +68,7 @@ If IPv4 forwarding changes the port number, make sure the port players enter als
 
 The provider or tunnel must support UDP on the public endpoint you give players. Check its port allocations and network firewall rules as well as the server's own firewall.
 
-If an additional UDP proxy forwards client addresses using PROXY protocol v2, follow the [UDP proxy guide](https://github.com/pjscruggs/raknetify2/wiki/UDP-proxies) and restrict backend access to the trusted proxy.
+If an additional UDP proxy forwards client addresses using PROXY protocol v2, follow [UDP forwarding and PROXY protocol](https://github.com/pjscruggs/raknetify2/wiki/UDP-forwarding-and-PROXY-protocol) and restrict access to the receiving UDP listener to the trusted proxy.
 
 ## Check the connection
 

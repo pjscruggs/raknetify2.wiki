@@ -12,9 +12,10 @@ Raknetify2 is an independently maintained fork of [Raknetify](https://github.com
 
 ## Server guides
 
+- [Velocity and BungeeCord](https://github.com/pjscruggs/raknetify2/wiki/Velocity-and-BungeeCord)
 - [Firewall and router configuration](https://github.com/pjscruggs/raknetify2/wiki/Firewall-and-router-configuration)
 - [Automatic transfers](https://github.com/pjscruggs/raknetify2/wiki/Automatic-transfers)
-- [UDP proxies and forwarded client addresses](https://github.com/pjscruggs/raknetify2/wiki/UDP-proxies)
+- [UDP forwarding and PROXY protocol](https://github.com/pjscruggs/raknetify2/wiki/UDP-forwarding-and-PROXY-protocol)
 - [Sharing a UDP port with Simple Voice Chat](https://github.com/pjscruggs/raknetify2/wiki/Simple-Voice-Chat)
 - [Troubleshooting and bug reports](https://github.com/pjscruggs/raknetify2/wiki/Troubleshooting)
 

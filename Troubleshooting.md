@@ -14,7 +14,7 @@ A successful TCP connection confirms only the TCP route. Follow [Firewall and ro
 
 Check for another process using the UDP port. Query, Geyser, and other UDP services need their own ports. Simple Voice Chat can use the [shared-port integration](https://github.com/pjscruggs/raknetify2/wiki/Simple-Voice-Chat).
 
-You can choose another local UDP port using the [listener settings for your platform](https://github.com/pjscruggs/raknetify2/wiki/Installation#a-separate-udp-listener-port). Check the version requirement for the Spigot/Paper setting. Changing only a router's public port leaves the local socket conflict in place.
+You can choose another local UDP port using the [direct-server listener settings](https://github.com/pjscruggs/raknetify2/wiki/Installation#a-separate-udp-listener-port) or the [Velocity and BungeeCord settings](https://github.com/pjscruggs/raknetify2/wiki/Velocity-and-BungeeCord). Check the version requirement for the Spigot/Paper setting. Changing only a router's public port leaves the local socket conflict in place.
 
 ## Joining works but transfers fail
 

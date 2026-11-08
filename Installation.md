@@ -27,20 +27,16 @@ Installing the client mod alone does not add RakNet support to a remote server. 
 
 ## Velocity and BungeeCord
 
-Install the proxy plugin and the client mod. Allow inbound UDP on the proxy's listening port, then connect using the proxy address with the `raknet;` prefix.
-
-Backend servers can keep their existing Minecraft transport. They do not need Raknetify2 for this setup. Preserve the proxy's authentication and forwarding configuration, and keep backend access restricted to the proxy.
+Install the matching proxy plugin and the client mod. Follow [Velocity and BungeeCord](https://github.com/pjscruggs/raknetify2/wiki/Velocity-and-BungeeCord) for listener settings, backend forwarding, access restrictions, and the address players should use.
 
 ## A separate UDP listener port
 
-Set the appropriate Java argument for the platform accepting RakNet connections:
+For a direct Minecraft server, set the appropriate Java argument below. Proxy operators should use the [Velocity and BungeeCord listener settings](https://github.com/pjscruggs/raknetify2/wiki/Velocity-and-BungeeCord).
 
 | Platform | Java argument | Accepted ports |
 | --- | --- | --- |
 | Fabric, Forge, or NeoForge server | `-Draknetify.fabric.portOverride=25570` | `1` through `65534` |
 | Spigot or Paper server | `-Draknetify.spigot.portOverride=25570` | `1` through `65535` |
-| Velocity proxy | `-Draknetify.velocity.portOverride=25570` | `1` through `65534` |
-| BungeeCord proxy | `-Draknetify.bungee.portOverride=25570` | `1` through `65534` |
 
 Forge and NeoForge use the shared listener code, so their property name also contains `fabric`. Replace `25570` with the desired UDP port.
 
