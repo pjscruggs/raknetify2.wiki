@@ -44,9 +44,9 @@ Set the appropriate Java argument for the platform accepting RakNet connections:
 
 Forge and NeoForge use the shared listener code, so their property name also contains `fabric`. Replace `25570` with the desired UDP port.
 
-The Spigot/Paper setting is currently unreleased. Published builds through `0.1.0-beta.1.427` use the TCP listener's port number for UDP.
+The Spigot/Paper setting requires [0.1.0-beta.1.431](https://github.com/pjscruggs/raknetify2/releases/tag/v0.1.0-beta.1.431) or later.
 
-Place it before `-jar` in the Java command, or in your host's JVM arguments field. Restart the server and allow UDP on the chosen listener port. If the public port is also `25570`, connect with `raknet;play.example.com:25570`. If a router translates the port, use its public port in the client address. The TCP port stays at its existing value.
+Add the argument before `-jar` in the Java command, or in your host's JVM arguments field. Restart the server and allow UDP on the chosen listener port. If the public port is also `25570`, connect with `raknet;play.example.com:25570`. If a router translates the port, use its public port in the client address. The TCP port stays at its existing value.
 
 On Spigot/Paper, the UDP listener keeps the Minecraft TCP listener's local bind address. An invalid override or occupied UDP port prevents RakNet from starting. Check the startup log for the bound UDP address and port. Remove the argument and restart to return to the TCP listener's port number.
 
