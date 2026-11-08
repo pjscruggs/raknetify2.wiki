@@ -1,5 +1,3 @@
-# Troubleshooting
-
 ## TCP works but RakNet times out
 
 Check these in order:

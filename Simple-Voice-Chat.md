@@ -1,5 +1,3 @@
-# Simple Voice Chat
-
 Raknetify2 can share its server UDP listener with Simple Voice Chat on Fabric, Forge, NeoForge, Spigot, and Paper.
 
 Install Simple Voice Chat on the server and on each client that wants voice chat. Follow its [server setup guide](https://modrepo.de/minecraft/voicechat/wiki/server_setup) for the rest of its configuration.

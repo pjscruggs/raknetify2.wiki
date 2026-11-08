@@ -1,5 +1,3 @@
-# Compatibility
-
 Check compatibility for the particular release you download. The development branch can contain support that has not appeared in a release yet.
 
 ## Minecraft and Java versions

@@ -1,5 +1,3 @@
-# Mod integration
-
 Raknetify2 lets mods declare which Minecraft traffic must remain ordered with their custom payloads. Use this when handling a payload requires an entity, chunk, inventory, or other state established by earlier packets.
 
 ## Ordering groups

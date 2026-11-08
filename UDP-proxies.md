@@ -1,5 +1,3 @@
-# UDP proxies
-
 A UDP proxy can forward RakNet traffic and preserve the original client address using PROXY protocol v2. Enable this feature when an upstream UDP proxy sends those headers to your listener. Ordinary router port forwarding does not require it.
 
 On the server or Minecraft proxy receiving the forwarded UDP traffic, create `config/raknetify2-proxy-protocol.json`:

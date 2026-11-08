@@ -1,5 +1,3 @@
-# Installation
-
 Download a release from [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases). Check the Minecraft version and loader requirements for that release before installing.
 
 | Where you are installing | File | Folder |
