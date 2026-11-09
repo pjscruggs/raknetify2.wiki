@@ -3,6 +3,7 @@
 - [Velocity and BungeeCord](https://github.com/pjscruggs/raknetify2/wiki/Velocity-and-BungeeCord)
 - [Firewall and router configuration](https://github.com/pjscruggs/raknetify2/wiki/Firewall-and-router-configuration)
 - [Compatibility](https://github.com/pjscruggs/raknetify2/wiki/Compatibility)
+- [Ordered mode](https://github.com/pjscruggs/raknetify2/wiki/Ordered-mode)
 - [Automatic transfers](https://github.com/pjscruggs/raknetify2/wiki/Automatic-transfers)
 - [UDP forwarding and PROXY protocol](https://github.com/pjscruggs/raknetify2/wiki/UDP-forwarding-and-PROXY-protocol)
 - [Simple Voice Chat](https://github.com/pjscruggs/raknetify2/wiki/Simple-Voice-Chat)
