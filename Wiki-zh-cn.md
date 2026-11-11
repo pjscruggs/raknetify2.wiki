@@ -127,7 +127,7 @@
 
 ### 版本不兼容！
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [报告漏洞](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Raknetify2 是 [Raknetify](https://github.com/RelativityMC/raknetify) 的一个�
 - [下载](https://github.com/pjscruggs/raknetify2/releases)
 - [源代码](https://github.com/pjscruggs/raknetify2)
 - [问题跟踪](https://github.com/pjscruggs/raknetify2/issues)
-- [构建与兼容性检查](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [其他模组 · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2 使用 [MIT 许可证](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE)，并保留原有的版权声明。其网络实现基于 Raknetify 和 [netty-raknet](https://github.com/RelativityMC/netty-raknet)。
 
@@ -441,9 +441,7 @@ TCP 连接成功只能说明 TCP 路由正常。如果 RakNet 超时，请按[�
 
 ### Minecraft 与 Java 版本
 
-如果使用 Fabric，请从 JAR 所在的同一发行版下载 `compatibility.json`。先在 `gameVersions` 中找到你的 Minecraft 版本，再查看 `runtimes` 中对应条目的 `depends` 要求。该 JSON 文件仅供查阅，无需放入 `mods` 文件夹。
-
-如果使用 Forge、NeoForge 或 Spigot/Paper，请查看下载文件及其发布页面声明的版本要求。某个加载器支持某版本，不表示其他加载器也支持。
+[Minecraft 与 Java 版本 · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 Raknetify2 声明的是它所需的最低 Java 版本。Minecraft 或加载器可能要求更高的版本。请选择能同时满足三方要求的 Java 版本。
 
@@ -459,7 +457,7 @@ Raknetify2 承载 Minecraft 现有的游戏协议。不同 Minecraft 版本之�
 
 ### 其他模组
 
-[构建工作流](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml)会针对 Polymer、Krypton、PacketFixer 和 Fast IP Ping 运行兼容性检查。结果适用于工作流实际选择的版本和组合。排查某一组合时，请查看对应发行版的构建结果。
+[其他模组 · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 如果大型整合包出错，请按[故障排查指南](#rk-troubleshooting)操作，报告中附上完整的模组版本信息。
 

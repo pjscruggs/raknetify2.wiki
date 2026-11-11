@@ -127,7 +127,7 @@ Saala / Velocity / BungeeCord
 
 ### ¡Bersioon ujekua!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [Tjangí juatjajin](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Chùjni kè nchechjian mod nchaú na sinchegunda na [API íxin chìànu pakeete]
 - [Xrakuajinxín](https://github.com/pjscruggs/raknetify2/releases)
 - [Koodigo kè nchechjianxín](https://github.com/pjscruggs/raknetify2)
 - [Repoorte juatjajin](https://github.com/pjscruggs/raknetify2/issues)
-- [Juanchechjian kù juathjengayaxin](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [Kajee mod · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2 chúnda [liseensia MIT](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) kù thenchjiꞌan juathekin íxin chùjni kè kuínchechjian saꞌú. Thí rueꞌen daato kuthexiꞌin kuníxin Raknetify kù [netty-raknet](https://github.com/RelativityMC/netty-raknet).
 
@@ -441,9 +441,7 @@ Tsjeꞌé kexeꞌe nchaú sincheꞌe xra kuníxin bersioon kè xrakuajinxín. Ng
 
 ### Bersioon Minecraft kù Java
 
-Íxin Fabric, xrakuajinxín `compatibility.json` ngaìn xrajeꞌu bersioon ínchin JAR. Tsjeꞌé bersioon Minecraft ngaìn `gameVersions`. Tsjeꞌé thí dànchia ngaxiꞌin `depends` íxin juathentáxin kè dunda ngaìn `runtimes`. Archiibo JSON jíꞌì íxin rùtsjeꞌé. Dànchiaꞌa sàkèꞌè ngaìn karpeeta `mods`.
-
-Íxin Forge, NeoForge kù Spigot/Paper, tsjeꞌé kexeꞌe bersioon dunda ngaìn archiibo kù ngaìn thínuu xrakuajinxín. Ja jían ncheꞌe xra ngaìn naá thí thexiꞌin mod, mée tekinꞌa ja jían ncheꞌe xra ngaìn inaá.
+[Bersioon Minecraft kù Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 Bersioon Java kè dànchia Raknetify2 deꞌe chringu íchá nchiín. Minecraft o thí thexiꞌin mod nchaú sànchia inaá bersioon íchá narua. Dinchieꞌe naá bersioon Java kè jían ncheꞌe xra kuníxin kaín níi.
 
@@ -459,7 +457,7 @@ Raknetify2 rueꞌen daato kuníxin porotokoolo Minecraft kè újíi. Íxin sinch
 
 ### Kajee mod
 
-[Juanchechjian kù juathjengayaxin](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) thjengayaxin Polymer, Krypton, PacketFixer kù Fast IP Ping. Jeꞌu thjengayaxin bersioon kù thí jíi kaínxín kè binchieꞌe ngaìn juathjengayaxin. Ja jithjee kexeꞌe nchaú sincheꞌe xra kaínxín, tsjeꞌé thí betáxin íxin juathjengayaxin ngaìn bersioon mée.
+[Kajee mod · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Ja tjajin ngaìn naá modpack jié, tsjeꞌé [thjee juatjajin](#rk-troubleshooting). Thinkjun bersioon xethje íxin kaín mod ngaxiꞌin repoorte.
 

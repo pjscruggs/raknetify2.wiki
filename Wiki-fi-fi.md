@@ -127,7 +127,7 @@ Palvelin / Velocity / BungeeCord
 
 ### Yhteensopimaton versio!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [Ilmoita virheistä](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Mod-kehittäjät voivat käyttää [pakettijärjestysliittymää](#rk-mod-integr
 - [Lataukset](https://github.com/pjscruggs/raknetify2/releases)
 - [Lähdekoodi](https://github.com/pjscruggs/raknetify2)
 - [Ongelmien seuranta](https://github.com/pjscruggs/raknetify2/issues)
-- [Rakennus- ja yhteensopivuustarkistukset](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [Muut modit · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2 käyttää [MIT-lisenssi](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE):ta ja säilyttää alkuperäiset tekijänoikeusilmoitukset, ja sen verkkototeutus perustuu Raknetify:een ja [netty-raknet](https://github.com/RelativityMC/netty-raknet):ään.
 
@@ -441,9 +441,7 @@ Tarkista yhteensopivuus ladatulle tietylle julkaisulle. Kehitysalha voi sisält�
 
 ### Minecraft- ja Javakäytännöt
 
-Fabric:lle, lataa `compatibility.json` samasta julkaisusta kuin JAR. Tarkista Minecraft-versiosi `gameVersions`:ssä, ja tarkista sitten `depends`-vaatimukset kohdasta `runtimes`. Tämä JSON-tiedosto on viitedokumentti eikä sen tarvitse olla `mods`-kansiossa.
-
-Forge-, NeoForge- ja Spigot/Paper-versioiden osalta tarkista artefaktin ja sen latauslistan ilmoittamat versiovaatimukset. Yhden lataajan tuki ei luo tukea toiselle.
+[Minecraft- ja Javakäytännöt · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 Raknetify2:n ilmoittama Java-vaatimus on sen minimi. Minecraft tai lataaja saattaa vaatia uudemman ajonaikaympäristön. Valitse Java-versio, joka täyttää kaikki kolme vaatimusta.
 
@@ -459,7 +457,7 @@ Raknetify2 sisältää Minecraftin olemassa olevan peliprotokollan. Eri Minecraf
 
 ### Muut modit
 
-[Rakentaa työnkulku](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) sisältää yhteensopivuuden tarkistukset, jotka koskevat Polymer:ta, Krypton:a, PacketFixer:ää ja Fast IP Ping:tä. Nämä tarkistukset kattavat työnkulun valitsemat versiot ja yhdistelmät. Tarkista julkaisuun liittyvät rakennustulokset, kun tutkit tiettyä yhdistelmää.
+[Muut modit · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Jos isomman modipakin toiminnassa on virhe, seuraa [vianmääritysohjeistoa](#rk-troubleshooting). Sisällytä raporttiisi kaikki modien versiot.
 

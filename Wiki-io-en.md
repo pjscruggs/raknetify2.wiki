@@ -127,7 +127,7 @@ Servilo / Velocity / BungeeCord
 
 ### Versiono kekonciliebla!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [Raportar erori](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Autori di modi povas uzar la [interfaco por ordinar paketi](#rk-mod-integration)
 - [Deskargaji](https://github.com/pjscruggs/raknetify2/releases)
 - [Fontala kodexo](https://github.com/pjscruggs/raknetify2)
 - [Raporti pri erori](https://github.com/pjscruggs/raknetify2/issues)
-- [Konstruktado e testi di kunfuncionado](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [Altra modi · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2 uzas la [licenco MIT](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) e konservas la originala avizi pri autor-yuri. Lua retala parto bazesas sur Raknetify e [netty-raknet](https://github.com/RelativityMC/netty-raknet).
 
@@ -441,9 +441,7 @@ Kontrolez la kunfuncionado por la versiono quan vu deskargas. La developala bran
 
 ### Versioni di Minecraft e Java
 
-Por Fabric deskargez `compatibility.json` de la sama publikigo kam la JAR. Serchez vua Minecraft-versiono en `gameVersions`, pose lektez sub `runtimes` la postuli `depends` di la konvenanta enskribo. Ta JSON esas dokumento por konsultar. Vu ne bezonas pozar ol en `mods`.
-
-Por Forge, NeoForge e Spigot/Paper kontrolez la versioni postulata da la arkivo e da lua deskargo-pagino. Se un kargilo suportas versiono, to ne pruvas suportado da altra.
+[Versioni di Minecraft e Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 La Java-versiono deklarita da Raknetify2 esas minimumo. Minecraft o la kargilo povas postular plu nova exekutilo. Selektez Java-versiono qua satisfacas omna tri postuli.
 
@@ -459,7 +457,7 @@ Raknetify2 portas la ordinara ludala protokolo di Minecraft. Por konektar divers
 
 ### Altra modi
 
-La [konstrukto-procedo](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) testas kunfuncionado kun Polymer, Krypton, PacketFixer e Fast IP Ping. La testi kovras la versioni e kombini selektita por ta procedo. Por questiono pri specifa kombino kontrolez la rezultaji di la konstrukto di ta versiono.
+[Altra modi · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Por eroro en plu granda mod-paketo sequez la [guidilo pri rezolvo di problemi](#rk-troubleshooting). Inkluzez en la raporto la plena versioni di la modi.
 

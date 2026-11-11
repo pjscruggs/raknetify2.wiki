@@ -127,7 +127,7 @@ Serveri / Velocity / BungeeCord
 
 ### Version i papajtueshëm!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [Raporto defektet](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Autorët e mod mund të përdorin [Interfaqja e rregullimit të paketave](#rk-mo
 - [Shkarkimi](https://github.com/pjscruggs/raknetify2/releases)
 - [Kodi burimor](https://github.com/pjscruggs/raknetify2)
 - [Gjurmuesi i problemeve](https://github.com/pjscruggs/raknetify2/issues)
-- [Kontrollet e ndërtimit dhe të përputhshmërisë](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [Mods të tjerë · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2 përdor [Liçenca MIT](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) dhe ruan njoftimet origjinale të të drejtave të autorit. Zbatimi i saj i rrjetit bazohet në Raknetify dhe [netty-raknet](https://github.com/RelativityMC/netty-raknet).
 
@@ -441,9 +441,7 @@ Kontrollo përputhshmërinë për lëshimin e veçantë që po shkarkon. Dega e 
 
 ### Versionet Minecraft dhe Java
 
-Për Fabric, shkarko `compatibility.json` nga e njëjta lëshim si JAR. Kontrollo versionin tënd Minecraft në `gameVersions`, pastaj kontrollo hyrjen përkatëse nën `runtimes` për kërkesat e `depends`. Ky file JSON është një dokument referues dhe nuk ka nevojë të shkojë në kartelën `mods`.
-
-Për Forge, NeoForge dhe Spigot/Paper, kontrollo kërkesat e versionit të deklaruar nga artifakti dhe lista e shkarkimeve të tij. Mbështetja në një ngarkues nuk vendos mbështetjen në një tjetër.
+[Versionet Minecraft dhe Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 Kërkesa Java e deklaruar nga Raknetify2 është minimumi i saj. Minecraft ose ngarkuesi mund të kërkojë një runtime më të ri. Zgjidh një version Java që përmbush të treja.
 
@@ -459,7 +457,7 @@ Raknetify2 mban protokollin ekzistues të lojës Minecraft. Lidhja e versioneve 
 
 ### Mods të tjerë
 
-[ndërto rrjedhën e punës](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) përfshin kontrollet e përputhshmërisë që përfshijnë Polymer, Krypton, PacketFixer, dhe Fast IP Ping. Këto kontrolle mbulojnë versionet dhe kombinimet e zgjedhura nga rrjedha e punës. Kontrollo rezultatet e ndërtimit të një lëshimi kur heton një kombinim të veçantë.
+[Mods të tjerë · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Për një dështim në një modpack më të madh, ndjek [troubleshooting guide](#rk-troubleshooting). Përfshi versionet e plotë të mod në raportin tënd.
 

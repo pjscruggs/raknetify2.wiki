@@ -127,7 +127,7 @@ Olùpín / Velocity / BungeeCord
 
 ### Ẹya ti ko ni ibamu!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [Ri asise kan](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Àwọn àkọ́kọ́lú Módì lè lo [packet ordering interface](#rk-mo
 - [Àwọn ìṣàmúlò-ètò](https://github.com/pjscruggs/raknetify2/releases)
 - [Àkóónú ìṣàmúlò-ètò](https://github.com/pjscruggs/raknetify2)
 - [Àtòjọ-ẹ̀yàn ìṣàmúlò-ètò](https://github.com/pjscruggs/raknetify2/issues)
-- [Àwọn ìṣàmúlò-ètò ìṣàfarawé àwọn ìṣàyẹwo ìṣàfarawalẹ̀-ètò](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [Àwọn ìṣàmúlò-ètò mìíràn · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2 lo [Àwọn ìṣẹ̀dà MIT](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) ki o si tọju àwọn ìṣàmúlò-ètò ìṣàfarawé. Ìṣàfilọ́lẹ̀ nẹtiwọ́kì rẹ̀ dá lori Raknetify àti [netty-raknet](https://github.com/RelativityMC/netty-raknet).
 
@@ -441,9 +441,7 @@ Àtòjọ-ẹ̀yàn TCP tí o tí ìṣẹ̀dá ṣẹ̀dá ní pàto�
 
 ### Àwọn ìṣàmúlò-ètò Minecraft ati Java
 
-Fún Fabric, yọ `compatibility.json` kuro nínú àkóónú kan bí JAR. Wòye àwọn ìṣàmúlò-ètò Minecraft rẹ nínú `gameVersions`, ki o wòye àwọn àgbèwọlé tí a bá jẹ́ nínù `runtimes` fún àwọn àkóònú `depends` rẹ̀. Fáìlì JSON yìí ní àkọsílẹ̀ ìṣàfilọ́lẹ̀ àti àtí kò niló láti lọ nínú pàtó `mods`.
-
-Fún Forge, NeoForge, àti Spigot/Paper, ṣayẹwo àwọn ìṣàmúlò-ètò ìṣàmùlò-ètó tí a sọ̀kalẹ̀ láti inú àwọn àwọn àkóónú ààyè-iṣẹ́ àti àwọn àtòjọ-ẹ̀yàn rẹ̀. Àwọn ìrànwọ́ nínú àwọn ìṣámúlò-̀-ètò kan kò ní ìrànwọ̀ nínù àwọn ìṣànwólẹ̀ mìíràn.
+[Àwọn ìṣàmúlò-ètò Minecraft ati Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 Àwọn ìṣàmúlò-ètò Java tí Raknetify2 sọ̀rọ̀ ní pàtó àwọn ààtòjú àwọn àátòjú rẹ̀. Minecraft tàbí àtòjọ-ètò lè fẹ́ runtime tuntun. Yan ìṣàfarawe-ètò Java láti mú gbogbo àwọn àtòjọ àtòjọ náà lọ́wọ́lọ́wọ́
 
@@ -459,7 +457,7 @@ Raknetify2 ná ìṣàmúlò-ètò ere Minecraft tí a tì wa. Àtòj
 
 ### Àwọn ìṣàmúlò-ètò mìíràn
 
-[Ìṣàmúlò-ètò ìṣàfarawé](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) ní àwọn ìṣàmúlò-ètò ìṣàmùlò-ètó Polymer, Krypton, PacketFixer, àti Fast IP Ping. Àwọn ìṣàmàlò-ètà náà ní àwọn àkóónú àti àwọn ààtò tí a yàn láti inú ìṣàfarawe-ètò náà. Wá àwọn àwọn àwọn ìrísí-lẹ́tà tí a bà fi pamọ́ nígbà tí a ǹwá àwọn àtòjọ-ẹ̀yàn náà.
+[Àwọn ìṣàmúlò-ètò mìíràn · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Fún ìpàlẹ̀ nínú àwọn ààtò ìṣàmúlò-ètò tí o jú jú lọ, tẹle [Àwọn ààyè-iṣẹ́](#rk-troubleshooting). Fi àwọn ìṣàmùlò-ètó ìṣàmú-ẹ̀rì tí o tí wa nínú ìtàn rẹ̀.
 

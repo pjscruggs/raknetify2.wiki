@@ -127,7 +127,7 @@ Minecraft கிளையன்ட்கள் மற்றும் சேவ�
 
 ### ஒவ்வாத பதிப்பு!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [பிழைகள் புகாரளிக்கவும்](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Raknetify2, [Raknetify](https://github.com/RelativityMC/raknetify)-இன் ச
 - [டவுன்லோடுகள்](https://github.com/pjscruggs/raknetify2/releases)
 - [அசல் கோட்](https://github.com/pjscruggs/raknetify2)
 - [பிரச்சனை கண்காணிப்பு அமைப்பு](https://github.com/pjscruggs/raknetify2/issues)
-- [கட்டுமானம் மற்றும் இணக்கத்தைச் சோதித்தல்](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [மற்ற மோட்கள் · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2, [MIT உரிமியால்](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) வழங்கப்படுகிறது. அதன் அசல் காப்புரிமை அறிவிப்புகள் அப்படியே இருக்கின்றன. இதன் நெட்வொர்க் செயல்பாடு, Raknetify மற்றும் [netty-raknet](https://github.com/RelativityMC/netty-raknet) ஆகியவற்றின் அடிப்படையில் உருவாக்கப்படுகிறது.
 
@@ -441,9 +441,7 @@ UDP ப்ராக்ஸி, PROXY ப்ரோட்டோகால் v2-ஐ�
 
 ### Minecraft மற்றும் Java பதிப்புகள்
 
-Fabric-க்கு, JAR இன் அதே வெளியீட்டிலிருந்து `compatibility.json`-ஐ பதிவிறக்கவும். `gameVersions`-இல் உங்கள் Minecraft பதிப்பைச் சரிபார்க்கவும், பின்னர் அதன் `depends` தேவைகளுக்காக `runtimes`-இன் தொடர்புடைய உள்ளீட்டைச் சரிபார்க்கவும். இந்த JSON கோப்பு ஒரு குறிப்பு ஆவணம் மற்றும் `mods` கோப்புறையில் வைக்கத் தேவையில்லை.
-
-Forge, NeoForge, மற்றும் Spigot/Paper-க்கு, கலைப்பொருளின் மற்றும் அதன் பதிவிறக்கப் பட்டியலின் மூலம் அறிவிக்கப்பட்ட பதிப்புத் தேவைகளைச் சரிபார்க்கவும். ஒரு லோடர் ஆதரிப்பது மற்றொன்றில் ஆதரவை ஏற்படுத்தாது.
+[Minecraft மற்றும் Java பதிப்புகள் · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 Raknetify2-ன் ஜாவா தேவைகள் குறைந்தவை. Minecraft அல்லது லோடர் புதிய ரன்டைம் தேவைப்படலாம். மூன்றையும் பூர்த்தி செய்யும் ஜாவா பதிப்பைத் தேர்ந்தெடுங்கள்.
 
@@ -459,7 +457,7 @@ Raknetify2, Minecraft-இன் உள்ளுள்ள விளையாட�
 
 ### மற்ற மோட்கள்
 
-[கட்டுமான செயல்முறை](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) பாலிமர், க்ரிப்டோன், பேக்கெட்ஃபைசர் மற்றும் ஃபாஸ்ட் IP பிங் ஆகியவற்றை உள்ளடக்கிய ஒத்திணைப்பு சோதனைகளை உள்ளடக்கியது. இந்த சோதனைகள், செயல்முறையால் தேர்ந்தெடுக்கப்பட்ட பதிப்புகள் மற்றும் கலவைகளை உள்ளடக்குகின்றன. ஒரு குறிப்பிட்ட கலவையை ஆய்வு செய்யும்போது, அதன் தொடர்புடைய கட்டுமான முடிவுகளை சரிபார்க்கவும்.
+[மற்ற மோட்கள் · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 பெரிய மோட்பேக்கில் ஏற்படும் பிழைகளுக்கு, [பிரச்சனை தீர்க்கும் வழிகாட்டி](#rk-troubleshooting)ஐப் பின்பற்றவும். உங்கள் அறிக்கையில் முழு மோட் பதிப்புகளை தவிர்க்கவும்.
 

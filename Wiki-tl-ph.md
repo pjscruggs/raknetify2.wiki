@@ -127,7 +127,7 @@ Server / Velocity / BungeeCord
 
 ### Di-tugma ang iyong hulog!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [Mag-ulat ng Lihis](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Mga mod author ay maaaring gamitin ang [packet ordering interface](#rk-mod-integ
 - [Download](https://github.com/pjscruggs/raknetify2/releases)
 - [Source code ng proyekto](https://github.com/pjscruggs/raknetify2)
 - [Mga naiulat na problema](https://github.com/pjscruggs/raknetify2/issues)
-- [Pagbuo at pag-verify ng kompatibilidad](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [Iba pang mga mod · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Ang Raknetify2 ay gumagamit ng [MIT license](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) at nanatili ang orihinal na mga tala ng karapatang-ari. Ang pagpapatupad nito sa networking ay nakabatay sa Raknetify at [netty-raknet](https://github.com/RelativityMC/netty-raknet).
 
@@ -441,9 +441,7 @@ Suriin ang kompatibilidad para sa partikular na bersyon na iyong na-download. Ma
 
 ### Minecraft at mga bersyon ng Java
 
-Para sa Fabric, i-download ang `compatibility.json` mula sa parehong release ng JAR. Tingnan ang iyong Minecraft version sa `gameVersions`, pagkatapos ay tingnan ang kaugnay na entry sa `runtimes` para sa mga kinakailangang `depends`. Ang file na ito ay isang reference document at hindi kailangang ilagay sa folder na `mods`.
-
-Para sa Forge, NeoForge, at Spigot/Paper, tingnan ang mga kinakailangang bersyon na inilahad ng artifact at ng listahan ng pag-download nito. Ang suporta sa isang loader ay hindi nangangahulugan ng suporta sa isa pang loader.
+[Minecraft at mga bersyon ng Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 Ang kinakailangan sa Java na inihayag ng Raknetify2 ay ang minimum na bersyon nito. Maaaring kailanganin ng Minecraft o ng loader ang mas bagong runtime. Piliin ang bersyon ng Java na sumusuporta sa lahat ng tatlo.
 
@@ -459,7 +457,7 @@ Ang Raknetify2 ay may dala ang umiiral na protocol ng laro ng Minecraft. Ang pag
 
 ### Iba pang mga mod
 
-Ang [build workflow](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) ay kinabibilangan ng mga pag-verify sa kompatibilidad na may kaugnayan sa Polymer, Krypton, PacketFixer, at Fast IP Ping. Ang mga pag-verify na ito ay sumasaklaw sa mga bersyon at kombinasyon na pinili ng workflow. Suriin ang mga resulta ng build na nauugnay sa isang release kapag iniimbestigahan ang isang tiyak na kombinasyon.
+[Iba pang mga mod · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Kung may pagkabigo sa isang mas malaking modpack, sundin ang [troubleshooting guide](#rk-troubleshooting). Ilagay ang buong bersyon ng mga mod sa iyong ulat.
 

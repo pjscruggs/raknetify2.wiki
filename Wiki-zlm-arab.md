@@ -127,7 +127,7 @@
 
 ### ۏرسي تيدق سراسي!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [لاڤورکن ڤڤيجت](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Raknetify2 مروڤاکن ۏرسي يڠ دأوروسکن سچارا بيبس د�
 - [موات تورون](https://github.com/pjscruggs/raknetify2/releases)
 - [کود سومبر](https://github.com/pjscruggs/raknetify2)
 - [جالور ڤنتاوان ايسو](https://github.com/pjscruggs/raknetify2/issues)
-- [بينا دان ڤمريقساءن کسراسين](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [مود-مود لاءين · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2 مڠݢوناکن [ليسين MIT](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) دان مڠکلکن نوتيس حق چيڤتا اصل. ڤلقساناءن رڠکاينڽ دبينا برداسرکن Raknetify دان [netty-raknet](https://github.com/RelativityMC/netty-raknet).
 
@@ -441,9 +441,7 @@ Raknetify2 کلين --UDP--> Velocity اتاو BungeeCord --TCP--> ڤلادن ب
 
 ### ۏرسي Minecraft دان Java
 
-اونتوق Fabric, موات تورون `compatibility.json` درڤد ۏرسي يڠ سام دڠن JAR ترسبوت. سمق ۏرسي Minecraft اندا دالم `gameVersions`, کمودين سمق اينتري يڠ برکاءيتن د باوه `runtimes` اونتوق کڤرلوان `depends`ڽا. فاءيل JSON اين مروڤاکن دوکومن روجوعن دان تيدق ڤرلو دليتقکن دالم فولدر `mods`.
-
-اونتوق Forge, NeoForge, دان Spigot/Paper, سمق کڤرلوان ۏرسي يڠ دڽاتاکن اوليه ارتيفک دان سناراي ڤمواتنڽ. سوکوڠن ڤد ساتو ڤموات تيدق برمعنا سوکوڠن ڤد ڤموات يڠ لاءين.
+[ۏرسي Minecraft دان Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 کڤرلوان Java يڠ دڽاتاکن اوليه Raknetify2 مروڤاکن کڤرلوان مينيموم. Minecraft اتاو ڤرايسين ڤموات موڠکين ممرلوکن ۏرسي Java يڠ لبيه بارو. ڤيليه ۏرسي Java يڠ ممنوهي کتيݢ-تيݢ کڤرلوان ترسبوت.
 
@@ -459,7 +457,7 @@ Raknetify2 ممباوا ڤروتوکول ڤرماءينن Minecraft يڠ سدي�
 
 ### مود-مود لاءين
 
-[اليرن کرجا ڤمبيناءن](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) ترماسوق ڤمريقساءن کسراسين يڠ مليبتکن Polymer, Krypton, PacketFixer, دان Fast IP ڤيڠ. ڤمريقساءن ترسبوت مليڤوتي ۏرسي دان کومبيناسي يڠ دڤيليه اوليه اليرن کرجا ترسبوت. سمق حاصيل ڤمبيناءن يڠ برکاءيتن دڠن کلوارن ترتنتو سماس مڽياست کومبيناسي ترتنتو.
+[مود-مود لاءين · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 اونتوق مسئله يڠ برلاکو دالم ڤيکيڠن مود يڠ لبيه بسر, ايکوتي [ݢاريس ڤندوان ڤڽلساين مسئله](#rk-troubleshooting). سرتاکن ۏرسي مود يڠ لڠکڤ دالم لاڤورن اندا.
 

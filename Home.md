@@ -28,6 +28,6 @@ Mod authors can use the [packet ordering interface](https://github.com/pjscruggs
 - [Downloads](https://github.com/pjscruggs/raknetify2/releases)
 - [Source code](https://github.com/pjscruggs/raknetify2)
 - [Issue tracker](https://github.com/pjscruggs/raknetify2/issues)
-- [Build and compatibility checks](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [Tested mods and plugins](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2 uses the [MIT license](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) and retains the original copyright notices. Its networking implementation builds on Raknetify and [netty-raknet](https://github.com/RelativityMC/netty-raknet).

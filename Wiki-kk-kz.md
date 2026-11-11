@@ -127,7 +127,7 @@ Minecraft клиенттері мен серверлеріне арналған 
 
 ### Үйлесімсіз нұсқа!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [Қате таптым](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Raknetify2 – бұл [Raknetify](https://github.com/RelativityMC/raknetify) ж�
 - [Жүктеулер](https://github.com/pjscruggs/raknetify2/releases)
 - [Құрылба код](https://github.com/pjscruggs/raknetify2)
 - [Мәселе бақылаушысы](https://github.com/pjscruggs/raknetify2/issues)
-- [Жүйе құру және үйлесімділік тексеру](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [Басқа моддар · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2 [MIT лицензиясын](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) қолданады және бастапқы авторлық құқық хабарламаларын сақтайды. Оның желілік іске асыруы Raknetify және [netty-raknet](https://github.com/RelativityMC/netty-raknet) негізінде құрылған.
 
@@ -441,9 +441,7 @@ IPv4 және IPv6 мекенжайларын жариялайтын хост ә
 
 ### Minecraft және Java нұсқалары
 
-Fabric үшін `compatibility.json` файлын JAR файлы алынған шығарылымнан жүктеңіз. Minecraft нұсқаңызды `gameVersions` тізімінен табыңыз, содан кейін `runtimes` ішіндегі тиісті жазбаның `depends` талаптарын тексеріңіз. Бұл JSON файлы анықтама үшін берілген. Оны `mods` қалтасына салудың қажеті жоқ.
-
-Forge, NeoForge және Spigot/Paper үшін, артефакт пен оның жүктеу тізімінде жарияланған нұсқа талаптарын тексеріңіз. Бір жүктеушідегі қолдау басқасына қолдау көрсетеді.
+[Minecraft және Java нұсқалары · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 Raknetify2 жариялаған Java талабы оның ең аз деңгейі. Minecraft немесе жүктегіш жаңа жұмыс уақытын талап етуі мүмкін. Үшіншісін де қанағаттандыратын Java нұсқасын таңдаңыз.
 
@@ -459,7 +457,7 @@ Raknetify2 Minecraft-тың қолданыстағы ойын протоколы
 
 ### Басқа моддар
 
-[Жұмыс ағыны](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) Polymer, Krypton, PacketFixer және Fast IP Ping арқылы үйлесімділік тексерулерін қамтиды. Бұл тексерулер ағынмен таңдалған нұсқалар мен комбинацияларды қамтиды. Белгілі бір комбинацияны зерттегенде, шығарылымның байланысты құрылыс нәтижелерін тексеріңіз.
+[Басқа моддар · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Үлкен модпакта қате болса, [мәселелерді шешу нұсқаулығын](#rk-troubleshooting) орындаңыз. Есептіңізге барлық мод нұсқаларын қосыңыз.
 

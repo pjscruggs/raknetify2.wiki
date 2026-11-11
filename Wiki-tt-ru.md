@@ -127,7 +127,7 @@ Minecraft клиентлары һәм серверлары өчен RakNet аш�
 
 ### Яраксыз версия!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [Хата таптыгыз?](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Raknetify2 – ishland ясаган [Raknetify](https://github.com/RelativityMC/
 - [Йөкләп алу](https://github.com/pjscruggs/raknetify2/releases)
 - [Чыганак код](https://github.com/pjscruggs/raknetify2)
 - [Хаталар исемлеге](https://github.com/pjscruggs/raknetify2/issues)
-- [Җыю һәм туры килүне тикшерү](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [Башка модлар · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2 [MIT лицензиясе](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) буенча таратыла. Баштагы авторлык хокукы белдерүләре саклана. Челтәр өлеше Raknetify һәм [netty-raknet](https://github.com/RelativityMC/netty-raknet) нигезендә эшләнгән.
 
@@ -441,9 +441,7 @@ TCP аша уңышлы керү TCP юлын гына раслый. RakNet ва
 
 ### Minecraft һәм Java версияләре
 
-Fabric өчен `compatibility.json` файлын JAR белән бер үк чыгарылыштан алыгыз. Minecraft версиясен `gameVersions` эчендә, ә аңа тиешле `runtimes` язмасының таләпләрен `depends` эчендә тикшерегез. Бу JSON белешмә өчен генә, аны `mods` папкасына саласы юк.
-
-Forge, NeoForge һәм Spigot/Paper өчен файлның үзендә һәм йөкләү битендә күрсәтелгән версия таләпләрен тикшерегез. Бер йөкләгечтә эшләү икенчесендә дә эшләячәк дигән сүз түгел.
+[Minecraft һәм Java версияләре · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 Raknetify2 Javaның иң түбән яраклы версиясен күрсәтә. Minecraft яки йөкләгеч яңарак Java таләп итә ала. Өч таләпкә дә туры килүче версия сайлагыз.
 
@@ -459,7 +457,7 @@ Raknetify2 Minecraftның үз уен протоколын тапшыра. Тө
 
 ### Башка модлар
 
-[Җыю процессы](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) Polymer, Krypton, PacketFixer һәм Fast IP Ping белән эшләүне тикшерә. Бу сынаулар анда сайланган версияләргә һәм кушылмаларга гына карый. Аерым кушылманы тикшергәндә, үз чыгарылышыгызның җыю нәтиҗәләрен карагыз.
+[Башка модлар · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Зур модлар җыелмасында хата чыкса, [хаталарны эзләү күрсәтмәсен](#rk-troubleshooting) карагыз. Хәбәрдә модларның тулы версияләрен языгыз.
 

@@ -127,7 +127,7 @@ Sunucu / Velocity / BungeeCord
 
 ### Uyumsuz sürüm!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [Hata Bildir](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Mod yazarları, özel yükler ile Minecraft trafiği arasındaki bağımlılıkl
 - [İndirmeler](https://github.com/pjscruggs/raknetify2/releases)
 - [Kaynak kod](https://github.com/pjscruggs/raknetify2)
 - [Sorun takipleme sistemi](https://github.com/pjscruggs/raknetify2/issues)
-- [Yapılandırma ve uyumluluk kontrolleri](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [Diğer modlar · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2, [MIT lisansını](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) kullanır ve orijinal telif hakkı uyarılarını korur. Ağ uygulamasını Raknetify ve [netty-raknet](https://github.com/RelativityMC/netty-raknet) üzerine inşa eder.
 
@@ -441,9 +441,7 @@ Indirdiğiniz belirli sürümün uyumluluğunu kontrol edin. Geliştirme branş�
 
 ### Minecraft ve Java sürümleri
 
-Fabric için, JAR ile aynı sürümden `compatibility.json` dosyasını indirin. `gameVersions` bölümünde Minecraft sürümünüzü kontrol edin, ardından `runtimes` altındaki ilgili girişte `depends` gereksinimlerini inceleyin. Bu JSON dosyası bir referans belgesidir ve `mods` klasörüne yerleştirilmesine gerek yoktur.
-
-Forge, NeoForge ve Spigot/Paper için, artifactın ve indirme listesinde belirtilen sürüm gereksinimlerine bakın. Bir yükleyicideki destek, diğerinde destek sağlamaz.
+[Minecraft ve Java sürümleri · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 Raknetify2 tarafından belirtilen Java gereksinimi asgari düzeyindedir. Minecraft veya yükleme aracı daha yeni bir çalışma ortamı gerektirebilir. Üçünü de karşılayacak bir Java sürümü seçin.
 
@@ -459,7 +457,7 @@ Raknetify2, Minecraft’ın mevcut oyun protokolünü taşır. Farklı Minecraft
 
 ### Diğer modlar
 
-**[Üretim iş akışı](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml), Polymer, Krypton, PacketFixer ve Fast IP Ping’i içeren uyumluluk kontrollerini kapsar. Bu kontroller, iş akışı tarafından seçilen sürümler ve kombinasyonları kapsar. Belirli bir kombinasyonu incelemek için bir sürümün ilgili üretim sonuçlarını kontrol edin.
+[Diğer modlar · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Daha büyük bir mod paketinde bir arıza olursa, [troubleshooting rehberini](#rk-troubleshooting) takip edin. Raporunuzda tüm mod sürümlerini belirtin.
 

@@ -127,7 +127,7 @@ Seava / Velocity / BungeeCord
 
 ### Inkombadieble Veasion!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [Fehler meldn](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Wer Mods endwiggeld, ko üba die [Schniddschdell fier die Bagedreihnfolch](#rk-m
 - [Downloads](https://github.com/pjscruggs/raknetify2/releases)
 - [Quellcode](https://github.com/pjscruggs/raknetify2)
 - [Fehler meldn](https://github.com/pjscruggs/raknetify2/issues)
-- [Builds und Kombadibilidädstests](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [Annere Mods · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2 schdehd under der [MIT-Lizenz](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) und behäld die oaschbrünglichen Urheberrechtshinweis. Die Nedzwerktechnik baut auf Raknetify und [netty-raknet](https://github.com/RelativityMC/netty-raknet) auf.
 
@@ -441,9 +441,7 @@ Brüf die Kombadibilidäd fier genau die Veasion, die du runnerlädsd. Im Endwig
 
 ### Minecraft- und Java-Veasiona
 
-Lad fier Fabric die `compatibility.json` aus der selbn Veröffentlichung wie die JAR runner. Such dei Minecraft-Veasion under `gameVersions` und schau im bassenden Eindrach under `runtimes`, was under `depends` verlangd werd. Die JSON-Dadei is zum Nochschaugn und muß ned in den Ordner `mods`.
-
-Brüf bei Forge, NeoForge und Spigot/Paper die Veasionsanforderunga vo der jeweiligen Dadei und ihrer Downloadseidn. Wenn ebbes auf am Loader läffd, heißd des ned, daß des a aufm annern gehd.
+[Minecraft- und Java-Veasiona · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 Raknetify2 gibt die mindesdn nötige Java-Veasion o. Minecraft odder der Loader kenna a neiere Laufzeitumgebung verlangn. Nimm a Java-Veasion, die alle drei Anforderungen erfülld.
 
@@ -459,7 +457,7 @@ Raknetify2 übedrächd des vorhandne Schbielbrodokoll vo Minecraft. Fier vaschie
 
 ### Annere Mods
 
-Der [Build-Workflow](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) brüfd die Kombadibilidäd under annerem mid Polymer, Krypton, PacketFixer und Fast IP Ping. Die Desds gelldn fier die Veasiona und Kombinadiona, die im Workflow ausgewähld san. Schau fier a beschdimmde Kombinadion die Build-Ergebnisse vo der jeweiligen Veröffentlichung o.
+[Annere Mods · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Bei am Fehler in am größern Modpack folch der [Anleitung zur Fehlersuche](#rk-troubleshooting). Gib in der Meldung die genaue Veasiona vo alle Mods o.
 

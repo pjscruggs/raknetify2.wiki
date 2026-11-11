@@ -127,7 +127,7 @@ MinecraftのクライアントとサーバーをRakNetで接続します。
 
 ### バージョンが対応していません！
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [バグを報告する](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Mod作者は、[パケットオーダーインターフェース](#rk-mod-integr
 - [ダウンロード](https://github.com/pjscruggs/raknetify2/releases)
 - [ソースコード](https://github.com/pjscruggs/raknetify2)
 - [問題トラッカー](https://github.com/pjscruggs/raknetify2/issues)
-- [構築と互換性チェック](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [その他のモッド · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2は[MITライセンス](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE)を使用し、元の著作権表示を保持しています。そのネットワーク実装はRaknetifyおよび[netty-raknet](https://github.com/RelativityMC/netty-raknet)を基盤としています。
 
@@ -441,9 +441,7 @@ TCP接続が成功した場合、TCP経路のみが確認されます。RakNet�
 
 ### MinecraftとJavaバージョン
 
-Fabricの場合、JARと同じリリースから`compatibility.json`をダウンロードします。`gameVersions`でMinecraftのバージョンを確認し、次に`runtimes`の該当するエントリで`depends`要件を確認してください。このJSONファイルは参照用の文書であり、`mods`フォルダには入れる必要はありません。
-
-Forge、NeoForge、Spigot/Paperの場合は、アーティファクトやそのダウンロードリストに記載されているバージョン要件を確認してください。あるローダーでのサポートがあるからといって、別のローダーでもサポートがあるわけではありません。
+[MinecraftとJavaバージョン · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 Raknetify2が宣言するJava要件は、最低限の要件です。Minecraftやローダーでは、より新しいランタイムが必要になる場合があります。3つの要件すべてを満たすJavaバージョンを選択してください。
 
@@ -459,7 +457,7 @@ Raknetify2は、Minecraftの既存のゲームプロトコルを搭載してい�
 
 ### その他のモッド
 
-[ビルドワークフロー](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml)には、Polymer、Krypton、PacketFixer、Fast IP Pingを含む互換性チェックが含まれています。これらのチェックは、ワークフローで選択されたバージョンと組み合わせを対象としています。特定の組み合わせについて調査する際は、そのリリースに関連するビルド結果を確認してください。
+[その他のモッド · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 より大きなモッドパックで障害が発生した場合は、[トラブルシューティングガイド](#rk-troubleshooting)に従ってください。報告書には、すべてのモッドのバージョンを記載してください。
 

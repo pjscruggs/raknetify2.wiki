@@ -127,7 +127,7 @@ Peladen / Velocity / BungeeCord
 
 ### Versi tidak tjotjok!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [Laporkan koetoe](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Para pemboeat mod dapat menggoenakan [interfatje pengatoeran paket](#rk-mod-inte
 - [Oendoehan](https://github.com/pjscruggs/raknetify2/releases)
 - [Kode soember](https://github.com/pjscruggs/raknetify2)
 - [Alat pelatjak masalah](https://github.com/pjscruggs/raknetify2/issues)
-- [Bangoen dan pemeriksaan kompatibilitas](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [Mod laïnnja · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2 menggoenakan lisensi [MIT](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) dan tetap mempertahankan pemberitahoean hak tjipta asli. Implementasi djaringannja dibangoen atas dasar Raknetify dan [netty-raknet](https://github.com/RelativityMC/netty-raknet).
 
@@ -441,9 +441,7 @@ Periksa kompatibilitas dengan rilis tertentoe jang Anda oendoeh. Tjabang pengemb
 
 ### Versi Minecraft dan Java
 
-Oentoek Fabric, oendoeh `compatibility.json` dari versi jang sama dengan JAR-nja. Periksa versi Minecraft Anda di `gameVersions`, laloe periksa entri jang relevan di bawah `runtimes` oentoek persjaratan `depends`nja. File JSON ini meroepakan dokoemen referensi dan tidak perloe dimasoekkan ke dalam folder `mods`.
-
-Oentoek Forge, NeoForge, dan Spigot/Paper, periksa persjaratan versi jang dinjatakan oleh artifatjt dan daftar oendoehannja. Doekoengan pada satoe loader tidak berarti doekoengan pada loader laïnnja.
+[Versi Minecraft dan Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 Persjaratan Java jang dioemoemkan oleh Raknetify2 meroepakan persjaratan minimoem. Minecraft ataoe loader moengkin memerloekan roentime jang lebih baroe. Pilih versi Java jang memenoehi ketiga persjaratan terseboet.
 
@@ -459,7 +457,7 @@ Raknetify2 membawa protokol permaïnan Minecraft jang soedah ada. Oentoek mengho
 
 ### Mod laïnnja
 
-[Proses kerdja pembangoenan](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) mentjakoep pemeriksaan kompatibilitas menggoenakan Poljmer, Krjpton, Patjketfixer, dan Fast IP Ping. Pemeriksaan terseboet mentjakoep versi dan kombinasi jang dipilih oleh proses kerdja terseboet. Periksa hasil pembangoenan jang terkait dengan rilis tertentoe saat menjelidiki kombinasi tertentoe.
+[Mod laïnnja · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Oentoek masalah jang terdjadi dalam modpatjk jang lebih besar, ikoeti [boekoe pandoean penjelesaian masalah](#rk-troubleshooting). Sertakan versi mod jang lengkap dalam laporan Anda.
 

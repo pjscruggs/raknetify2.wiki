@@ -127,7 +127,7 @@ Servilor / Velocity / BungeeCord
 
 ### ¡Mu ts&#x27;ikbil version!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [Alo li smul chopolale](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Li buch'utik smeltsanik modetike xu' stunesik li [API sventa xchapanil paketeeti
 - [Yalesel archivoetik](https://github.com/pjscruggs/raknetify2/releases)
 - [Skorigo li abtele](https://github.com/pjscruggs/raknetify2)
 - [Ts'ibajon sventa chopolaletik](https://github.com/pjscruggs/raknetify2/issues)
-- [Smeltsanel xchi'uk sprevaal](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [Yantik modetik · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Tsakal ta [lisensia MIT](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) li Raknetify2e. La sk'ej li avisotal ta sba jmeltsaneletike. Li sbe internete likem tal ta Raknetify xchi'uk [netty-raknet](https://github.com/RelativityMC/netty-raknet).
 
@@ -441,9 +441,7 @@ K'elo k'usi ta xtun xchi'uk li version chatayalese. Xu' xa to x-abtej jun k'usi 
 
 ### Versionetik ta Minecraft xchi'uk Java
 
-Ta Fabric yaleso `compatibility.json` ta ko'ol version buy la avales li JAR. Sa'o li aversion Minecraft ta `gameVersions`, patil k'elo sk'anoj ta `depends` ta yav li jujun t'ujebal ta `runtimes`. Li archivo JSON li'e ja' sventa sk'elel. Mu persa xavak' ta karpeta `mods`.
-
-Ta Forge, NeoForge xchi'uk Spigot/Paper, k'elo k'usi version sk'an li archivo xchi'uk li sk'oplal buy ta xayales. Mi lek ch-abtej ta jun jvinajes mod, mu jechuk chalik ti lek ta yan.
+[Versionetik ta Minecraft xchi'uk Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 Li version Java sk'an Raknetify2e ja' mas bik'it version sts'ik. Xu' sk'an jun mas ach' li Minecraft o jvinajes mod. T'ujo jun version ta Java ts'ikbil ta oxchopal.
 
@@ -459,7 +457,7 @@ Li Raknetify2e stak li me ta xbat ta bats'i protokolo Minecraft. Mi chak'an sts'
 
 ### Yantik modetik
 
-Li [abtel smeltsanel](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) ta spas preva ta Polymer, Krypton, PacketFixer xchi'uk Fast IP Ping. Ja' no'ox li versionetik xchi'uk k'usi la st'uj ta ko'ol li prevae la sk'elan. Mi chak'an xana' k'u x-elan ch-abtej jun chop, k'elo slajeb sprevaal ta li version chatunese.
+[Yantik modetik · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Mi oy chopolal ta jun muk' modpack, k'elo [ssa'el chopolal](#rk-troubleshooting). Ts'ibao ts'akal li version yu'un skotol li modetik ta areportee.
 

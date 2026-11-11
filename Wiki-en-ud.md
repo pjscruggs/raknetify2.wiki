@@ -127,7 +127,7 @@
 
 ### ¡uoᴉsɹǝʌ ǝꞁqᴉʇɐdɯoɔuI
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [sᵷnᗺ ʇɹodǝᴚ](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@
 - [spɐoꞁuʍoᗡ](https://github.com/pjscruggs/raknetify2/releases)
 - [ǝpoɔ ǝɔɹnoS](https://github.com/pjscruggs/raknetify2)
 - [ɹǝʞɔɐɹʇ ǝnssI](https://github.com/pjscruggs/raknetify2/issues)
-- [sʞɔǝɥɔ ʎʇᴉꞁᴉqᴉʇɐdɯoɔ puɐ pꞁᴉnᗺ](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [Tested mods and plugins](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 ˙[netty-raknet](https://github.com/RelativityMC/netty-raknet) puɐ ʎɟᴉʇǝuʞɐᴚ uo spꞁᴉnq uoᴉʇɐʇuǝɯǝꞁdɯᴉ ᵷuᴉʞɹoʍʇǝu sʇI ˙sǝɔᴉʇou ʇɥᵷᴉɹʎdoɔ ꞁɐuᴉᵷᴉɹo ǝɥʇ suᴉɐʇǝɹ puɐ [ǝsuǝɔᴉꞁ ⟘IW](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) ǝɥʇ sǝsn ᘔʎɟᴉʇǝuʞɐᴚ
 
@@ -441,9 +441,7 @@ Raknetify2 ʇuǝᴉꞁɔ --UDP--> Velocity ɹo BungeeCord --TCP--> ɹǝʌɹǝs p
 
 ### suoᴉsɹǝʌ ɐʌɐՐ puɐ ʇɟɐɹɔǝuᴉW
 
-˙ɹǝpꞁoɟ `mods` ǝɥʇ uᴉ oᵷ oʇ pǝǝu ʇou sǝop puɐ ʇuǝɯnɔop ǝɔuǝɹǝɟǝɹ ɐ sᴉ ǝꞁᴉɟ NOSՐ sᴉɥ⟘ ˙sʇuǝɯǝɹᴉnbǝɹ `depends` sʇᴉ ɹoɟ `runtimes` ɹǝpun ʎɹʇuǝ ʇuɐʌǝꞁǝɹ ǝɥʇ ʞɔǝɥɔ uǝɥʇ '`gameVersions` uᴉ uoᴉsɹǝʌ ʇɟɐɹɔǝuᴉW ɹnoʎ ʞɔǝɥƆ ˙ᴚⱯՐ ǝɥʇ sɐ ǝsɐǝꞁǝɹ ǝɯɐs ǝɥʇ ɯoɹɟ `compatibility.json` pɐoꞁuʍop 'ɔᴉɹqɐℲ ɹoℲ
-
-˙ɹǝɥʇouɐ uo ʇɹoddns ɥsᴉꞁqɐʇsǝ ʇou sǝop ɹǝpɐoꞁ ǝuo uo ʇɹoddnS ˙ᵷuᴉʇsᴉꞁ pɐoꞁuʍop sʇᴉ puɐ ʇɔɐɟᴉʇɹɐ ǝɥʇ ʎq pǝɹɐꞁɔǝp sʇuǝɯǝɹᴉnbǝɹ uoᴉsɹǝʌ ǝɥʇ ʞɔǝɥɔ 'ɹǝdɐԀ/ʇoᵷᴉdS puɐ 'ǝᵷɹoℲoǝN 'ǝᵷɹoℲ ɹoℲ
+[suoᴉsɹǝʌ ɐʌɐՐ puɐ ʇɟɐɹɔǝuᴉW](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 ˙ǝǝɹɥʇ ꞁꞁɐ sǝᴉɟsᴉʇɐs ʇɐɥʇ uoᴉsɹǝʌ ɐʌɐՐ ɐ ǝsooɥƆ ˙ǝɯᴉʇunɹ ɹǝʍǝu ɐ ǝɹᴉnbǝɹ ʎɐɯ ɹǝpɐoꞁ ǝɥʇ ɹo ʇɟɐɹɔǝuᴉW ˙ɯnɯᴉuᴉɯ sʇᴉ sᴉ ᘔʎɟᴉʇǝuʞɐᴚ ʎq pǝɹɐꞁɔǝp ʇuǝɯǝɹᴉnbǝɹ ɐʌɐՐ ǝɥ⟘
 
@@ -459,7 +457,7 @@ Raknetify2 ʇuǝᴉꞁɔ --UDP--> Velocity ɹo BungeeCord --TCP--> ɹǝʌɹǝs p
 
 ### spoɯ ɹǝɥʇO
 
-˙uoᴉʇɐuᴉqɯoɔ ɹɐꞁnɔᴉʇɹɐd ɐ ᵷuᴉʇɐᵷᴉʇsǝʌuᴉ uǝɥʍ sʇꞁnsǝɹ pꞁᴉnq pǝʇɐᴉɔossɐ s,ǝsɐǝꞁǝɹ ɐ ʞɔǝɥƆ ˙ʍoꞁɟʞɹoʍ ǝɥʇ ʎq pǝʇɔǝꞁǝs suoᴉʇɐuᴉqɯoɔ puɐ suoᴉsɹǝʌ ǝɥʇ ɹǝʌoɔ sʞɔǝɥɔ ǝsoɥ⟘ ˙ᵷuᴉԀ ԀI ʇsɐℲ puɐ 'ɹǝxᴉℲʇǝʞɔɐԀ 'uoʇdʎɹꞰ 'ɹǝɯʎꞁoԀ ᵷuᴉʌꞁoʌuᴉ sʞɔǝɥɔ ʎʇᴉꞁᴉqᴉʇɐdɯoɔ sǝpnꞁɔuᴉ [ʍoꞁɟʞɹoʍ pꞁᴉnq](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) ǝɥ⟘
+[Tested mods and plugins](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 ˙ʇɹodǝɹ ɹnoʎ uᴉ suoᴉsɹǝʌ poɯ ǝʇǝꞁdɯoɔ ǝɥʇ ǝpnꞁɔuI ˙[ǝpᴉnᵷ ᵷuᴉʇooɥsǝꞁqnoɹʇ](#rk-troubleshooting) ǝɥʇ ʍoꞁꞁoɟ 'ʞɔɐdpoɯ ɹǝᵷɹɐꞁ ɐ uᴉ ǝɹnꞁᴉɐɟ ɐ ɹoℲ
 

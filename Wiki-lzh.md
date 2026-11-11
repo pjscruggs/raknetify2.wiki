@@ -127,7 +127,7 @@
 
 ### 版不容！
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [報誤](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Raknetify2 分自 ishland 所作之 [Raknetify](https://github.com/RelativityMC/
 - [下載](https://github.com/pjscruggs/raknetify2/releases)
 - [原始碼](https://github.com/pjscruggs/raknetify2)
 - [所報諸事](https://github.com/pjscruggs/raknetify2/issues)
-- [構建及驗其相容](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [他模組 · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2 遵 [MIT 許可](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE)，仍存原著作權之告。其通訊之法本於 Raknetify 及 [netty-raknet](https://github.com/RelativityMC/netty-raknet)。
 
@@ -441,9 +441,7 @@ TCP 既通，所驗唯 TCP 之路。RakNet 若逾時，宜依[察故之法](#rk-
 
 ### Minecraft、Java 之版本
 
-用 Fabric 者，於 JAR 所屬之版並取 `compatibility.json`。先於 `gameVersions` 尋 Minecraft 之版，次察 `runtimes` 相應項下 `depends` 所需。此 JSON 以供查閱，不必置 `mods` 目錄。
-
-用 Forge、NeoForge 或 Spigot/Paper 者，察所取之檔及其發布頁所明之版本。此載入器所容，他者未必容也。
+[Minecraft、Java 之版本 · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 Raknetify2 所明之 Java 版乃其下限。Minecraft 及載入器或需更新之版。擇一版，使三者之需皆足。
 
@@ -459,7 +457,7 @@ Raknetify2 所載者，Minecraft 固有之遊戲協議也。欲通異版，仍�
 
 ### 他模組
 
-[構建流程](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml)試 Polymer、Krypton、PacketFixer、Fast IP Ping 之相容。所及者，流程指定之版本與配伍也。欲察某一配伍，宜閱該發布版之構建結果。
+[他模組 · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 模組集甚大而有失，依[察故之法](#rk-troubleshooting)行之。報時詳列諸模組之版本。
 

@@ -127,7 +127,7 @@ Server / Velocity / BungeeCord
 
 ### Taegenstriedige versie!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [Rapporteer bugs](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Modmakers kinne mit de [interface veur de pakketvolgorde](#rk-mod-integration) a
 - [Downloads](https://github.com/pjscruggs/raknetify2/releases)
 - [Broncode](https://github.com/pjscruggs/raknetify2)
 - [Faute melle](https://github.com/pjscruggs/raknetify2/issues)
-- [Bouw- en vereinigbaarheidstèste](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [Anger mods · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2 gebroek de [MIT-licentie](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) en bewaart de oorjspronkelike vermeldinge van ’t auteursrech. De netwerkkode bóuwt wiejer op Raknetify en [netty-raknet](https://github.com/RelativityMC/netty-raknet).
 
@@ -441,9 +441,7 @@ Kiek nao de vereinigbaarheid van de oetgaaf die se aafhaols. De óntwikkeltak ki
 
 ### Minecraft- en Java-versies
 
-Hoal veur Fabric `compatibility.json` oet dezelfste oetgaaf es de JAR. Zeuk dien Minecraft-versie bie `gameVersions`. Kiek denao nao `depends` bie ’t passende item ónger `runtimes`. Dit JSON-besjtand is veur nao te sjlaon en huurt neet in de `mods`-map.
-
-Veur Forge, NeoForge en Spigot/Paper kieks te nao de versievereiste bie ’t besjtand en op de downloadpaasj. Det ’t op eine loader wèrk, is gein bewies veur ’nen angere.
+[Minecraft- en Java-versies · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 De Java-versie die Raknetify2 veursjrief, is ’t minimum. Minecraft of de loader kin ’n nuujer versie neudig höbbe. Kees ’n Java-versie die veur alle drie good is.
 
@@ -459,7 +457,7 @@ Raknetify2 vervoert ’t gewoene speulprotocol van Minecraft. Veur Minecraft-ver
 
 ### Anger mods
 
-De [bouwprocedure](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) tès de samewerking mit Polymer, Krypton, PacketFixer en Fast IP Ping. Die tèste gaon euver de versies en combinaties die dao gekoze zien. Wils te ein besjtemde combinatie naozeuke, kiek dan bie de bouwresultate van die oetgaaf.
+[Anger mods · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Geit ’t fout in ’n groeter modpack, volg dan [Faute zeuke](#rk-troubleshooting). Vermèld alle volledige modversies in dien mèlding.
 

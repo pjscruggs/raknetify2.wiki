@@ -127,7 +127,7 @@ Sörvorr / Velocity / BungeeCord
 
 ### Ingombadible Fährsion!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [Fählorr meldn](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Wer Mods endwiggeld, gann üborr de [Schniddschdelle für de Bagedreihnfolge](#r
 - [Downloads](https://github.com/pjscruggs/raknetify2/releases)
 - [Quellcode](https://github.com/pjscruggs/raknetify2)
 - [Fählor meldn](https://github.com/pjscruggs/raknetify2/issues)
-- [Builds un Gombadibilitätstests](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [Andre Mods · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2 schdehd undorr dor [MIT-Lizenz](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) un behäld de ursprünglischn Urheberrechtshinweise. De Nedzwerktechnik baut uff Raknetify un [netty-raknet](https://github.com/RelativityMC/netty-raknet) uff.
 
@@ -441,9 +441,7 @@ Brüfe de Gombadibilität für jenau de Fährsion, de de runderlädsd. Im Endwig
 
 ### Minecraft- un Java-Fährsionen
 
-Lad für Fabric de `compatibility.json` aus der sälbn Voröffendlischung wie de JAR runder. Such deene Minecraft-Fährsion undorr `gameVersions` un gugg im bassenden Eendrag undorr `runtimes`, was undorr `depends` vorlangd würd. De JSON-Datei is zum Nachguggn un muss nisch in den Ordner `mods`.
-
-Brüfe bei Forge, NeoForge un Spigot/Paper de Fährsionsanforderungn von dorr jeweilischn Datei un ihrer Downloadsäide. Wenn was uff eenem Loader läufd, heißd das nisch, dass es och uffm andern gehd.
+[Minecraft- un Java-Fährsionen · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 Raknetify2 gibd de mindesdens nödige Java-Fährsion an. Minecraft odorr dorr Loader gönn ne neuere Laufzeidumgebung vorlangn. Nimm ne Java-Fährsion, die alle dree Anforderungen erfülld.
 
@@ -459,7 +457,7 @@ Raknetify2 üborrdrächd das vorhandne Schbielbrodogoll von Minecraft. Für vors
 
 ### Andre Mods
 
-Dor [Build-Workflow](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) brüfd de Gombadibilität undorr anderm mid Polymer, Krypton, PacketFixer un Fast IP Ping. De Desds geldn für de Fährsionen un Gombinadschonen, die im Workflow ausgewähld sin. Gugg für ne beschdimmde Gombinadschon de Build-Ergebnisse von dorr jeweilischn Voröffendlischung an.
+[Andre Mods · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Bei nem Fählor in nem gräßorn Modpack folge dorr [Anleitung zur Fählorsuche](#rk-troubleshooting). Gib in dorr Meldung de jenauen Fährsionen von alln Mods an.
 

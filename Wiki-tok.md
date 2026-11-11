@@ -127,7 +127,7 @@ ma kulupu / Velocity / BungeeCord
 
 ### ma kulupu la musi sina li sama ala!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [o toki e pakala musi](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ jan pi pali ilo musi li ken kepeken [nasin pi lawa tenpo pi poki sona](#rk-mod-i
 - [o kama jo e ilo](https://github.com/pjscruggs/raknetify2/releases)
 - [sitelen pali pi ilo](https://github.com/pjscruggs/raknetify2)
 - [lipu pi toki pakala](https://github.com/pjscruggs/raknetify2/issues)
-- [pali ilo en lukin pi ken pali lon kulupu](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [ilo musi ante · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 ilo Raknetify2 li kepeken [lawa pana MIT](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE). toki pi jan jo tan ilo open li awen. nasin pi pana sona ona li tan ilo Raknetify li tan [ilo netty-raknet](https://github.com/RelativityMC/netty-raknet).
 
@@ -441,9 +441,7 @@ o lukin e ken pali lon kulupu pi ante ilo ni: sina wile kama jo e ona. linja pal
 
 ### ante Minecraft en ante Java
 
-ilo Fabric la o kama jo e `compatibility.json` tan ante pana sama lipu JAR. o alasa e ante Minecraft sina lon `gameVersions`. lon ijo ona pi kulupu `runtimes` la o lukin e wile pi `depends`. lipu JSON ni li tawa lukin sina taso. sina wile ala pana e ona lon poki `mods`.
-
-Forge en NeoForge en Spigot/Paper la o lukin e ante ilo wile lon lipu pali JAR lon lipu pi kama jo. ilo ni li ken kepeken ilo open wan la ni li toki ala e ni: ona li ken kepeken ilo open ante.
+[ante Minecraft en ante Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 Raknetify2 li toki e nanpa anpa pi ante Java wile. ken la Minecraft anu ilo open li wile e Java sin mute. o kepeken ante Java ni: wile pi ilo tu wan ale li kama pona.
 
@@ -459,7 +457,7 @@ Raknetify2 li tawa e sona musi lon toki Minecraft pi tenpo pini. ante Minecraft 
 
 ### ilo musi ante
 
-[nasin pi pali ilo](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) li lukin e ken pali lon kulupu pi ilo Polymer e ni pi ilo Krypton e ni pi ilo PacketFixer e ni pi ilo Fast IP Ping. lukin ni li toki e ante ilo taso e kulupu ilo taso pi nasin ni. sina alasa e pakala pi kulupu wan la o lukin e lipu pi pali ilo pi ante pana ona.
+[ilo musi ante · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 kulupu ilo musi suli li pakala la o lukin e [lipu pi alasa pakala](#rk-troubleshooting). lon toki pakala sina la o toki e nimi ilo ali e ante ona ali.
 

@@ -127,7 +127,7 @@ Server / Velocity / BungeeCord
 
 ### Version nich kompatibel!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [Fehlers melden](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Mod-Schrievers köönt över de [Snittsteed för de Pakeetregee](#rk-mod-integra
 - [Downloads](https://github.com/pjscruggs/raknetify2/releases)
 - [Bornkode](https://github.com/pjscruggs/raknetify2)
 - [Fehlers mellen](https://github.com/pjscruggs/raknetify2/issues)
-- [Builds un Kompatibilitätstests](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [Anner Mods · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2 steiht ünner de [MIT-Lizenz](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) un behöllt de olen Urheverrechtsverwiesen. Dat Nettwark is op Raknetify un [netty-raknet](https://github.com/RelativityMC/netty-raknet) opbuut.
 
@@ -441,9 +441,7 @@ Prööv de Kompatibilität för jüst de Verschoon, de du daallaadst. De Entwick
 
 ### Minecraft- un Java-Verschoonen
 
-Laad för Fabric de `compatibility.json` ut desülvige Utgaav as de JAR daal. Söök dien Minecraft-Verschoon ünner `gameVersions` un kiek in den passen Indrag ünner `runtimes`, wat ünner `depends` nödig is. De JSON-Datei is to'n Naslaan. Se mutt nich in den Orner `mods`.
-
-Prööv bi Forge, NeoForge un Spigot/Paper de Verschoonsbedingen vun de jeweilige Datei un ehr Downloadsiet. Wenn wat op een Loader löppt, seggt dat nix över de annern.
+[Minecraft- un Java-Verschoonen · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 Raknetify2 gifft de minnste Java-Verschoon an, de dat bruukt. Minecraft oder de Loader köönt en niegere Looptiedümgeven verlangen. Söök en Java-Verschoon ut, de för alle dree passt.
 
@@ -459,7 +457,7 @@ Raknetify2 driggt dat Speelprotokoll vun Minecraft. För verscheden Minecraft-Ve
 
 ### Anner Mods
 
-De [Build-Workflow](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) pröövt de Kompatibilität ünner annern mit Polymer, Krypton, PacketFixer un Fast IP Ping. De Tests gellt för de Verschoonen un Kombinatschoonen, de de Workflow utsöcht hett. Kiek bi en bestimmte Kombinatschoon de Build-Resultaten vun de tohören Utgaav an.
+[Anner Mods · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 För en Fehler in en grötter Modpack folg de [Anleiden to de Fehlersöök](#rk-troubleshooting). Giff in de Mellen de nau Verschoonen vun all Mods an.
 

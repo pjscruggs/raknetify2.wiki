@@ -127,7 +127,7 @@ Ambætari / Velocity / BungeeCord
 
 ### Ósambærilig útgáva!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [Boða frá lús](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Tey, sum gera modd, kunnu við [markamótinum til pakkaraðfylgju](#rk-mod-integ
 - [Tak niður](https://github.com/pjscruggs/raknetify2/releases)
 - [Keldukota](https://github.com/pjscruggs/raknetify2)
 - [Feilfráboðanir](https://github.com/pjscruggs/raknetify2/issues)
-- [Bygging og royndir av samvirkni](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [Onnur modd · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2 nýtir [MIT-loyvið](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) og varðveitir upprunaligu fráboðanirnar um upphavsrætt. Netkota tess byggir á Raknetify og [netty-raknet](https://github.com/RelativityMC/netty-raknet).
 
@@ -441,9 +441,7 @@ Kanna samvirknið hjá júst tí útgávu, ið tú tekur niður. Menningargreini
 
 ### Minecraft- og Java-útgávur
 
-Fyri Fabric skalt tú taka `compatibility.json` niður úr somu útgávu sum JAR-fílan. Finn tína Minecraft-útgávu undir `gameVersions` og kanna krøvini í `depends` fyri samsvarandi lið undir `runtimes`. JSON-fílan er til at sláa upp í og skal ikki í `mods`-mappuna.
-
-Fyri Forge, NeoForge og Spigot/Paper skalt tú kanna útgávukrøvini í fíluni og á niðurtøkusiðuni. At eitt modd virkar við einum løðara, staðfestir ikki, at tað virkar við einum øðrum.
+[Minecraft- og Java-útgávur · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 Java-útgávan, ið Raknetify2 krevur, er lágmarkið. Minecraft ella løðarin kann krevja eina nýggjari útgávu. Vel eina Java-útgávu, ið lýkur øll trý krøvini.
 
@@ -459,7 +457,7 @@ Raknetify2 flytur verandi spælisamskiftisreglur hjá Minecraft. Ein samsvarandi
 
 ### Onnur modd
 
-[Byggikoyringin](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) roynir samvirknið við Polymer, Krypton, PacketFixer og Fast IP Ping. Royndirnar fevna um tær útgávur og samansetingar, ið koyringin hevur valt. Kanna byggiúrslitini fyri ta útgávuna, tá tú kannar eina ávísa samanseting.
+[Onnur modd · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Fylg [vegleiðingini um feilfinning](#rk-troubleshooting), um ein feilur vísir seg í einum størri moddpakka. Upplýs øll útgávunummur hjá moddunum í fráboðanini.
 

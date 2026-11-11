@@ -127,7 +127,7 @@ Coneççione de red con RakNet pa cliente y çerbidore de Minecraft.
 
 ### ¡Berçión incompatible!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [Informa d&#x27;un errôh](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Lô autorê de mods pueden uçâh la [interfâh de ordenaçión de paquetê](#rk
 - [Dêccargâ](https://github.com/pjscruggs/raknetify2/releases)
 - [Código fuente](https://github.com/pjscruggs/raknetify2)
 - [Rehîttro de inçidençiâ](https://github.com/pjscruggs/raknetify2/issues)
-- [Comprobaçionê de compilaçión y compatibilidá](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [Otrô mods · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2 çe dîttribuye baho la [liçençia MIT](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) y conçerba lô abiçô de derexô de autôh orihinalê. Çu implementaçión de ré çe baça en Raknetify y en [netty-raknet](https://github.com/RelativityMC/netty-raknet).
 
@@ -441,9 +441,7 @@ Comprueba la compatibilidá de la berçión concreta que dêccargê. La rama de 
 
 ### Berçionê de Minecraft y de Java
 
-Pa Fabric, dêccarga el arxibo `compatibility.json` de la mîmma berçión que el JAR. Bûcca tu berçión de Minecraft en `gameVersions` y comprueba lô requiçitô de `depends` en la entrá corrêppondiente de `runtimes`. Êtte arxibo JSON çirbe de referençia y no açe farta colocâl-lo en la carpeta `mods`.
-
-Pa Forge, NeoForge y Spigot/Paper, conçurta lô requiçitô declaráô por el arxibo dîttribuío y lô que apareçen en çu páhina de dêccarga. Que un cargadôh çea compatible no garantiça que lo çea otro.
+[Berçionê de Minecraft y de Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 La berçión de Java que indica Raknetify2 êh er mínimo que neçeçita er môh. Minecraft o er cargadôh pueden requerîh una berçión mâh reçiente. Elihe una berçión de Java que cumpla lô trêh requiçitô.
 
@@ -459,7 +457,7 @@ Raknetify2 trâpporta er protocolo de huego de Minecraft. Pa conêttâh berçion
 
 ### Otrô mods
 
-El [fluho de compilaçión](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) incluye pruebâ de compatibilidá con Polymer, Krypton, PacketFixer y Fast IP Ping. Lâ pruebâ cubren lâ berçionê y combinaçionê çelêççionâh en eçe fluho. Pa imbêttigâh una combinaçión concreta, conçurta lô reçurtáô de compilaçión açoçiáô a la berçión que te intereçe.
+[Otrô mods · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Çi tienê problemâ en un paquete de mods mâh grande, çige la [gía de çoluçión de problemâ](#rk-troubleshooting). Indica en el informe lâ berçionê êççâttâ de tôh lô mods.
 

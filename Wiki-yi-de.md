@@ -127,7 +127,7 @@
 
 ### ינקאַמפּאַטאַבאַל ווערסיע!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [באריכט באַגז](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Raknetify2 איז אַ באַזונדערער צווײַג פֿון [Raknetify](
 - [אַראָפּלאָדן](https://github.com/pjscruggs/raknetify2/releases)
 - [קוואַל־קאָד](https://github.com/pjscruggs/raknetify2)
 - [פֿעלער־באַריכטן](https://github.com/pjscruggs/raknetify2/issues)
-- [צונויפֿשטעלן און פּרוּוון אויף קאָמפּאַטיביליטעט](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [אַנדערע מאָדס · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2 ווערט פֿאַרשפּרייט אונטער דער [MIT־ליצענץ](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) און היט אָפּ די אָריגינעלע אָנזאָגן וועגן מחבר־רעכט. זײַן נעץ־קאָד בויט זיך אויף Raknetify און [netty-raknet](https://github.com/RelativityMC/netty-raknet).
 
@@ -441,9 +441,7 @@ Raknetify2־קליענט --UDP--> Velocity אָדער BungeeCord --TCP--> הינ
 
 ### Minecraft־ און Java־ווערסיעס
 
-פֿאַר Fabric לאָדט אַראָפּ `compatibility.json` פֿון דער זעלבער אויסגאַבע ווי די JAR. זוכט אײַער Minecraft־ווערסיע אין `gameVersions`, דערנאָך זעט בײַ דער פּאַסיקער איינס אין `runtimes` וואָס שטייט אין `depends`. די JSON־טעקע איז אַ הילפֿסדאָקומענט. מע דאַרף זי נישט לייגן אין `mods`.
-
-פֿאַר Forge, NeoForge און Spigot/Paper קאָנטראָלירט די פֿאָדערונגען וואָס שטייען אויף דער טעקע און אויפֿן אָרט פֿון וואַנען איר לאָדט זי אַראָפּ. שטיצע אויף איין לאָדער באַווײַזט נישט אַז עס אַרבעט אויף אַן אַנדערן.
+[Minecraft־ און Java־ווערסיעס · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 די Java־ווערסיע וואָס Raknetify2 פֿאָדערט איז דער מינימום. Minecraft אָדער דער לאָדער קענען פֿאָדערן אַ נײַערע. קלײַבט אַ Java־ווערסיע וואָס פּאַסט פֿאַר אַלע דרײַ.
 
@@ -459,7 +457,7 @@ Raknetify2 פֿירט איבער דעם געוויינטלעכן שפּיל־פ�
 
 ### אַנדערע מאָדס
 
-דער [צונויפֿשטעל־פּראָצעס](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) פּרוּווט קאָמפּאַטיביליטעט מיט Polymer, Krypton, PacketFixer און Fast IP Ping. ער פּרוּווט די ווערסיעס און צונויפֿשטעלונגען וואָס זענען אויסגעקליבן פֿאַר יענעם גאַנג. פֿאַר אַ באַשטימטער קאָמבינאַציע זעט די רעזולטאַטן פֿונעם גאַנג וואָס געהערט צו דער אויסגאַבע.
+[אַנדערע מאָדס · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 בײַ אַ פֿעלער אין אַ גרעסערן מאָדפּאַק, זעט [הילף בײַ פּראָבלעמען](#rk-troubleshooting). רעכנט אויס אין אײַער באַריכט אַלע מאָדס מיט זייערע פּינקטלעכע ווערסיעס.
 

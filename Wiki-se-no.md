@@ -127,7 +127,7 @@ Bálvá / Velocity / BungeeCord
 
 ### Veršuvdna ii heive!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [Dieđit bugsaid](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Modaid ráhkadeaddjit sáhttet [páhkaid ortnega prográmmaráji](#rk-mod-integr
 - [Viečča](https://github.com/pjscruggs/raknetify2/releases)
 - [Gáldokoda](https://github.com/pjscruggs/raknetify2)
 - [Meattáhusdieđáhusat](https://github.com/pjscruggs/raknetify2/issues)
-- [Huksen ja buohtalasdoaibmama iskkadeapmi](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [Eará modat · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2 geavaha [MIT-liseanssa](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) ja seailluha álgoálgosaš dahkkivuoigatvuođadieđuid. Fierpmádatkoda lea huksejuvvon Raknetify ja [netty-raknet](https://github.com/RelativityMC/netty-raknet) vuođul.
 
@@ -441,9 +441,7 @@ Dárkkis aiddo dan veršuvnna oktiiheiveami maid viežžat. Ovdánahttinsuorggis
 
 ### Minecraft- ja Java-veršuvnnat
 
-Fabric várás viečča `compatibility.json` seamma almmuheamis go JAR-fiilla. Oza du Minecraft-veršuvnna `gameVersions` namahusas. Dárkkis dan maŋŋá `depends`-gáibádusaid heivvolaš merkošis `runtimes` vuolde. JSON-fiila lea geahččama várás. Dan ii dárbbaš bidjat `mods`-máhppii.
-
-Forge, NeoForge ja Spigot/Paper: dárkkis veršuvdnagáibádusaid fiillas ja dan viežžansiiddus. Doarjja ovtta modaid ládjejeaddjái ii duođaš ahte dat doaibmá maiddái eará ládjejeaddjiin.
+[Minecraft- ja Java-veršuvnnat · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 Raknetify2 nammaduvvon Java-veršuvdna lea vuolimuš lohpejuvvon veršuvdna. Minecraft dahje modaid ládjejeaddji sáhttá gáibidit ođđaseappo veršuvnna. Vállje Java-veršuvnna mii deavdá buot golbma gáibádusa.
 
@@ -459,7 +457,7 @@ Raknetify2 sirdá Minecraft:a dálá speallanprotokolla. Iešguđet Minecraft-ve
 
 ### Eará modat
 
-[Huksenbargu](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) geahččala Raknetify2 ovttas Polymer, Krypton, PacketFixer ja Fast IP Ping:in. Geahččaleamit gusket daidda veršuvnnaide ja buohtalastimiidda mat leat das válljejuvvon. Dárkkis veršuvnna huksenbohtosiid go dutkat dihto ovttastahttima.
+[Eará modat · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Jus meattáhus lea stuorát modapáhkas, čuovo [meattáhusaid ohcanbagadusa](#rk-troubleshooting). Merke buot modaid olles veršuvdnanummariid du dieđáhussii.
 

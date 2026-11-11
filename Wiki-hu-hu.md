@@ -127,7 +127,7 @@ Szerver / Velocity / BungeeCord
 
 ### Nem kompatibilis verzió!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [Hibajelentés](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ A mod alkotói használhatják a [csomagrendezési felületet](#rk-mod-integrati
 - [Letöltések](https://github.com/pjscruggs/raknetify2/releases)
 - [Forráskód](https://github.com/pjscruggs/raknetify2)
 - [Problémakövető](https://github.com/pjscruggs/raknetify2/issues)
-- [Építési és kompatibilitási ellenőrzések](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [Egyéb modok · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2 az [MIT licencet](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) használja és megőrzi az eredeti szerzői jogi megjegyzéseket. Hálózati implementációja a Raknetify-en és a [netty-raknet](https://github.com/RelativityMC/netty-raknet)-en épül.
 
@@ -441,9 +441,7 @@ Ellenőrizze a letöltött konkrét kiadás kompatibilitását. A fejlesztői á
 
 ### Minecraft és Java verziók
 
-Fabric esetén töltse le a `compatibility.json`-t ugyanazon a kiadásból, mint a JAR. Ellenőrizze a Minecraft verzióját a `gameVersions`-ben, majd ellenőrizze a `runtimes` alatt a megfelelő bejegyzést a `depends` követelményei szempontjából. Ez a JSON fájl hivatkozási dokumentum és nem kell a `mods` mappába helyezni.
-
-Forge, NeoForge és Spigot/Paper esetén ellenőrizze az artefaktus és letöltési lista által kijelölt verziókövetelményeket. Az egyik betöltőn való támogatás nem jelenti azt, hogy más betöltőn is van támogatás.
+[Minecraft és Java verziók · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 Raknetify2 által megjelölt Java követelménye a minimum. Minecraft vagy a betöltő újabb futási környezetet igényelhet. Válasszon olyan Java verziót, amely megfelel mindháromnak.
 
@@ -459,7 +457,7 @@ Raknetify2 hordozza Minecraft meglévő játékprotokollját. Más Minecraft ver
 
 ### Egyéb modok
 
-A [build folyamat](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) kompatibilitási ellenőrzéseket tartalmaz Polymer, Krypton, PacketFixer és Fast IP Ping segítségével. Ezek az ellenőrzések magukban foglalják az által a folyamat által kiválasztott verziókat és kombinációkat. Ellenőrizze egy kiadás hozzá tartozó build eredményeit, ha egy adott kombinációt vizsgál.
+[Egyéb modok · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Ha egy nagyobb modpack sikertelen, kövesse a [hibaelhárítási útmutatót](#rk-troubleshooting). Vegye figyelembe a teljes mod verziókat jelentésében.
 

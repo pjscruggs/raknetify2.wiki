@@ -127,7 +127,7 @@ Zerbitzaria / Velocity / BungeeCord
 
 ### Bertsio zaharkitua!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [Erroreak Salatu](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Mod aukeratzaileak [pakete ordenatzailearen bideratzea](#rk-mod-integration) era
 - [Deskargas](https://github.com/pjscruggs/raknetify2/releases)
 - [Kodea](https://github.com/pjscruggs/raknetify2)
 - [Problema-urteko bilardea](https://github.com/pjscruggs/raknetify2/issues)
-- [Konstrukzio eta egiaztapenak](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [Beste mod-ak · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2-ek [MIT lizentzia](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) erabiltzen du eta orokorreko eskubide-autoria mantentzen du. Bere egitura sarekoak Raknetify-an eta [netty-raknet](https://github.com/RelativityMC/netty-raknet) batean dagokionez.
 
@@ -441,9 +441,7 @@ Egiaztatu deskargatzen ari zaren bertsio jakin bateko bateragarritasuna. Garapen
 
 ### Minecraft eta Java bertsioak
 
-Fabric kasuan, deskargatu `compatibility.json` JARren bertsio beretik. Egiaztatu Minecraft bertsioa `gameVersions`-n, eta, ondoren, egiaztatu `runtimes`-en sarrera egokia `depends`-ren baldintzak betetzen dituen. JSON fitxategi hau erreferentzia-dokumentua da, eta ez du `mods` karpetara joan beharrik.
-
-Forge, NeoForge eta Spigot/Paper-rentzat, egiaztatu artefaktuak eta bere deskarga-zerrendak adierazitako bertsio-beharrizanak. Kargatzaile baten euskarri batek ez du beste baten euskarririk ezartzen.
+[Minecraft eta Java bertsioak · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 Raknetify2-k adierazitako Java-ren betebeharra gutxienekoa da. Minecraft-k edo kargatzaileak exekuzio-denbora berriagoa behar dezake. Hautatu hirurak betetzen dituen Java-ren bertsio bat.
 
@@ -459,7 +457,7 @@ Raknetify2-k Minecraft-ren joko-protokoloa darama. Minecraft-ren bertsio desberd
 
 ### Beste mod-ak
 
-[eraiki laneko fluxua](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml)-k Polymer, Krypton, PacketFixer eta Fast IP Ping-en bateragarritasun-egiaztapenak barne hartzen ditu. Egiaztapen horiek lan-fluxuak hautatutako bertsioak eta konbinazioak estaltzen dituzte. Egiaztatu bertsio bateko konpilazio-emaitzak konbinazio jakin bat aztertzean.
+[Beste mod-ak · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Modpack handi batean huts egitean, jarraitu [arazoak konpontzeko gida](#rk-troubleshooting)-ri. Sartu mod-aren bertsio osoak zure txostenean.
 

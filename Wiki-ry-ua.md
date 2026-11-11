@@ -127,7 +127,7 @@
 
 ### Несовмістна верзія!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [Ознамити хыбу](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Raknetify2 є самостойна галузь [Raknetify](https://github.com/R
 - [На стягованя](https://github.com/pjscruggs/raknetify2/releases)
 - [Жерельный код](https://github.com/pjscruggs/raknetify2)
 - [Дати знати за хыбу](https://github.com/pjscruggs/raknetify2/issues)
-- [Перевіркы збіркы и совмістности](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [Другі моды · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2 хоснує [ліценцію MIT](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) тай хоронит первісні записы за авторські права. Єго сітёва часть основана на Raknetify тай [netty-raknet](https://github.com/RelativityMC/netty-raknet).
 
@@ -441,9 +441,7 @@ Simple Voice Chat хоснує свуй плаґін проксі и UDP-пор�
 
 ### Верзії Minecraft и Java
 
-Про Fabric стягніт `compatibility.json` із того самого выданя, што и JAR. Найдіт свою верзію Minecraft у `gameVersions`, а пак позріт вымогы `depends` у удповідному записови `runtimes`. Сись JSON про справку, класти го у тийку `mods` не треба.
-
-Про Forge, NeoForge и Spigot/Paper провірте вымогы ку верзіям у самому файлови и на сторунці стягованя. Што фунґує на єдному ладовачови, не мусит и на другому.
+[Верзії Minecraft и Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 Raknetify2 указує май низку допустиму верзію Java. Minecraft авадь ладовач годен просити май нову. Уберіт Java, котра удповідать вшыткым трём.
 
@@ -459,7 +457,7 @@ Raknetify2 переносить тото же бавочноє сполучов�
 
 ### Другі моды
 
-[Процес зборкы](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) має пробы совмістности з Polymer, Krypton, PacketFixer тай Fast IP Ping. Сі пробы обымают верзії и комбінації, убрані у тому процесови. Про певну комбінацію позріт выслід зборкы свого выданя.
+[Другі моды · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Кой хыба стає ся у великому комплетови модів, позріт [пораду за гляданя хыбы](#rk-troubleshooting). У удозві дайте повні верзії модів.
 

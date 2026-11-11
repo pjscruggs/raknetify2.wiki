@@ -127,7 +127,7 @@ Servouer / Velocity / BungeeCord
 
 ### Meniere pouint d&#x27;amain !
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [Raporter un bug](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Les ecrivous de mods peûvent empllayer l'[interfaçe de l'ordre des paqhets](#r
 - [Decherjements](https://github.com/pjscruggs/raknetify2/releases)
 - [Code de sourçe](https://github.com/pjscruggs/raknetify2)
 - [Suivi des bugs](https://github.com/pjscruggs/raknetify2/issues)
-- [Essàis de compilacion et de compatibilitë](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [Aotrs mods · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2 é donë d'o la [liçence MIT](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) et garde les mencions de drets d'aoteûr d'orine. Sa partië de rezë s'apeûye su Raknetify et [netty-raknet](https://github.com/RelativityMC/netty-raknet).
 
@@ -441,9 +441,7 @@ Aviséz si c'ét ben la version qe v'decherjéz qi ét d'amain o voutr instalaci
 
 ### Versions de Minecraft et de Java
 
-Pour Fabric, decherjéz `compatibility.json` de la méme version qe le JAR. Qeréz vôtr version de Minecraft den `gameVersions`, pués aviséz ce qe `depends` demande den l'entrée qhi va d'o li den `runtimes`. Le fichier JSON vaut coume reference, v'n'avéz pouint a le mettr den le dossouer `mods`.
-
-Pour Forge, NeoForge et Spigot/Paper, aviséz les versions demandées par le fichier publëyë et par sa paje de decherjement. Si ça marche o un cherjou, ça ne dit pouint qe ça marchera o un aotr.
+[Versions de Minecraft et de Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 La version de Java qe Raknetify2 demande ét la pus basse admize par le mod. Minecraft ou le cherjou peûvent demander eune version pus nouvelle. Chouézisséz eune version de Java d'amain o les trays.
 
@@ -459,7 +457,7 @@ Raknetify2 porte le protocole de jouerie qi ét deja den Minecraft. Pour jouindr
 
 ### Aotrs mods
 
-Le [travalh de compilacion](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) essàie entre aotrs Polymer, Krypton, PacketFixer et Fast IP Ping. Les essàis portent su les versions et les assemblées chouézies pour ce travâil-la. Pour saveir ce qi s'ét passé o eune assemblée ao juste, aviséz les resurtats de compilacion de la version qi v'interesse.
+[Aotrs mods · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Si un modpack pus grand v'fait un problême, sévéz le [gide pour depatouiller les problêmes](#rk-troubleshooting). En le raportant, donéz les versions au juste de tous les mods.
 

@@ -127,7 +127,7 @@
 
 ### نسخه ناسازگار!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [گزارش باگ بازی](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Raknetify2 شاخه‌ای از [Raknetify](https://github.com/RelativityMC/rakn
 - [لینک‌ها](https://github.com/pjscruggs/raknetify2/releases)
 - [کد منبع](https://github.com/pjscruggs/raknetify2)
 - [ردیابی مسئله‌ها](https://github.com/pjscruggs/raknetify2/issues)
-- [ساخت و بررسی سازگاری‌ها](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [مدیریت‌های دیگر · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2 از [قانون مجوز MIT](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) استفاده می‌کند و اعلانات حق نشر اصلی را حفظ می‌کند. پیاده‌سازی شبکه‌ای آن بر پایه Raknetify و [netty-raknet](https://github.com/RelativityMC/netty-raknet) است.
 
@@ -441,9 +441,7 @@ Simple Voice Chat از پلاگین پروکسی و پورت UDP مخصوص به
 
 ### نسخه‌های Minecraft و Java
 
-برای نسخه Fabric، `compatibility.json` را از همان نسخه JAR دانلود کنید. نسخه Minecraft خود را در `gameVersions` بررسی کنید، سپس در بخش مربوطه در `runtimes` به دنبال الزامات `depends` آن بگردید. این فایل JSON یک سند مرجع است و نیازی به قرار گرفتن در پوشه `mods` ندارد.
-
-برای Forge، NeoForge و Spigot/Paper، نسخه‌های لازم را هم در مشخصات فایل و هم در صفحهٔ دانلود آن بررسی کنید. کار کردن ماد با یک بارگذار، سازگاری آن با بارگذار دیگری را تضمین نمی‌کند.
+[نسخه‌های Minecraft و Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 نسخهٔ Java که Raknetify2 اعلام می‌کند حداقل نسخهٔ لازم است. ممکن است Minecraft یا بارگذار ماد به محیط اجرای جدیدتری نیاز داشته باشد. نسخه‌ای از Java را انتخاب کنید که نیاز هر سه را برآورده کند.
 
@@ -459,7 +457,7 @@ Raknetify2 پروتکل بازی موجود در Minecraft را حمل می‌ک
 
 ### مدیریت‌های دیگر
 
-در [فرایند ساخت](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml)، سازگاری با Polymer، Krypton، PacketFixer و Fast IP Ping بررسی می‌شود. این آزمون‌ها نسخه‌ها و ترکیب‌های انتخاب‌شده در همان فرایند را پوشش می‌دهند. برای بررسی ترکیبی مشخص، نتایج ساخت مربوط به همان نسخه را ببینید.
+[مدیریت‌های دیگر · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 برای خرابی در یک مادپک بزرگتر، راهنمای عیب‌یابی [اینجا](#rk-troubleshooting) را دنبال کنید. نسخه‌های کامل مادها را در گزارش خود بگنجانید.
 

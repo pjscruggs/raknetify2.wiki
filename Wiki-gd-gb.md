@@ -127,7 +127,7 @@ Frithealaiche / Velocity / BungeeCord
 
 ### Tionndadh neo-chòrdail!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [Dèan aithris air bugaichean](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Cleachdaidh Raknetify2 RakNet thairis air UDP airson geamannan ioma-chluicheadai
 - [Luchdaich sìos](https://github.com/pjscruggs/raknetify2/releases)
 - [Còd-source](https://github.com/pjscruggs/raknetify2)
 - [Rianaire nan duilgheadasan](https://github.com/pjscruggs/raknetify2/issues)
-- [Sgrùdaidhean togail is co-chòrdalachd](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [Modaichean eile · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Bidh Raknetify2 a' cleachdadh an [MIT license](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) agus a' cumail na h-àireamhan còir-bhòtaidh tùsail. Tha a chur an gnìomh lìonra air a thogail air Raknetify agus [netty-raknet](https://github.com/RelativityMC/netty-raknet).
 
@@ -441,9 +441,7 @@ Thoir sùil air co-fhreagarrachd airson an t-sgaoilidh a tha thu a' luchdadh a-n
 
 ### Tionndaidhean Minecraft agus Java
 
-Airson Fabric, luchdaich sìos `compatibility.json` bhon t-sgaoilidh a tha air a' JAR. Thoir sùil air an dreach Minecraft agad ann an `gameVersions`, an uair sin thoir sùil air an t-ionad iomchaidh fo `runtimes` airson na feumalachdan `depends` aige. 'S e sgrìobhainn tagraidh a th' anns an fhaidhle JSON seo agus chan fheum thu a dhol dhan phasgan `mods`.
-
-Airson Forge, NeoForge, agus Spigot/Paper, thoir sùil air na feumalachdan airson an tionndadh a tha air a dhearbhadh leis an eileamaid agus liosta a luchdaidh a-nuas. Chan eil taic air aon luchdadair a' cur taic air an fhear eile.
+[Tionndaidhean Minecraft agus Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 'S e an ìre as ìsle a th' anns a' riatanas Java a dh'ainmich Raknetify2. Dh'fhaoidte gum feum Minecraft no an luchdadair runtime nas ùire. Tagh tionndadh de Java a fhreagras air a h-uile triùir.
 
@@ -459,7 +457,7 @@ Tha Raknetify2 a' giùlan pròtacal geama Minecraft a tha ann an-dràsta. Ma tha
 
 ### Modaichean eile
 
-Tha an [build workflow](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) a' gabhail a-steach sgrùdadh co-fhreagarrachd a' toirt a-steach Polymer, Krypton, PacketFixer, agus Fast IP Ping. Tha na deuchainnean sin a' cuimseachadh air na dreachan is na co-bhonn a thagh an t-sruth-obrach. Thoir sùil air na toraidhean a tha co-cheangailte ri tiodhlac nuair a tha thu a' sgrùdadh co-bhonn air leth.
+[Modaichean eile · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Ma tha mearachd ann an modpack nas motha, lean an [troubleshooting guide](#rk-troubleshooting). Cuir a h-uile dreach de mod san aithris agad.
 

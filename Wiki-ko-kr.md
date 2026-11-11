@@ -127,7 +127,7 @@ Minecraft 클라이언트와 서버를 RakNet으로 연결합니다.
 
 ### 호환되지 않는 버전입니다!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [버그 제보하기](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Raknetify2는 ishland이 처음 개발한 [Raknetify](https://github.com/Relativ
 - [다운로드](https://github.com/pjscruggs/raknetify2/releases)
 - [소스 코드](https://github.com/pjscruggs/raknetify2)
 - [이슈 추적기](https://github.com/pjscruggs/raknetify2/issues)
-- [빌드 및 호환성 확인](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [기타 모드들 · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2는 [MIT 라이선스](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE)를 사용하며 원본 저작권 표시를 그대로 유지합니다. 이 네트워킹 구현은 Raknetify와 [netty-raknet](https://github.com/RelativityMC/netty-raknet)를 기반으로 합니다.
 
@@ -441,9 +441,7 @@ IPv4 포워딩으로 포트 번호가 변경된 경우, 플레이어들이 접�
 
 ### Minecraft 및 Java 버전
 
-Fabric의 경우, JAR와 동일한 릴리스에서 `compatibility.json`을 다운로드하세요. `gameVersions`에 있는 Minecraft 버전을 확인한 후, `runtimes` 아래의 관련 항목에서 `depends` 요구 사항을 확인하세요. 이 JSON 파일은 참조 문서이므로 `mods` 폴더에 넣을 필요는 없습니다.
-
-Forge, NeoForge, 그리고 Spigot/Paper의 경우, 아티팩트와 그 다운로드 목록에 명시된 버전 요구 사항을 확인하십시오. 한 로더에서의 지원이 다른 로더에서도 지원을 보장하지 않습니다.
+[Minecraft 및 Java 버전 · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 Raknetify2가 명시한 Java 요구 사항은 최소 요구 사항입니다. Minecraft나 로더는 더 새로운 런타임을 필요로 할 수 있습니다. 세 가지 요구 사항을 모두 충족하는 Java 버전을 선택하세요.
 
@@ -459,7 +457,7 @@ Raknetify2는 Minecraft의 기존 게임 프로토콜을 지원합니다. 다른
 
 ### 기타 모드들
 
-[빌드 워크플로우](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml)에는 Polymer, Krypton, PacketFixer, Fast IP Ping을 포함한 호환성 검사가 포함됩니다. 이러한 검사는 워크플로우에서 선택된 버전과 조합을 포함합니다. 특정 조합에 대해 조사할 때는 해당 릴리스와 관련된 빌드 결과를 확인해야 합니다.
+[기타 모드들 · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 대규모 모드팩에서 문제가 발생한 경우, [푸시업 가이드](#rk-troubleshooting)를 따르세요. 보고서에 모드의 전체 버전을 포함시켜 주세요.
 

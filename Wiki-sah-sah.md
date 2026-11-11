@@ -127,7 +127,7 @@ Minecraft клиенттарын уонна сервердэрин RakNet нөҥ
 
 ### Биэрсийэ сөп түбэспэт!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [Сыыһаһыны буллугут?](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Raknetify2 – ishland оҥорбут [Raknetify](https://github.com/RelativityM
 - [Хачайдааһын](https://github.com/pjscruggs/raknetify2/releases)
 - [Саҕалааһын куода](https://github.com/pjscruggs/raknetify2)
 - [Сыыһалар тиһиктэрэ](https://github.com/pjscruggs/raknetify2/issues)
-- [Хомууру уонна сөп түбэһиини бэрэбиэркэлээһин](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [Атын модтар · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2 [MIT лиссиэнсийэтин](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) туһанар, бастакы ааптар быраабын иһитиннэриилэрин хаалларар. Ситим чааһа Raknetify уонна [netty-raknet](https://github.com/RelativityMC/netty-raknet) олоҕор оҥоһуллубут.
 
@@ -441,9 +441,7 @@ IPv4 тиэрдиитэ порт нүөмэрин уларыттаҕына, оо
 
 ### Minecraft уонна Java биэрсийэлэрэ
 
-Fabric-ка `compatibility.json` билэни JAR баар ол таһаарыытыттан ылыҥ. Бэйэҕит Minecraft биэрсийэҕитин `gameVersions` иһигэр булуҥ, онтон `runtimes` сөптөөх суруутугар `depends` ирдэбиллэрин көрүҥ. Бу JSON билэ биллэрэргэ эрэ аналлаах, `mods` паапкатыгар уурар наадата суох.
-
-Forge, NeoForge уонна Spigot/Paper-га билэ бэйэтигэр уонна хачайдааһын сирэйигэр ыйыллыбыт биэрсийэ ирдэбиллэрин көрүҥ. Биир киллэрээччигэ үлэлиирэ атын киллэрээччигэ эмиэ үлэлиэ диэн буолбат.
+[Minecraft уонна Java биэрсийэлэрэ · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 Raknetify2 ыйар Java биэрсийэтэ – сөптөөх биэрсийэлэр саамай эргэлэрэ. Minecraft эбэтэр киллэрээччи саҥараах Java-ны ирдиэн сөп. Үс ирдэбили барытын толорор биэрсийэни талыҥ.
 
@@ -459,7 +457,7 @@ Raknetify2 Minecraft бэйэтин оонньуу боротокуолунан 
 
 ### Атын модтар
 
-[Хомуур үлэтэ](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) Polymer, Krypton, PacketFixer уонна Fast IP Ping модтары кытта сөп түбэһиини тургутар. Тургутуу онно талыллыбыт биэрсийэлэри уонна холбуу туруоруулары эрэ хапсар. Чуолаан биир холбоону көрөргүтүгэр ол таһаарыы хомуурун түмүгүн көрүҥ.
+[Атын модтар · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Улахан мод хомууругар сыыһа таҕыстаҕына, [сыыһаны булуу ыйыытын](#rk-troubleshooting) көрүҥ. Иһитиннэриигэ модтар толору биэрсийэлэрин ыйыҥ.
 

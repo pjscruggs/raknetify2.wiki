@@ -127,7 +127,7 @@ servero / Velocity / BungeeCord
 
 ### ca to&#x27;ebo tugni favytcini .a&#x27;e
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [ternoi lo srera](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ lo finti be lo nunkei jmina cu kakne lo ka pilno [lo bakfu porsi jorne](#rk-mod-
 - [lo se kibycpa](https://github.com/pjscruggs/raknetify2/releases)
 - [lo samselpla](https://github.com/pjscruggs/raknetify2)
 - [lo vreji be lo samcfi](https://github.com/pjscruggs/raknetify2/issues)
-- [lo nu zbasu e lo nu cipra lo ka sarxe](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [lo drata nunkei jmina · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 la'oi Raknetify2 cu pilno [lo ke MIT jaspu](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) gi'e ralte lo krasi selci'a be lo ka ponse lo samselpla .i la'oi Raknetify e [la'oi netty-raknet](https://github.com/RelativityMC/netty-raknet) cu jicmu lo benji samtci
 
@@ -441,9 +441,7 @@ ko cipra lo nu sarxe kei le versiio poi do kibycpa ke'a .i le jmina gunka jimca 
 
 ### lo Minecraft versiio e lo Java versiio
 
-fi la'oi Fabric ko kibycpa `compatibility.json` le mintu gubni versiio be le JAR .i ko sisku le do Minecraft versiio fi `gameVersions` .i ba bo ko lanli `depends` pe le sarxe cmima be `runtimes` .i le JSON datnyvei cu ve tcidu .i na sarcu lo nu punji ri le `mods` datnyveiste
-
-fi la'oi Forge e la'oi NeoForge e la'oi Spigot/Paper ko lanli le versiio nitcu poi le se zbasu e le kibycpa papri cu notci ke'a .i lo nu pa co'a samtci cu mapti na nibli lo nu lo drata co'a samtci cu mapti
+[lo Minecraft versiio e lo Java versiio · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 le Java versiio poi la'oi Raknetify2 cu notci ke'a cu mleca jimte .i la'oi Minecraft a le co'a samtci ka'e nitcu lo cnino mau versiio .i ko cuxna le Java versiio poi mapti ro le ci nitcu
 
@@ -459,7 +457,7 @@ la'oi Raknetify2 cu benji le datni be lo fadni Minecraft nunkei tadji .i lo nu j
 
 ### lo drata nunkei jmina
 
-[lo nu zbasu kei pluta](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) cu vasru lo cipra be lo nu sarxe la'oi Polymer e la'oi Krypton e la'oi PacketFixer e la'o gy. Fast IP Ping .gy. .i le cipra cu srana le se cuxna versiio e le se cuxna gunma .i mu'i lo nu lanli lo gunma kei ko cipra le zbasu te jalge be le ri gubni versiio
+[lo drata nunkei jmina · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 va'o lo nu lo barda jmina gunma cu spofu kei ko tcidu [lo ve ctuca be lo nu cfikalte](#rk-troubleshooting) .i ko jmina ro jmina versiio le notci
 

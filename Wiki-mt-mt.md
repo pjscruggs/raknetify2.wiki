@@ -127,7 +127,7 @@ Server / Velocity / BungeeCord
 
 ### Verżjoni inkompatibbli!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [Irrapporta Żbalji](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ L-awturi tal-mod jistgħu jużaw iż-[interface tal-ordni tal-pakketti](#rk-mod-
 - [Downloads](https://github.com/pjscruggs/raknetify2/releases)
 - [Kodiċi tas-sors](https://github.com/pjscruggs/raknetify2)
 - [Issue tracker](https://github.com/pjscruggs/raknetify2/issues)
-- [Verifiki tal-bini u tal-kompatibilità](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [Mods oħrajn · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2 juża l-[Liċenzja MIT](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) u żżomm l-avviżi tad-drittijiet tal-awtur oriġinali.Implimentazzjoni tan-netwerking tiegħu jibni fuq Raknetify u [netty-raknet](https://github.com/RelativityMC/netty-raknet).
 
@@ -441,9 +441,7 @@ Iċċekkja l-kompatibbiltà għar-rilaxx partikolari li tniżżel.Il-fergħa tal
 
 ### Verżjonijiet Minecraft u Java
 
-Għal Fabric, tniżżel `compatibility.json` mill-istess rilaxx bħala l-JAR.Iċċekkja l-verżjoni Minecraft tiegħek fi `gameVersions`, imbagħad iċċekkja l-entrata rilevanti taħt `runtimes` għar-rekwiżiti `depends` tagħha.Dan il-fajl JSON huwa dokument ta' referenza u m'għandux għalfejn imorru fil-folder `mods`.
-
-Għal Forge, NeoForge, u Spigot/Paper, iċċekkja r-rekwiżiti tal-verżjoni ddikjarati mill-artifact u l-lista tal-download tagħha.Sostenn fuq loader wieħed ma jistabbilixxix appoġġ fuq ieħor.
+[Verżjonijiet Minecraft u Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 Ir-rekwiżit tal-Java ddikjarat minn Raknetify2 huwa l-minimu tiegħu. Minecraft jew il-loader jista' jkollu bżonn runtime aktar ġdid. Agħżel verżjoni tal-Java li tissodisfa t-tlieta kollha.
 
@@ -459,7 +457,7 @@ Raknetify2 iġorr il-protokoll tal-logħba eżistenti ta' Minecraft.Il-konnessjo
 
 ### Mods oħrajn
 
-Iż-[jibnu fluss tax-xogħol](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) jinkludi kontrolli ta' kompatibilità li jinvolvu Polymer, Krypton, PacketFixer, u Fast IP Ping. Dawk il-kontrolli jkopru l-verżjonijiet u l-kombinazzjonijiet magħżula mill-fluss tax-xogħol. Iċċekkja r-riżultati assoċjati tal-bini ta' rilaxx meta tinvestiga kombinazzjoni partikolari.
+[Mods oħrajn · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Għal falliment f'modpack akbar, segwi l-[gwida għall-issolvi l-problemi](#rk-troubleshooting).Inkludi l-verżjonijiet mod kompluti fir-rapport tiegħek.
 

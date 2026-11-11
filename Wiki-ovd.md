@@ -127,7 +127,7 @@ Server / Velocity / BungeeCord
 
 ### Inkompatibel versiuon!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [Eð so ir tuokut ir](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Du so djär modd beller bruk [grensnittið fer pakietuordningg](#rk-mod-integrat
 - [Leð nið](https://github.com/pjscruggs/raknetify2/releases)
 - [Kjeldkod](https://github.com/pjscruggs/raknetify2)
 - [Felrapporter](https://github.com/pjscruggs/raknetify2/issues)
-- [Byggj og prov um eð funggirer ijuop](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [Andrer moddar · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2 bruker [MIT-licensn](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) og ar kvar diem ursprunglig uppjiptum um uppovsrätt. Kodn fer nettrafik byggjer ą̊ Raknetify og [netty-raknet](https://github.com/RelativityMC/netty-raknet).
 
@@ -441,9 +441,7 @@ Sją̊ wen so styödjs i just den utgåva du leð nið. Utviklingsgreinę beller
 
 ### Minecraft- og Java-versiuoner
 
-Fer Fabric, leð nið `compatibility.json` frǫ summ utgåva so JAR-filę. Fin din Minecraft-versiuon under `gameVersions` og läs sę `depends` fer rett rad under `runtimes`. JSON-filę ir te läså. Du biöver it leggå en i `mods`.
-
-Fer Forge, NeoForge og Spigot/Paper, läs versiuonskrava i filę og ą̊ nidladdningssiðun. Fer at eð funggirer min ien laddar ir eð int säkert at eð funggirer min ien anan.
+[Minecraft- og Java-versiuoner · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 Raknetify2 taler um lägste Java-versiuon eð dug bruka. Minecraft eld laddarn beller kriev įe nyer versiuon. Wel ien so dug fer all trį.
 
@@ -459,7 +457,7 @@ Raknetify2 stjikker Minecrafts spileprotokoll so eð ir. Fer te koppel ijuop uol
 
 ### Andrer moddar
 
-[Byggkörninggę](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) prover um Polymer, Krypton, PacketFixer og Fast IP Ping funggir ijuop min Raknetify2. Provę djäll versiuoner og kombinationer wald fer den körninggę. Um du ar probliem min iene viss kombination, läs resultatę fer byggę so öyr að utgåvun.
+[Andrer moddar · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Fer fel i iett stur modpakiet, fuolj [Fin fel](#rk-troubleshooting). Nemn all moddar og dier full versiuonsnummer i rapportem.
 

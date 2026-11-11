@@ -127,7 +127,7 @@ Server / Velocity / BungeeCord
 
 ### Nekompatibilna versija!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [Donesi o pogrěškah](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Avtori modov mogut [interfejsom poredka paketov](#rk-mod-integration) objaviti z
 - [Sklad fajlov](https://github.com/pjscruggs/raknetify2/releases)
 - [Izvorny kod](https://github.com/pjscruggs/raknetify2)
 - [Spisok pogrěšek](https://github.com/pjscruggs/raknetify2/issues)
-- [Prověrky sbiranja i kompatibilnosti](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [Druge mody · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2 uživaje [licenciju MIT](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) i ostavljaje izvorne uvědomjenja o avtorskom pravu. Jegova sěteva čest opiraje se na Raknetify i [netty-raknet](https://github.com/RelativityMC/netty-raknet).
 
@@ -441,9 +441,7 @@ Prověri kompatibilnost konkretnogo izdanja, ktoro skačeš. Razvojna větv mož
 
 ### Versije Minecrafta i Java
 
-Dlja Fabric skačaj `compatibility.json` iz togo že izdanja, iz ktorogo jest JAR. Najdi svoju versiju Minecrafta v `gameVersions`, potom v odgovornom zapisu `runtimes` pogledi potrěbnosti v `depends`. Sej fajl JSON jest dlja informacije. Ne trěba klasti jego v papku `mods`.
-
-Dlja Forge, NeoForge i Spigot/Paper pogledi potrěbne versije v samom fajlu i na stranici skačanja. To, že mod rabotaje na jednom nalagaču, ne garantiruje, že bude rabotati na drugom.
+[Versije Minecrafta i Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 Raknetify2 ukazyvaje najnižšu potrěbnu versiju Java. Minecraft ili nalagač može potrěbovati novějšu versiju. Izberi versiju Java, ktora izpolnjaje vse tri uslovja.
 
@@ -459,7 +457,7 @@ Raknetify2 prěnosi obstoječi igrovy protokol Minecrafta. Dlja sjedinjenja razl
 
 ### Druge mody
 
-[Proces sbiranja](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) prověrjaje kompatibilnost s Polymer, Krypton, PacketFixer i Fast IP Ping. Te proby obhvatyvajut versije i kombinacije izbrane v tom procesu. Dlja konkretnogo slučaja pogledi rezultaty sbiranja svojego izdanja.
+[Druge mody · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Ako pogrěška pojavjaje se v bolšej sbirkě modov, slěduj [rukovodstvu o iskanju pogrěšek](#rk-troubleshooting). V oglašenju napiši polne versije modov.
 

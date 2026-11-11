@@ -127,7 +127,7 @@ Minecraft клиент болон серверт зориулсан RakNet сү�
 
 ### Тохиромжгүй хувилбар!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [Алдаа мэдээллэх](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Raknetify2 нь ishland-аар анх хөгжүүлсэн [Raknetify](https://g
 - [Татаж авах](https://github.com/pjscruggs/raknetify2/releases)
 - [Эх үүсвэр код](https://github.com/pjscruggs/raknetify2)
 - [Асуудлын хяналт](https://github.com/pjscruggs/raknetify2/issues)
-- [Бүтээн босголт ба нийцтэй байдлын шалгалт](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [Бусад mod-ууд · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2 нь [MIT лиценз](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE)-ийг ашигладаг бөгөөд анхны зохиогчийн эрхийн мэдэгдлүүдийг хадгална. Түүний сүлжээний хэрэгжилт нь Raknetify болон [netty-raknet](https://github.com/RelativityMC/netty-raknet)-д тулгуурладаг.
 
@@ -441,9 +441,7 @@ IPv4 болон IPv6 хаяг хоёуланг нь нийтлэх хостны 
 
 ### Minecraft болон Java хувилбарууд
 
-Fabric-д, JAR-ийн ижил хувилбараас `compatibility.json`-ийг татаж аваарай. `gameVersions`-д байгаа Minecraft-ийн хувилбараа шалгана уу, дараа нь `runtimes`-ийн доорх хамааралтай тохиргоог нь `depends` шаардлагыг нь шалгана уу. Энэхүү JSON файл нь зайлшгүй биш тайлбарлах баримт бичиг бөгөөд `mods` фолдерт байрлах шаардлагагүй.
-
-Forge, NeoForge, болон Spigot/Paper-ийн хувьд, артефакт болон түүний татаж авах жагсаалтаар зарлагдсан хувилбарын шаардлагыг шалгана уу. Нэг лоадер дээрх дэмжлэг нь нөгөө дээрх дэмжлэгийг бий болгохгүй.
+[Minecraft болон Java хувилбарууд · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 Raknetify2-ийн Java шаардлага нь хамгийн бага хэмжээ юм. Minecraft эсвэл loader нь шинэчлэгдсэн runtime-ийг шаардах боломжтой. Гурав бүрийг хангасан Java хувилбарыг сонгоно уу.
 
@@ -459,7 +457,7 @@ Raknetify2 нь Minecraft-ийн одоо байгаа тоглоомын про
 
 ### Бусад mod-ууд
 
-[Бүтэц ажлын урсгал](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) нь Polymer, Krypton, PacketFixer, болон Fast IP Ping-ийн оролцоотой нийцлийн шалгалтыг багтаадаг. Эдгээр шалгалтууд нь ажлын урсгал баталсан хувилбарууд болон хослолуудыг хамардаг. Тодорхой хослолыг шалгах үедээ тухайн хувилбарын холбогдох бүтцийн үр дүнг шалгана уу.
+[Бусад mod-ууд · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Хэрэв том modpack-д алдаа гарвал [асуудал шийдвэрлэх заавар](#rk-troubleshooting)-ыг дагана уу. Тайлангаа бүрэн mod хувилбаруудыг оруулна уу.
 

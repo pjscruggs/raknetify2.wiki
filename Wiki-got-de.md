@@ -127,7 +127,7 @@ RakNet 𐌲𐌰𐌷𐌰𐍆𐍄𐌴𐌹𐌸 𐌰𐌽𐌳𐌽𐌿𐌼𐌾𐌰𐌽
 
 ### 𐌿𐍃𐌼𐌴𐍂𐌴𐌹𐌽𐍃 𐌿𐌽𐌲𐌰𐍄𐌹𐌻𐌰!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [𐌰𐌹𐍂𐌶𐌹𐌸𐍉𐍃 𐌿𐍃𐍃𐍀𐌹𐌻𐌻𐍉𐌽](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Raknetify2 𐌹𐍃𐍄 𐌰𐍃𐍄𐍃 𐍃𐌿𐌽𐌳𐍂𐍉 𐌲𐌰𐍅�
 - [𐍆𐌰𐌾𐌻𐌰 𐌿𐍆𐌰𐍂𐌱𐌰𐌹𐍂𐌰𐌽](https://github.com/pjscruggs/raknetify2/releases)
 - [𐌱𐍂𐌿𐌽𐌽𐌰𐌺𐍉𐌳𐌰](https://github.com/pjscruggs/raknetify2)
 - [𐌰𐌽𐌰𐌼𐌴𐌻𐌴𐌹𐌽 𐌰𐌹𐍂𐌶𐌴𐌹𐌽𐍉](https://github.com/pjscruggs/raknetify2/issues)
-- [𐌲𐌰𐌺𐌿𐍃𐍄𐌴𐌹𐍃 𐍅𐌰𐌿𐍂𐍃𐍄𐍅𐌹𐍃 𐌾𐌰𐌷 𐌲𐌰𐍄𐌹𐌻𐍉𐌽𐌰𐍃𐍃𐌰𐌿𐍃](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [𐌰𐌽𐌸𐌰𐍂𐌰 𐌼𐍉𐌳 · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2 𐌷𐌰𐌱𐌰𐌹𐌸 [𐌿𐍃𐌻𐌰𐌿𐌱𐌴𐌹𐌽 MIT](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) 𐌾𐌰𐌷 𐍆𐌰𐍃𐍄𐌰𐌹𐌸 𐌸𐍉𐍃 𐍆𐍂𐌿𐌼𐌹𐍃𐍄𐍉𐌽𐍃 𐌰𐌽𐌰𐌼𐌴𐌻𐌾𐌰𐌹𐍃 𐌱𐌹 𐌱𐍉𐌺𐌰𐌹𐌱𐌰𐌿𐌸𐌰𐌹. 𐌽𐌰𐍄𐌾𐌰𐍅𐌰𐌿𐍂𐍃𐍄𐍅𐌹 𐌹𐍃 𐍄𐌹𐌼𐍂𐌹𐌳𐌰 𐌹𐍃𐍄 𐌰𐌽𐌰 Raknetify 𐌾𐌰𐌷 [netty-raknet](https://github.com/RelativityMC/netty-raknet).
 
@@ -441,9 +441,7 @@ Simple Voice Chat 𐌰𐌽𐌰 Velocity 𐌾𐌰𐌷 BungeeCord 𐌱𐍂𐌿𐌺
 
 ### 𐌿𐍃𐌼𐌴𐍂𐌴𐌹𐌽𐍉𐍃 Minecraft 𐌾𐌰𐌷 Java
 
-𐍆𐌰𐌿𐍂 Fabric 𐌿𐍆𐌰𐍂𐌱𐌰𐌹𐍂 `compatibility.json` 𐌿𐍃 𐍃𐌰𐌼𐍉𐌽 𐌿𐍃𐌼𐌴𐍂𐌴𐌹𐌽𐌰𐌹 𐍃𐍅𐌴 𐍆𐌰𐌾𐌻 JAR. 𐍃𐌰𐌹𐍈 𐌿𐍃𐌼𐌴𐍂𐌴𐌹𐌽 Minecraft 𐌹𐌽 `gameVersions`, 𐌸𐌰𐌸𐍂𐍉𐌷 𐍃𐌰𐌹𐍈 `depends` 𐌹𐌽 𐌲𐌰𐍂𐌰𐌹𐌷𐍄𐌰𐌹 𐌰𐌽𐌰𐌼𐌴𐌻𐌾𐌰𐌹 𐌿𐌽𐌳𐌰𐍂 `runtimes`. 𐌸𐌰𐍄𐌰 𐍆𐌰𐌾𐌻 JSON 𐌹𐍃𐍄 𐌱𐍉𐌺𐍉𐍃 𐌳𐌿 𐌰𐌽𐌰𐌺𐌿𐌽𐌽𐌰𐌽. 𐌽𐌹 𐍃𐌺𐌰𐌻 𐌻𐌰𐌲𐌾𐌰𐌽 𐌹𐍄𐌰 𐌹𐌽 𐍆𐌰𐌻𐌸𐌾𐍉𐌽 `mods`.
-
-𐍆𐌰𐌿𐍂 Forge, NeoForge 𐌾𐌰𐌷 Spigot/Paper 𐍃𐌰𐌹𐍈 𐍈𐌰𐍂𐌾𐌹𐌶𐍉 𐌿𐍃𐌼𐌴𐍂𐌴𐌹𐌽𐌰𐌹𐍃 𐌸𐌰𐌿𐍂𐍆𐍄𐍃 𐌹𐍃𐍄 𐌱𐌹 𐍆𐌰𐌾𐌻𐌰 𐌾𐌰𐌷 𐌱𐌹 𐌰𐌽𐌰𐌼𐌴𐌻𐌾𐌰𐌹 𐌿𐍆𐌰𐍂𐌱𐌰𐌿𐍂𐌰𐌹𐍃. 𐍅𐌰𐌿𐍂𐌺𐌾𐌰𐌽 𐌸𐌰𐌹𐍂𐌷 𐌰𐌹𐌽𐌰𐌽𐌰 𐌰𐍄𐌱𐌰𐌹𐍂𐌰𐌽𐌳 𐌽𐌹 𐌲𐌰𐍄𐌰𐌹𐌺𐌽𐌴𐌹𐌸 𐌴𐌹 𐍅𐌰𐌿𐍂𐌺𐌾𐌰𐌹 𐌸𐌰𐌹𐍂𐌷 𐌰𐌽𐌸𐌰𐍂𐌰𐌽𐌰.
+[𐌿𐍃𐌼𐌴𐍂𐌴𐌹𐌽𐍉𐍃 Minecraft 𐌾𐌰𐌷 Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 𐌸𐌰𐍄𐌰𐌴𐌹 Raknetify2 𐌲𐌰𐍄𐌴𐌹𐌷𐌹𐌸 𐌹𐍃𐍄 𐌽𐌹𐌸𐌿𐌼𐌹𐍃𐍄 𐌿𐍃𐌼𐌴𐍂𐌴𐌹𐌽𐍃 Java. Minecraft 𐌰𐌹𐌸𐌸𐌰𐌿 𐌰𐍄𐌱𐌰𐌹𐍂𐌰𐌽𐌳𐍃 𐌼𐌰𐌲 𐌸𐌰𐌿𐍂𐌱𐌰𐌽 𐌽𐌹𐍅𐌹𐌶𐌴𐌹𐌽𐍃. 𐌲𐌰𐍅𐌰𐌻𐌴𐌹 𐌿𐍃𐌼𐌴𐍂𐌴𐌹𐌽 Java 𐌸𐍉𐌴𐌹 𐌰𐌻𐌻 𐌸𐍂𐌹𐌾𐌰 𐌰𐌽𐌳𐌽𐌹𐌼𐌰𐌽𐌳.
 
@@ -459,7 +457,7 @@ Raknetify2 𐌱𐌰𐌹𐍂𐌹𐌸 𐌸𐌰𐍄𐌰 𐌾𐌿 𐍅𐌹𐍃𐌰�
 
 ### 𐌰𐌽𐌸𐌰𐍂𐌰 𐌼𐍉𐌳
 
-[𐍅𐌰𐌿𐍂𐍃𐍄𐍅 𐍂𐌿𐌽𐌹𐍃](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) 𐌲𐌰𐌺𐌰𐌿𐍃𐌴𐌹𐌸 𐌲𐌰𐍄𐌹𐌻𐍉𐌽𐌰𐍃𐍃𐌿 𐌼𐌹𐌸 Polymer, Krypton, PacketFixer 𐌾𐌰𐌷 Fast IP Ping. 𐌸𐌰𐌹 𐌲𐌰𐌺𐌿𐍃𐍄𐌴𐌹𐍃 𐍃𐌹𐌽𐌳 𐌱𐌹 𐌸𐍉𐍃 𐌿𐍃𐌼𐌴𐍂𐌴𐌹𐌽𐌹𐌽𐍃 𐌾𐌰𐌷 𐍃𐌰𐌼𐌰𐍅𐌹𐍃𐍃𐌹 𐌸𐍉𐌴𐌹 𐍃𐌰 𐍂𐌿𐌽𐍃 𐌲𐌰𐍅𐌰𐌻𐌴𐌹𐌸. 𐍃𐌰𐌹𐍈 𐍄𐌹𐌿𐌷𐌸𐌰𐌼 𐌸𐌹𐍃 𐍅𐌰𐌿𐍂𐍃𐍄𐍅𐌹𐍃 𐌸𐌹𐌶𐍉𐍃 𐌿𐍃𐌼𐌴𐍂𐌴𐌹𐌽𐌰𐌹𐍃 𐌸𐌰𐌽 𐍅𐌹𐌻𐌾𐌰𐌹𐍃 𐌺𐌿𐌽𐌽𐌰𐌽 𐌱𐌹 𐍃𐌰𐌼𐌰𐍅𐌹𐍃𐍃𐌰𐌹 𐌰𐌹𐌽𐌰𐌹.
+[𐌰𐌽𐌸𐌰𐍂𐌰 𐌼𐍉𐌳 · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 𐌾𐌰𐌱𐌰𐌹 𐌰𐌹𐍂𐌶𐌴𐌹 𐌹𐍃𐍄 𐌹𐌽 𐌼𐍉𐌳-𐍀𐌰𐌺𐌺𐌰𐌿 𐌼𐌰𐌹𐌶𐌹𐌽, 𐌰𐍆𐌰𐍂𐌻𐌰𐌹𐍃𐍄 [𐍅𐌴𐌹𐍃𐌰𐌽𐌳𐌴𐌹𐌽𐌰𐌹 𐌱𐌹 𐌰𐌹𐍂𐌶𐌴𐌹𐌼](#rk-troubleshooting). 𐌼𐌴𐌻 𐌿𐍃𐌼𐌴𐍂𐌴𐌹𐌽𐌹𐌽𐍃 𐌰𐌻𐌻𐌰𐌹𐌶𐍉 𐌼𐍉𐌳 𐌹𐌽 𐌲𐌰𐍄𐌴𐌹𐌷𐌹𐌽𐌰𐌹 𐌸𐌴𐌹𐌽𐌰𐌹.
 

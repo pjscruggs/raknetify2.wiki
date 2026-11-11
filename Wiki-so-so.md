@@ -127,7 +127,7 @@ Seerfar / Velocity / BungeeCord
 
 ### Nooc aan is qaban karin!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [Ka warbixi Boogaha](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Mod qorayaashu waxay isticmaali karaan [interface packet ordering](#rk-mod-integ
 - [Soo dejinta](https://github.com/pjscruggs/raknetify2/releases)
 - [Koodka soo-saarka](https://github.com/pjscruggs/raknetify2)
 - [Raacidda dhibaatada](https://github.com/pjscruggs/raknetify2/issues)
-- [Dhis iyo tijaabooyinka isku xirnaanta](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [Mods kale · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2 isticmaalaa [Liisaska MIT](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) iyo haystaa ogeysiisyada xuquuqda daabacaadda asalka ah. Fulinta networking ah wuxuu ku dhisan yahay Raknetify iyo [netty-raknet](https://github.com/RelativityMC/netty-raknet).
 
@@ -441,9 +441,7 @@ Ka hubi isku xirnaanta ee soo saaridda gaar ah aad soo dejisan. Dhismaha qaybta 
 
 ### Nooca Minecraft iyo Java
 
-Si Fabric, soo dejisan `compatibility.json` ka soo bixitaan isku mid ah sida JAR. Ka hubi Minecraft version `gameVersions`, ka dibna hubi diiwaanka khuseeya hoos `runtimes` si ay u `depends` shuruudaha. Faylkan JSON waa warqad tilmaame ah oo aan u baahnayn in ay tagaan folder `mods`.
-
-For Forge, NeoForge, iyo Spigot / Paper, hubi shuruudaha nooca ku dhawaaqay by artifact iyo liiska soo dejinta. taageero on loader mid ka mid ah ma dhiso taageero on kale.
+[Nooca Minecraft iyo Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 The shuruudaha Java ku dhawaaqay by Raknetify2 waa ugu yaraan. Minecraft ama loader waxay u baahan karaan runtime cusub. Dooro version Java in ay ka buuxaan saddexda oo dhan.
 
@@ -459,7 +457,7 @@ Raknetify2 waa Minecraft ee protocol ciyaarta hadda jira. Xidhiidhka noocyada ka
 
 ### Mods kale
 
-The [dhis workflow](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) waxaa ka mid ah tijaabooyinka la jaan qaadi kara oo ay ku jiraan Polymer, Krypton, PacketFixer, iyo Fast IP Ping. Tijaabooyinkaas ka buuxaan noocyada iyo isku dhafka ay doortaan dhaqdhaqaaqa shaqada. Tijaabi natiijooyinka dhismaha la xiriira ee soo saaridda marka la baarayo isku dhafka gaar ah.
+[Mods kale · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Haddii aad ku fashilantay modpack weyn, raac [Troubleshooting guide](#rk-troubleshooting). Ku dar noocyada buuxa ee mod warbixintaada.
 

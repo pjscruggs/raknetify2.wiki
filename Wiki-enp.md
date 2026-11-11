@@ -127,7 +127,7 @@ Webthew / Velocity / BungeeCord
 
 ### Unthwear wharve!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [Mield Bugs](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Mod authors can brook the [pack ordering joining point](#rk-mod-integration) to 
 - [Downloads](https://github.com/pjscruggs/raknetify2/releases)
 - [Spring code](https://github.com/pjscruggs/raknetify2)
 - [Bugbook](https://github.com/pjscruggs/raknetify2/issues)
-- [Build and working together checks](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [Other mods · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2 brooks the [MIT license](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) and keeps the first copyright notices. Its networking implementation builds on Raknetify and [netty-raknet](https://github.com/RelativityMC/netty-raknet).
 
@@ -441,9 +441,7 @@ Look over working together for the particular release you download. The developm
 
 ### Minecraft and Java wharves
 
-For Fabric, download `compatibility.json` from the same release as the JAR. Look over your Minecraft wharve in `gameVersions`, then look over the relevant listing under `runtimes` for its `depends` requirements. This JSON file is a reference write-up and does not need to go in the `mods` folder.
-
-For Forge, NeoForge, and Spigot/Paper, look over the wharve requirements declared by the artifact and its download listing. Help on one loader does not establish help on another.
+[Minecraft and Java wharves · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 The Java requirement declared by Raknetify2 is its minimum. Minecraft or the loader may need a newer runtime. Pick a Java wharve that satisfies all three.
 
@@ -459,7 +457,7 @@ Raknetify2 carries Minecraft's current game wire rules. Binding unlike Minecraft
 
 ### Other mods
 
-The [build workflow](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) holds working together checks involving Polymer, Krypton, PacketFixer, and Fast IP Ping. Those checks cover the wharves and combinations selected by the workflow. Look over a release's associated build results when investigating a particular combination.
+[Other mods · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 For a failure in a larger modpack, follow the [troubleshooting handbook](#rk-troubleshooting). Give the complete mod wharves in your tell of.
 

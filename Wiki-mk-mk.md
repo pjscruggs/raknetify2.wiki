@@ -127,7 +127,7 @@
 
 ### Некомпатибилна верзија!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [Пријави грешки](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Raknetify2 е независно одржуван fork на [Raknetify](https://
 - [Преземања](https://github.com/pjscruggs/raknetify2/releases)
 - [Изворна код](https://github.com/pjscruggs/raknetify2)
 - [Тракер на проблеми](https://github.com/pjscruggs/raknetify2/issues)
-- [Проверка на изградба и компатибилност](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [Други модификатори · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2 користи ја [MIT лиценцата](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) и ги задржува оригиналните изјави за авторско право. Неговата имплементација на мрежување се заснова на Raknetify и [netty-raknet](https://github.com/RelativityMC/netty-raknet).
 
@@ -441,9 +441,7 @@ Simple Voice Chat користи свој прокси плагин и UDP по�
 
 ### Верзии на Minecraft и Java
 
-За Fabric, преземи `compatibility.json` од истата верзија како и JAR-от. Провери ја вашата верзија на Minecraft во `gameVersions`, потоа провери го соодветниот запис под `runtimes` за неговите барања за `depends`. Овој JSON фајл е референтен документ и не треба да биде во папката `mods`.
-
-За Forge, NeoForge и Spigot/Paper, провери ги барањата за верзија декларирани од артефактот и неговиот списокот за преземање. Поддршката на еден лоадер не значи поддршка на друг.
+[Верзии на Minecraft и Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 Java барањето на Raknetify2 е неговиот минимум. Minecraft или лоадерот може да бара понова средина за извршување. Изберете верзија на Java што ги задоволува сите три.
 
@@ -459,7 +457,7 @@ Raknetify2 носи го постоечкиот протокол на игра �
 
 ### Други модификатори
 
-Процесот на изградба [build workflow](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) вклучува проверки на компатибилност што вклучуваат Polymer, Krypton, PacketFixer и Fast IP Ping. Тие проверки ги покриваат верзиите и комбинациите избрани од процесот на изградба. Проверете ги поврзаните резултати од изградба на релесијата кога ја истражувате конкретна комбинација.
+[Други модификатори · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 За неуспех во поголем модпак, следете го [приработните водич](#rk-troubleshooting). Вклучете ги комплетните верзии на модовите во вашиот извештај.
 

@@ -127,7 +127,7 @@ Servyer / Velocity / BungeeCord
 
 ### Gwersyon ankesplegadow!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [Derivas Pryv](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Awtoryon modow a yll devnydhya an [kesvejeth rag aray an fardeligow](#rk-mod-int
 - [Iskargow](https://github.com/pjscruggs/raknetify2/releases)
 - [Kod bennfenten](https://github.com/pjscruggs/raknetify2)
 - [Rol an gwallow](https://github.com/pjscruggs/raknetify2/issues)
-- [Arbrovow drehevyans ha kesplegadowder](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [Modow erell · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2 a dhevnydh an [leshyans MIT](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) hag a with an diskleryansow gwiryow kopia kensa. An kod rosweyth a sevel war Raknetify ha [netty-raknet](https://github.com/RelativityMC/netty-raknet).
 
@@ -441,9 +441,7 @@ Check an kesplegadowder rag an gwersyon poran a iskargys. Yma'n skorren displegy
 
 ### Gwersyons Minecraft ha Java
 
-Rag Fabric, iskarg `compatibility.json` a'n keth gwersyon ha'n JAR. Kav dha wersyon Minecraft yn `gameVersions` ha check an edhomow yn `depends` y'n kovadh gwiw yn-dann `runtimes`. Restren rag hwilas kedhlow yw an JSON ma. Ny res yw hy gorra y'n blegel `mods`.
-
-Rag Forge, NeoForge ha Spigot/Paper, check an gwersyons res a dhiskwedh an restren ha'y folen iskarga. Skoodhyans rag unn kargyer ny afydh skoodhyans rag kargyer aral.
+[Gwersyons Minecraft ha Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 An gwersyon Java a wovyn Raknetify2 yw an leia. Res a yll bos dhe Minecraft po dhe'n kargyer kavos gwersyon nowyttha. Dewis gwersyon Java a dhall dhe'n tri.
 
@@ -459,7 +457,7 @@ Raknetify2 a berth protokol gwari Minecraft usi seulabrys. Rag junya gwersyons M
 
 ### Modow erell
 
-An [fordh drehevyans](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) a arbrov an kesplegadowder gans Polymer, Krypton, PacketFixer ha Fast IP Ping. An arbrovow a dal rag an gwersyons ha kesunyansow dewisys gans an fordh na. Mir orth sewyansow trehevyans an gwersyon pan hwillydh a-dro dhe gesunyans arbennek.
+[Modow erell · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Rag gwall yn kuntell modow brassa, helyow an [gid kavos gwallow](#rk-troubleshooting). Gorr niver dien gwersyon pub mod yn dha dherivas.
 

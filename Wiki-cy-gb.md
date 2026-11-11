@@ -127,7 +127,7 @@ Gweinydd / Velocity / BungeeCord
 
 ### Fersiwn anghydnaws!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [Riportio Namau](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Gall awduron mod ddefnyddio'r [rhyngwyneb trefnu pecynnau](#rk-mod-integration) 
 - [Lawrlwythiadau](https://github.com/pjscruggs/raknetify2/releases)
 - [Côd Tarddiad](https://github.com/pjscruggs/raknetify2)
 - [Rheolydd Problemau](https://github.com/pjscruggs/raknetify2/issues)
-- [Gwirio cydnawsedd](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [Modiwlau eraill · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Mae Raknetify2 yn defnyddio'r [Trwydded MIT](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) ac yn cadw'r hysbysiadau hawlfraint gwreiddiol. Mae ei weithrediad rhwydweithio yn adeiladu ar Raknetify a [netty-raknet](https://github.com/RelativityMC/netty-raknet).
 
@@ -441,9 +441,7 @@ Gwirio cydnawsedd ar gyfer y rhyddhad penodol rydych chi'n ei lawrlwytho. Gall y
 
 ### Fersiynau Minecraft a Java
 
-Am Fabric, lawrlwythwch `compatibility.json` o'r un rhyddhad â'r JAR. Gwiriwch eich fersiwn Minecraft yn `gameVersions`, wedyn gwiriwch y cofnod perthnasol o dan `runtimes` am ei ofynion `depends`. Dogfen gyfeirio yw'r ffeil JSON yma ac nid oes angen iddo fynd i'r blygell `mods`.
-
-Ar gyfer Forge, NeoForge, a Spigot/Paper, gwiriwch y gofynion fersiwn a ddangosir gan yr arteffact a'i restr lawrlwytho. Nid yw cefnogaeth ar un llwythwr yn sefydlu cefnogaeth ar un arall.
+[Fersiynau Minecraft a Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 Y gofyniad Java a ddangosir gan Raknetify2 yw ei leiafswm. Gall Minecraft neu'r llwythydd ofyn am amser rhedeg newyddach. Dewiswch fersiwn Java sy'n bodloni'r tri.
 
@@ -459,7 +457,7 @@ Mae Raknetify2 yn cario protocol gêm Minecraft sydd eisoes yn bodoli. Mae cysyl
 
 ### Modiwlau eraill
 
-Mae'r [llif gwaith adeiladu](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) yn cynnwys gwiriadau cydnawsedd sy'n cynnwys Polymer, Krypton, PacketFixer, a Fast IP Ping. Mae'r gwiriadau hyn yn cwmpasu'r fersiynau a'r cyfuniadau a ddewisir gan y llif gwaith. Gwiriwch ganlyniadau adeiladu cysylltiedig rhyddhad pan yn ymchwilio cyfuniad penodol.
+[Modiwlau eraill · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Am fethiant mewn modpack mwy, dilynwch y [Troubleshooting guide](#rk-troubleshooting). Cynnwys y fersiynau mod llawn yn eich adroddiad.
 

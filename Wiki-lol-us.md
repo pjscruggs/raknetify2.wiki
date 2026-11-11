@@ -127,7 +127,7 @@ Survr / Velocity / BungeeCord
 
 ### Incompatible vershun!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [Catch Bugz](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Mod authors can use teh [paket ordering interface](#rk-mod-integration) 2 declar
 - [Downloadz](https://github.com/pjscruggs/raknetify2/releases)
 - [Sorce code](https://github.com/pjscruggs/raknetify2)
 - [Where teh bugz go](https://github.com/pjscruggs/raknetify2/issues)
-- [Build an compatibility checks](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [Othr mods · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2 uses teh [MIT license](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) an retains teh original copyright notices. Its networking implementation builds on Raknetify an [netty-raknet](https://github.com/RelativityMC/netty-raknet).
 
@@ -441,9 +441,7 @@ Check compatibility for teh particular release u download. Teh development branc
 
 ### Minecraft an Java vershunz
 
-For Fabric, download `compatibility.json` frum teh same release as teh JAR. Check ur Minecraft vershun in `gameVersions`, then check teh relevant entry under `runtimes` for its `depends` requirements. Dis JSON file iz a reference document an duznt need 2 go in teh `mods` foldur.
-
-For Forge, NeoForge, an Spigot/Paper, check teh vershun requirements declared by teh artifact an its download listing. Support on one loader duznt establish support on another.
+[Minecraft an Java vershunz · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 Teh Java requirement declared by Raknetify2 iz its minimum. Minecraft or teh loader may require a newer runtime. Pick a Java vershun dat satisfies all three.
 
@@ -459,7 +457,7 @@ Raknetify2 carries Minecraft's existing game protocol. Conectin different Minecr
 
 ### Othr mods
 
-Teh [build workflow](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) includes compatibility checks involving Polymer, Krypton, PacketFixer, an Fast IP Ping. Dose checks cover teh vershunz an combinations selected by teh workflow. Check a release's associated build results when investigating a particular combination.
+[Othr mods · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 For a failure in a larger modpack, follow teh [Halp, it broke! guide](#rk-troubleshooting). Include teh complete mod vershunz in ur tell.
 

@@ -127,7 +127,7 @@ Server / Velocity / BungeeCord
 
 ### Versiya mos kelmaydi!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [Xatolik topdingiz?](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Mod mualliflari [Paket tartiblaş interfeysi](#rk-mod-integration)'ni öziga xos
 - [Yuklab oliş](https://github.com/pjscruggs/raknetify2/releases)
 - [Manba kodi](https://github.com/pjscruggs/raknetify2)
 - [Mavzu kuzatuvçisi](https://github.com/pjscruggs/raknetify2/issues)
-- [Quriliş va muvofiqlik tekşiruvlari](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [Boşqa modlar · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2 [MIT litsenziyasi](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE)'ni qöllab, original mualliflik huquqini saqlab qoladi. Uning tarmoqli amalga oşirişi Raknetify va [netty-raknet](https://github.com/RelativityMC/netty-raknet)'dan kelib çiqqan.
 
@@ -441,9 +441,7 @@ Siz yuklab olgan maxsus naşr uçun muvofiqlikni tekşiring. Taraqqiyot şoxida 
 
 ### Minecraft va Java versiyalari
 
-Fabric uçun, `compatibility.json` ni JAR bilan bir xil versiyadan yuklab oling. Minecraft versiyangizni `gameVersions` da tekşiring, söngra `runtimes` ostidagi `depends` talablari uçun tegişli kiritişni tekşiring. Bu JSON fayli manba hujjati bölib, `mods` papkasiga kirişga ehtiyoj yöq.
-
-Forge, NeoForge va Spigot/Paper uçun, artefakt va uning yuklab oliş röyxati tomonidan eʼlon qilingan versiya talablarini tekşiring. Bir yuklovçida qöllab-quvvatlaş boşqasida qöllab-quvvatlanmaydi.
+[Minecraft va Java versiyalari · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 Raknetify2 tomonidan eʼlon qilingan Java talabi uning minimal talabidir. Minecraft yoki yuklovçi yangi işlaş vaqtini talab qilişi mumkin. Hamma uçtasini qondiradigan Java versiyasini tanlang.
 
@@ -459,7 +457,7 @@ Raknetify2 Minecraftning mavjud öyin protokoli bilan işlaydi. Turli Minecraft 
 
 ### Boşqa modlar
 
-[iş oqimini yaratiş](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) Polymer, Krypton, PacketFixer, va Fast IP Ping bilan muvofiqlik tekşiruvlarini öz içiga oladi. Uşbu tekşiruvlar iş oqimi tomonidan tanlangan versiya va kombinatsiyalarni qamrab oladi. Maʼlum kombinatsiyani tekşirişda naşrning aloqador quriş natijalarini tekşiring.
+[Boşqa modlar · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Köp modpaklardagi xatolar uçun [Xatoliklarni bartaraf etiş yöllanmasi](#rk-troubleshooting)'ga ergaşing. Maʼlumotnomangizga mod versiyalarini töliq kiriting.
 

@@ -127,7 +127,7 @@ Minecraft клиентӗсемпе серверӗсем валли RakNet урл
 
 ### Килĕштерейми верси!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [Йӑнӑш ҫинчен пӗлтер](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Raknetify2 – ishland тунӑ [Raknetify](https://github.com/RelativityMC/rakn
 - [Тиесе илесси](https://github.com/pjscruggs/raknetify2/releases)
 - [Пуҫламӑш код](https://github.com/pjscruggs/raknetify2)
 - [Йӑнӑшсен списки](https://github.com/pjscruggs/raknetify2/issues)
-- [Пуҫтарнине тата килӗшӗвӗне тӗрӗслени](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [Ытти модсем · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2 [MIT лиценцийӗпе](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) усӑ курать тата малтанхи автор прави ҫинчен пӗлтерӳсене упрать. Унӑн тетел кодӗ Raknetify тата [netty-raknet](https://github.com/RelativityMC/netty-raknet) ҫине таянать.
 
@@ -441,9 +441,7 @@ IPv4 куҫарни порт номерне улӑштарсан, вылякан
 
 ### Minecraft тата Java версийӗсем
 
-Fabric валли `compatibility.json` файла JAR-па пӗр кӑларӑмран илӗр. `gameVersions` пайра хӑвӑр Minecraft версийӗне тупӑр. Унтан `runtimes` пайӑн килӗшекен ҫырӑвӗнче `depends` ыйтӑвӗсене пӑхӑр. Ку JSON файл ӑнлантару валли, ӑна `mods` папкине хумалла мар.
-
-Forge, NeoForge тата Spigot/Paper валли файл хӑйӗнче тата тиесе илес страницӑра кӑтартнӑ верси ыйтӑвӗсене тӗрӗслӗр. Пӗр тиеекенпе ӗҫлени теприпе те ӗҫленине пӗлтермест.
+[Minecraft тата Java версийӗсем · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 Raknetify2 кӑтартакан Java версийӗ – кирлӗ версисенчен чи кивви. Minecraft е тиеекен ҫӗнӗрех Java ыйтма пултарать. Виҫӗ ыйтӑва та тивӗҫтерекен версие суйлӑр.
 
@@ -459,7 +457,7 @@ Raknetify2 Minecraft хӑйӗн вӑйӑ протоколне куҫарать. 
 
 ### Ытти модсем
 
-[Пуҫтару ӗҫӗ](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) Polymer, Krypton, PacketFixer тата Fast IP Ping модӗсемпе пӗрле ӗҫленине тӗрӗслет. Тӗрӗслев унта суйланӑ версисене тата пӗрлешӳсене ҫеҫ хыпать. Палӑртнӑ пӗрлешӳпе йӑнӑш тупӑнсан, ҫав кӑларӑмӑн пуҫтару результачӗсене пӑхӑр.
+[Ытти модсем · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Пысӑк мод пуххинче йӑнӑш тухсан, [йӑнӑшсене шырамалли кӑтартӑва](#rk-troubleshooting) пӑхӑр. Хыпарӑрта модсен тулли версисене ҫырӑр.
 

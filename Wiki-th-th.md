@@ -127,7 +127,7 @@
 
 ### เวอร์ชันเข้ากันไม่ได้!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [รายงานจุดบกพร่อง](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Raknetify2 เป็นเวอร์ชันที่ได้รับกา
 - [ดาวน์โหลด](https://github.com/pjscruggs/raknetify2/releases)
 - [โค้ดต้นฉบับ](https://github.com/pjscruggs/raknetify2)
 - [ระบบติดตามปัญหา](https://github.com/pjscruggs/raknetify2/issues)
-- [การสร้างและการตรวจสอบความเข้ากันได้](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [มอดอื่นๆ · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2 ใช้ [ใบอนุญาต MIT](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) และยังคงข้อความลิขสิทธิ์ต้นฉบับไว้ การ implement ระบบเครือข่ายของมันนั้นอิงจาก Raknetify และ [netty-raknet](https://github.com/RelativityMC/netty-raknet)
 
@@ -441,9 +441,7 @@ Simple Voice Chat ใช้ปลั๊กอินพร็อกซี่ข�
 
 ### เวอร์ชัน Minecraft และ Java
 
-สำหรับ Fabric นั้น ให้ดาวน์โหลด `compatibility.json` มาจากเวอร์ชันเดียวกับ JAR จากนั้นตรวจสอบเวอร์ชันของ Minecraft ของคุณใน `gameVersions` จากนั้นตรวจสอบข้อมูลที่เกี่ยวข้องใน `runtimes` เพื่อดูว่าต้องมีข้อกำหนดอะไรบ้างสำหรับ `depends` ไฟล์ JSON นี้เป็นเอกสารอ้างอิงเท่านั้น ไม่จำเป็นต้องเก็บไว้ในโฟลเดอร์ `mods`
-
-สำหรับ Forge, NeoForge และ Spigot/Paper ให้ตรวจสอบข้อกำหนดเวอร์ชันที่อาร์ทิฟายเวอร์และรายละเอียดการดาวน์โหลดระบุไว้ การสนับสนุนบนโหลดเดียวไม่ถือเป็นการสนับสนุนบนโหลดอื่น
+[เวอร์ชัน Minecraft และ Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 ข้อกำหนดด้าน Java ที่ Raknetify2 ระบุนั้นเป็นข้อกำหนดขั้นต่ำ Minecraft หรือโปรแกรมโหลดอาจต้องการรันโปรแกรมบนระบบปฏิบัติการที่ใหม่กว่า คุณควรเลือกเวอร์ชัน Java ที่ตอบสนองความต้องการทั้งสามข้อนี้ได้
 
@@ -459,7 +457,7 @@ Raknetify2 นำโปรโตคอลเกมของ Minecraft ที่�
 
 ### มอดอื่นๆ
 
-[กระบวนการสร้างโค้ด](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) ประกอบด้วยการตรวจสอบความเข้ากันได้ของ Polymer, Krypton, PacketFixer และ Fast IP Ping การตรวจสอบเหล่านี้ครอบคลุมเวอร์ชันและการผสมผสานที่ถูกเลือกโดยกระบวนการสร้างโค้ด เมื่อต้องการตรวจสอบการสร้างโค้ดของเวอร์ชันใด ให้ตรวจสอบผลลัพธ์ที่เกี่ยวข้องกับการสร้างโค้ดนั้นด้วย
+[มอดอื่นๆ · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 หากเกิดปัญหาในโมดพัคขนาดใหญ่ ให้ปฏิบัติตาม [คู่มือการแก้ไขปัญหา](#rk-troubleshooting) ระบุเวอร์ชันของโมดทั้งหมดในรายงานของคุณด้วย
 

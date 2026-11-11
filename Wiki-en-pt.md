@@ -127,7 +127,7 @@ Island / Velocity / BungeeCord
 
 ### Ye can&#x27;t hop on board wit&#x27; this version!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [Report foul seas](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Mod authors can use the [packet ordering interface](#rk-mod-integration) to decl
 - [Haul aboard](https://github.com/pjscruggs/raknetify2/releases)
 - [Shipwright’s plans](https://github.com/pjscruggs/raknetify2)
 - [Trouble log](https://github.com/pjscruggs/raknetify2/issues)
-- [Build an’ compatibility checks](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [Tested mods and plugins](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2 uses the [MIT license](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) an’ retains the original copyright notices. Its networking implementation builds on Raknetify an’ [netty-raknet](https://github.com/RelativityMC/netty-raknet).
 
@@ -441,9 +441,7 @@ Check compatibility for the particular release ye haul down. The development bra
 
 ### Minecraft an’ Java versions
 
-For Fabric, haul down `compatibility.json` from the same release as the JAR. Check yer Minecraft version in `gameVersions`, then check the relevant entry under `runtimes` for its `depends` requirements. This JSON file is a reference document an’ doesn’t need to go in the `mods` folder.
-
-For Forge, NeoForge, an’ Spigot/Paper, check the version requirements declared by the artifact an’ its haul down listing. Support on one loader doesn’t establish support on another.
+[Minecraft an’ Java versions](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 The Java requirement declared by Raknetify2 is its minimum. Minecraft or the loader may require a newer runtime. Pick a Java version that satisfies all three.
 
@@ -459,7 +457,7 @@ Raknetify2 carries Minecraft's existing game protocol. Connecting different Mine
 
 ### Other mods
 
-The [build workflow](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) includes compatibility checks involving Polymer, Krypton, PacketFixer, an’ Fast IP Ping. Those checks cover the versions an’ combinations selected by the workflow. Check a release's associated build results when investigating a particular combination.
+[Tested mods and plugins](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 For a failure in a larger modpack, follow the [When ye run aground chart](#rk-troubleshooting). Include the complete mod versions in yer report.
 

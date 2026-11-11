@@ -127,7 +127,7 @@ Server / Velocity / BungeeCord
 
 ### Kokkoklapmaldaq variantś!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [Teedüstäq vikost](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Modisaitidõ tegijäq saavaq kasutadaq [pakkmisõ liidest](#rk-mod-integration) 
 - [maahategemine](https://github.com/pjscruggs/raknetify2/releases)
 - [Läteqkood'](https://github.com/pjscruggs/raknetify2)
 - [välläandmisõ perrä kaeja](https://github.com/pjscruggs/raknetify2/issues)
-- [Järjekõrda ja kokkusäädmise ülekaeminõ](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [Muuq mooduq · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2 pruuk' [MIT-luba](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) hoit edeotsah originaalperrä teedäqandmisõq alalõ Raknetify ja [netty-raknet](https://github.com/RelativityMC/netty-raknet).
 
@@ -441,9 +441,7 @@ kaeq kas saa alla laadidaq välläannõt. arendusmano võinuq ollaq tukõ miä o
 
 ### Minecraft ja Java versiooniq
 
-Fabric laadiq alla `compatibility.json` sama versioon' kuq JAR. kaeq Minecraft perrä kuis om `gameVersions` sis kaeq `depends` nõudmiisi perrä kuis om `runtimes`. taa JSON-fail' om alostsõõ:r' ja piä-iq minemä `mods`-kausta
-
-Forge NeoForge ja Spigot/Paper man kaeq üle perräandjidõ nõudmiisi miä om kiräh as'a ja tuu allalaadmisõ nimekirän Üts' laadja tugi ei annaq tukõ tõõsõlõ laadjalõ
+[Minecraft ja Java versiooniq · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 Raknetify2 puult vällä antuq nõudmisõq Java pääle ommaq minimaalsõq. Minecraft vai kaalumiis' või noorõmbat aigo tarvitaq. võtaq üts' Java-kuus' miä kõigilõ kolmõlõ passis
 
@@ -459,7 +457,7 @@ eri Minecraft versioonõ köütmises om vaia seldsit protokolli ümbrepandmismõ
 
 ### Muuq mooduq
 
-[Tüüvooda luuminõ](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) seen ommaq Polümeer, Krypton, PacketFixer ja Kiire IP Ping'. neoq proomiq hõlmavaq tüüvoori valituisi variantsõ ja kokkoputmiisi. ku uuriq tahat sõs kaegõq välläandidõ kokkosäädümise tulõmist
+[Muuq mooduq · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 ku suurõmbat modpakki ei õnnahtuq sis võtaq [Tõrvõots'misõ juhend](#rk-troubleshooting)-d ja panõq uma raporti mano tävvelidseq mod-ide versiooniq
 

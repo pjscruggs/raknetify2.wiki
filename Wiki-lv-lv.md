@@ -127,7 +127,7 @@ Serveris / Velocity / BungeeCord
 
 ### Nesaderīga versija!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [Ziņot par kļūdām](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Mod autori var izmantot [Paketes pasūtīšanas interfeiss](#rk-mod-integration)
 - [Lejupielādes](https://github.com/pjscruggs/raknetify2/releases)
 - [Avota kods](https://github.com/pjscruggs/raknetify2)
 - [Problēmu izsekošanas programma](https://github.com/pjscruggs/raknetify2/issues)
-- [Būvēšanas un saderības pārbaudes](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [Citi mods · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2 izmanto [MIT licence](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) un saglabā oriģinālos autortiesību paziņojumus, savukārt tīkla ieviešana balstās uz Raknetify un [netty-raknet](https://github.com/RelativityMC/netty-raknet).
 
@@ -441,9 +441,7 @@ Pārbaudiet saderību ar konkrēto izlaidumu, kuru lejupielādējat.Attīstības
 
 ### Minecraft un Java versijas
 
-Fabric, lejupielādējiet `compatibility.json` no tā paša izdevuma kā JAR. Pārbaudiet savu Minecraft versiju `gameVersions`, tad pārbaudiet attiecīgo ierakstu zem `runtimes` par `depends` prasībām. Šis JSON fails ir atsauces dokuments un nav nepieciešams iet uz `mods` mapi.
-
-Attiecībā uz Forge, NeoForge un Spigot/Paper pārbaudiet versijas prasības, kas ir deklarētas artefaktā un tā lejupielādes sarakstā.Atbalsts vienam iekrāvējam nenosaka atbalstu citam.
+[Minecraft un Java versijas · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 Java prasības, ko deklarē Raknetify2, ir tās minimums. Minecraft vai ielādētājam var būt nepieciešama jaunāka izpildlaika versija. Izvēlieties Java versiju, kas atbilst visām trim.
 
@@ -459,7 +457,7 @@ Raknetify2 pārnēsā Minecraft's esošo spēli protokolu. Savienojot dažādus 
 
 ### Citi mods
 
-[Izveidot darbplūsmu](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) ietver saderības pārbaudes, kas ietver Polymer, Krypton, PacketFixer un Fast IP Ping.Šīs pārbaudes attiecas uz darbplūsmas izvēlētajām versijām un kombinācijām. Pārbaudiet izlaides saistīto būvēšanas rezultātus, izpētot konkrētu kombināciju.
+[Citi mods · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Par neveiksmi lielākā modpack, sekojiet [Problēmu novēršanas rokasgrāmata](#rk-troubleshooting).Iekļaujiet pilnu mod versijas savā ziņojumā.
 

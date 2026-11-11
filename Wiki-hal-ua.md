@@ -127,7 +127,7 @@
 
 ### Несумістна верзия!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [Вповісти за хиби](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Raknetify2 відгалузив сє від [Raknetify](https://github.com/Relat
 - [Звантаженє](https://github.com/pjscruggs/raknetify2/releases)
 - [Джерельний код](https://github.com/pjscruggs/raknetify2)
 - [Зьвідомити за хибу](https://github.com/pjscruggs/raknetify2/issues)
-- [Провірки збиранє та сумістности](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [Єнчі моди · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2 має [ліцензию MIT](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) і зберігає первісні звістки за авторскі права. Його сїткова частина опирає сє на Raknetify і [netty-raknet](https://github.com/RelativityMC/netty-raknet).
 
@@ -441,9 +441,7 @@ Velocity а BungeeCord стоєт межи бавцєми і серверами 
 
 ### Верзиї Minecraft і Java
 
-Для Fabric стягнїт `compatibility.json` з того самого виданє, що і JAR. Найдїт свою верзию Minecraft у `gameVersions`, а відтак глипнїт вимоги `depends` у відповіднім записї `runtimes`. Сей JSON є для довідки. До теки `mods` го класти не тре.
-
-Для Forge, NeoForge і Spigot/Paper глипнїт вимоги до верзий в самім файли і на сторонї звантаженє. То, що єден ладувач дїлає, ше не свідчит за єнчого.
+[Верзиї Minecraft і Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 Raknetify2 подає найнизшу потрібну верзию Java. Minecraft альбо ладувач годен потребувати новіщої. Вибері́т таку, що сповняє всї три вимоги.
 
@@ -459,7 +457,7 @@ Raknetify2 носит той протоколь бавки, котрого вж�
 
 ### Єнчі моди
 
-[Процес збиранє](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) провіряє сумістність з Polymer, Krypton, PacketFixer і Fast IP Ping. Ті проби стосуют сє йно верзий і сполук, вибраних у тім процесї. Як дослїджуєте певну сполуку, глипнїт вислїди збиранє до свого виданє.
+[Єнчі моди · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Як хиба стає сє в більшім зборі модів, глипнїт [порадник за хиби](#rk-troubleshooting). До зьвідомленє допишіт повні верзиї модів.
 

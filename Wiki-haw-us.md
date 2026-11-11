@@ -127,7 +127,7 @@ Kikowaena / Velocity / BungeeCord
 
 ### Kūlike ʻole mana!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [Haʻilono Pilikia](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Hiki i nā mea haku mod ke hoʻohana i ka [API no ke kaʻina o nā pūʻolo](#rk
 - [Nā waihona e hoʻoiho ai](https://github.com/pjscruggs/raknetify2/releases)
 - [Ke kuhi kumu](https://github.com/pjscruggs/raknetify2)
 - [Nā hōʻike pilikia](https://github.com/pjscruggs/raknetify2/issues)
-- [Ke kūkulu ʻana a me ka hoʻāʻo ʻana i ka hana pū](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [Nā mod ʻē aʻe · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Aia ʻo Raknetify2 ma lalo o ka [laikini MIT](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE), a ua mālama ʻia nā ʻōlelo kuleana kope kumu. Hoʻokumu ʻia kona polokalamu ʻupena ma luna o Raknetify a me [netty-raknet](https://github.com/RelativityMC/netty-raknet).
 
@@ -441,9 +441,7 @@ E nānā i nā mea e hana pū me ka mana āu e hoʻoiho ai. Aia paha ma ka lāl�
 
 ### Nā mana Minecraft a me Java
 
-No Fabric, e hoʻoiho iā `compatibility.json` mai ka hoʻopuka hoʻokahi me ka JAR. E ʻimi i kāu mana Minecraft ma `gameVersions`, a laila e nānā ma `runtimes` i kona māhele a me nā koi ma `depends`. He palapala kuhikuhi kēia JSON. ʻAʻole pono e hoʻokomo ma ka wahī `mods`.
-
-No Forge, NeoForge a me Spigot/Paper, e heluhelu i nā mana i koi ʻia ma ka waihona a me ka ʻaoʻao hoʻoiho. ʻO ka holo ʻana ma kahi polokalamu hoʻouka mod, ʻaʻole ia he hōʻoia no kekahi polokalamu hoʻouka ʻē aʻe.
+[Nā mana Minecraft a me Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 ʻO ka mana Java a Raknetify2 e koi ai ka mana kahiko loa e ʻae ʻia e ia. Koi paha ʻo Minecraft a i ʻole ka polokalamu hoʻouka i kekahi mana hou aʻe. E koho i ka mana Java e kūpono i nā mea ʻekolu.
 
@@ -459,7 +457,7 @@ Hāpai ʻo Raknetify2 i ka ʻikepili o ka lula kamaʻilio maʻamau o Minecraft. 
 
 ### Nā mod ʻē aʻe
 
-Aia ma ka [papahana kūkulu](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) nā hoʻāʻo me Polymer, Krypton, PacketFixer a me Fast IP Ping. ʻO nā mana a me nā hui mod i koho ʻia ma ia papahana nā mea i hoʻāʻo ʻia. Ke ʻimi ʻoe i ka hopena no kekahi hui, e nānā i nā hopena kūkulu o ia hoʻopuka.
+[Nā mod ʻē aʻe · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Inā kupu ka pilikia ma kahi pūʻolo mod nui, e hahai i [nā kuhikuhi huli pilikia](#rk-troubleshooting). E helu piha i nā mod a me nā mana ma kāu hōʻike.
 

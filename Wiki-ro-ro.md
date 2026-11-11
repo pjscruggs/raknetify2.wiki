@@ -127,7 +127,7 @@ Server / Velocity / BungeeCord
 
 ### Versiune incompatibilă!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [Sesizează erori](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Autorii modului pot folosi [interfața de ordonare a pachetelor](#rk-mod-integra
 - [Descărcări](https://github.com/pjscruggs/raknetify2/releases)
 - [Cod sursă](https://github.com/pjscruggs/raknetify2)
 - [Urmăritor de probleme](https://github.com/pjscruggs/raknetify2/issues)
-- [Verificări de construcție și compatibilitate](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [Alte moduri · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2 folosește licența [MIT](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) și păstrează notificările originale de drepturi de autor. Implementarea sa de rețea se bazează pe Raknetify și [netty-raknet](https://github.com/RelativityMC/netty-raknet).
 
@@ -441,9 +441,7 @@ Verifică compatibilitatea pentru versiunea specifică pe care o descarci. Ramur
 
 ### Versiuni Minecraft și Java
 
-Pentru Fabric, descarcă `compatibility.json` din aceeași versiune ca și JAR-ul. Verifică versiunea ta Minecraft în `gameVersions`, apoi verifică intrarea relevantă sub `runtimes` pentru cerințele sale de `depends`. Acest fișier JSON este un document de referință și nu trebuie pus în folderul `mods`.
-
-Pentru Forge, NeoForge și Spigot/Paper, verifică cerințele de versiune declarate de artefact și de lista de descărcare. Suportul pe un loader nu stabilește suport pe altul.
+[Versiuni Minecraft și Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 Cerința Java declarată de Raknetify2 este minimul. Minecraft sau loaderul pot necesita un runtime mai nou. Alege o versiune Java care să satisfacă toate cele trei.
 
@@ -459,7 +457,7 @@ Raknetify2 poartă protocolul de joc existent al Minecraft. Conectarea unor vers
 
 ### Alte moduri
 
-Fluxul de construire [build workflow](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) include verificări de compatibilitate care implică Polymer, Krypton, PacketFixer și Fast IP Ping. Aceste verificări acoperă versiunile și combinațiile selectate de flux. Verifică rezultatele de construire asociate unei versiuni atunci când investighezi o combinație în particular.
+[Alte moduri · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Pentru o eșecare într-un modpack mai mare, urmează [ghidul de depanare](#rk-troubleshooting). Include versiunile complete ale modurilor în raportul tău.
 

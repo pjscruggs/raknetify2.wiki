@@ -127,7 +127,7 @@ Server / Velocity / BungeeCord
 
 ### Versio lagomnai!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [Antaa zebaggevimi](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Mahadjin fu spelkawari deki bruk [tropos per sentaku parjad fu zekonen](#rk-mod-
 - [Zesada](https://github.com/pjscruggs/raknetify2/releases)
 - [Hadjikaku fu program](https://github.com/pjscruggs/raknetify2)
 - [Anopeta fu ishaika](https://github.com/pjscruggs/raknetify2/issues)
-- [Maha versho au iskat mitrjo-dwaibma](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [Andra spelkawari · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2 bruk [MIT lakipaperi](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) au ufne ranja kaku fu mahadjin. Raknetify2 bruk Raknetify au [netty-raknet](https://github.com/RelativityMC/netty-raknet) per antaa impla.
 
@@ -441,9 +441,7 @@ Anse lagom per tak versho dabi du zesada. Mahadjin-vei deki har neo apu dabi end
 
 ### Minecraft au Java versho
 
-Per Fabric, zesada `compatibility.json` sama versho ka JAR kara. Suhe Minecraft versho fu du na `gameVersions`, de anse ke trengena na `depends` fu lagom tel na `runtimes`. Afto JSON zeting per lesa. trengnai nasii ti na `mods` kaban.
-
-Per Forge, NeoForge au Spigot/Paper, anse trengena versho na zeting au na zesada-plas fu ti. Li en hadjibma dwaibma, afto hanunai ke andr hadjibma dwaibma.
+[Minecraft au Java versho · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 Java versho dabi Raknetify2 hanu tte letstegammel da laki bruk. Minecraft os hadjibma deki treng plusneo Java. Sentaku Java versho dabi lagom per rjo au Raknetify2.
 
@@ -459,7 +457,7 @@ Raknetify2 anta impla na ende spilruuru fu Minecraft. Per tsunaga mellom ulike M
 
 ### Andra spelkawari
 
-[Tropos per maha versho](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) iskat mitrjo-dwaibma mit Polymer, Krypton, PacketFixer au Fast IP Ping. Tak iskat per mono versho au klaani sentakena na tropos. Li suhe ishaika na ein klaani, anse jing os humba na mahatumam per tak versho.
+[Andra spelkawari · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Li stuura spelkawari-klaani humba, bruk [hurvimi per suhe ishaika](#rk-troubleshooting). Kaku hel versho fu al kawari na anopeta.
 

@@ -127,7 +127,7 @@ Freastalaí / Velocity / BungeeCord
 
 ### Leagan neamh-chomhoiriúnach!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [Tá fadhb ann](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Is féidir le leithéana mod a úsáid an [ionraime an phaicéad](#rk-mod-integr
 - [Leithdéana](https://github.com/pjscruggs/raknetify2/releases)
 - [Córas a bhaint amach](https://github.com/pjscruggs/raknetify2)
 - [Ráidhteoir an t-ionclaí](https://github.com/pjscruggs/raknetify2/issues)
-- [Ceisteanna agus teaghlachas](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [Modhanna eile · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Úsáideann Raknetify2 an [leagan MIT](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) agus leighíonn sé na fhoinnithe caiteachais orraige. Tá a gcuid bunús náiteach ar Raknetify agus [netty-raknet](https://github.com/RelativityMC/netty-raknet).
 
@@ -441,9 +441,7 @@ Seiceáil comhoiriúnacht don eisiúint áirithe a íoslódálann tú. Is féidi
 
 ### Leaganacha Minecraft agus Java
 
-Le haghaidh Fabric, íosluchtaigh `compatibility.json` ón eisiúint chéanna leis an JAR. Seiceáil do leagan Minecraft i `gameVersions`, ansin seiceáil an iontráil ábhartha faoi `runtimes` le haghaidh riachtanais `depends`. Is doiciméad tagartha é an comhad JSON seo agus ní gá dó dul isteach san fhillteán `mods`.
-
-I gcás Forge, NeoForge, agus Spigot / Paper, seiceáil na riachtanais leagan dearbhaithe ag an artifact agus a liosta íoslódáil.Ní Tacaíocht ar lódóir amháin bhunú tacaíocht ar cheann eile.
+[Leaganacha Minecraft agus Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 Is é an riachtanas Java a dhearbhaíonn Raknetify2 an t- íosriachtanas. Seans go mbeidh am reatha níos nuaí ag teastáil ó Minecraft nó ón luchtóir. Roghnaigh leagan Java a chomhlíonann na trí riachtanas.
 
@@ -459,7 +457,7 @@ Iompraíonn Raknetify2 prótacal cluiche reatha Minecraft. Éilíonn leaganacha 
 
 ### Modhanna eile
 
-Áirítear leis an [Sreabhadh oibre tógála](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) seiceálacha comhoiriúnachta a bhaineann le Polymer, Krypton, PacketFixer, agus Fast IP Ping. Clúdaíonn na seiceálacha sin na leaganacha agus na comhcheangail a roghnaíonn an sreabhadh oibre. Seiceáil torthaí tógála a bhaineann le scaoileadh agus comhcheangail ar leith á n- imscrúdú.
+[Modhanna eile · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Le haghaidh teip i modpack níos mó, lean an [treoir maidir le fabhtcheartú](#rk-troubleshooting). Cuir na leaganacha mod iomlána san áireamh i do thuairisc.
 

@@ -127,7 +127,7 @@ Máy chủ / Velocity / BungeeCord
 
 ### Phiên bản không tương thích!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [Báo lỗi](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Tác giả mod có thể sử dụng [giao diện sắp xếp gói tin](#rk-mod-
 - [Tải về](https://github.com/pjscruggs/raknetify2/releases)
 - [Không dây](https://github.com/pjscruggs/raknetify2)
 - [Không gian theo dõi vấn đề](https://github.com/pjscruggs/raknetify2/issues)
-- [Kế hoạch xây dựng và kiểm tra tính tương thích](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [Các mod khác · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2 sử dụng giấy phép [MIT](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) và vẫn giữ nguyên các văn bản bản quyền gốc. Cách triển khai mạng lưới của nó được xây dựng dựa trên Raknetify và [netty-raknet](https://github.com/RelativityMC/netty-raknet).
 
@@ -441,9 +441,7 @@ Kiểm tra tính tương thích với phiên bản cụ thể mà bạn tải v�
 
 ### Phiên bản Minecraft và Java
 
-Đối với Fabric, hãy tải xuống `compatibility.json` từ bản phát hành giống như JAR. Kiểm tra phiên bản Minecraft của bạn trong `gameVersions`, sau đó kiểm tra mục liên quan dưới `runtimes` để xem yêu cầu `depends` của nó. Tệp JSON này là tài liệu tham khảo và không cần đặt vào thư mục `mods`.
-
-Đối với Forge, NeoForge và Spigot/Paper, hãy kiểm tra yêu cầu phiên bản được công bố bởi artifact và thông tin tải xuống của nó. Sự hỗ trợ trên một trình tải xuống không đồng nghĩa với sự hỗ trợ trên trình tải xuống khác.
+[Phiên bản Minecraft và Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 Yêu cầu về Java được Raknetify2 công bố là mức tối thiểu. Minecraft hoặc chương trình nạp chương trình có thể yêu cầu phiên bản Java mới hơn. Hãy chọn phiên bản Java phù hợp để đáp ứng cả ba yêu cầu này.
 
@@ -459,7 +457,7 @@ Raknetify2 mang theo giao thức game hiện có của Minecraft. Việc kết n
 
 ### Các mod khác
 
-Quy trình xây dựng [build workflow](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) bao gồm các kiểm tra tương thích với Polymer, Krypton, PacketFixer và Fast IP Ping. Các kiểm tra này bao gồm cả các phiên bản và tổ hợp được chọn bởi quy trình xây dựng. Khi nghiên cứu một tổ hợp cụ thể, hãy kiểm tra kết quả xây dựng liên quan đến phiên bản đó.
+[Các mod khác · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Trong trường hợp xảy ra sự cố trong một bộ mod lớn, hãy theo dõi [hướng dẫn khắc phục sự cố](#rk-troubleshooting). Hãy bao gồm cả các phiên bản mod đầy đủ trong báo cáo của bạn.
 

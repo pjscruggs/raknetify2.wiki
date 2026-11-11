@@ -127,7 +127,7 @@ Servijer / Velocity / BungeeCord
 
 ### Version digendere!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [Disklêriañ ur fazi](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Skridaozerien ar modoù a c'hall implijout ar [c'hetal evit urzh ar pakadoù](#r
 - [Pellgargañ](https://github.com/pjscruggs/raknetify2/releases)
 - [Kod mammenn](https://github.com/pjscruggs/raknetify2)
 - [Heuliañ ar fazioù](https://github.com/pjscruggs/raknetify2/issues)
-- [Savadennoù hag amprouadoù kenglotañ](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [Modoù all · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Implijout a ra Raknetify2 an [aotre-implij MIT](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) ha mirout a ra an evezhiadennoù orin diwar-benn ar gwirioù aozer. Diazezet eo e god rouedad war Raknetify ha [netty-raknet](https://github.com/RelativityMC/netty-raknet).
 
@@ -441,9 +441,7 @@ Gwiriit petra a genglot gant ar stumm resis a bellgargit. Gallout a ra ar skourr
 
 ### Stummoù Minecraft ha Java
 
-Evit Fabric, pellgargit `compatibility.json` eus an hevelep stumm hag ar JAR. Kavit ho stumm Minecraft e `gameVersions`, ha gwiriit ar rekizoù `depends` er moned dereat dindan `runtimes`. Evit bodañ titouroù eo ar restr JSON-se, ha n'eus ket ezhomm d'he lakaat en teuliad `mods`.
-
-Evit Forge, NeoForge ha Spigot/Paper, gwiriit ar stummoù rekis meneget er restr ha war he fajenn bellgargañ. N'eo ket trawalc'h an degemer gant ur c'harger da brouiñ an degemer gant unan all.
+[Stummoù Minecraft ha Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 Ar stumm Java meneget gant Raknetify2 eo an hini bihanañ a c'haller implijout. Gallout a ra Minecraft pe ar c'harger goulenn ur stumm nevesoc'h. Dibabit ur stumm Java a glot gant an tri rekiz.
 
@@ -459,7 +457,7 @@ Treuzdougen a ra Raknetify2 komenad c'hoari Minecraft evel m'emañ. Evit kennask
 
 ### Modoù all
 
-Er [proses sevel](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) e vez amprouet ar c'heñver gant Polymer, Krypton, PacketFixer ha Fast IP Ping. Ar stummoù hag ar c'henstrolladoù diuzet gant ar proses hepken a vez amprouet. Sellit ouzh disoc'hoù sevel ar stumm p'emaoc'h o klask diwar-benn ur c'henstrollad resis.
+[Modoù all · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Ma vez ur fazi en ur pakad modoù brasoc'h, heuilhit an [heñcher evit kavout ar fazioù](#rk-troubleshooting). Roit stumm resis pep mod en ho tanevell.
 

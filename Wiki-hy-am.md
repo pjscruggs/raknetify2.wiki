@@ -127,7 +127,7 @@
 
 ### Անհամապատասխան վարկած
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [Զեկուցել Սխալները](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Mod-ի հեղինակները կարող են օգտագործել [փաթեթն
 - [Բեռնել](https://github.com/pjscruggs/raknetify2/releases)
 - [Սկզբնական կոդ](https://github.com/pjscruggs/raknetify2)
 - [Խնդիրների հետևող](https://github.com/pjscruggs/raknetify2/issues)
-- [Ընտրեք համապատասխանությունը](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [Այլ mod- ներ · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2-ը օգտագործում է [MIT թույլտվություն](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE)-ը և պահպանում է սկզբնական հեղինակային իրավունքի նշումները։ Նրա ցանցային իրականացումը հիմնված է Raknetify-ի և [netty-raknet](https://github.com/RelativityMC/netty-raknet)-ի վրա։
 
@@ -441,9 +441,7 @@ IPv4 երթուղիչի հետևում տեղադրելու համար:
 
 ### Minecraft և Java տարբերակներ
 
-Fabric-ի համար, ներբեռնեք `compatibility.json`-ը JAR-ի նույն տարբերակից։ Ստուգեք Minecraft-ի տարբերակը `gameVersions`-ում, ապա ստուգեք `runtimes`-ի համապատասխան մուտքը՝ `depends`-ի պահանջների համար։ Այս JSON ֆայլը հղման փաստաթուղթ է և չի պահանջվում տեղադրել `mods` պանակում։
-
-Forge, NeoForge և Spigot/Paper-ի համար ստուգեք արտեֆակտի և դրա ներբեռնման ցանկի կողմից հայտարարված տարբերակի պահանջները։ Մի բեռնիչի աջակցությունը չի հաստատում մյուսի աջակցություն։
+[Minecraft և Java տարբերակներ · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 Java- ի պահանջը, որը հայտարարել է Raknetify2- ը, իր նվազագույնն է։ Minecraft- ը կամ բեռնողը կարող է պահանջել ավելի նոր Runtime- ը։ Ընտրեք Java- ի տարբերակ, որը համապատասխանում է բոլոր երեքին։
 
@@ -459,7 +457,7 @@ Raknetify2-ը կրում է Minecraft-ի խաղի պրոտոկոլները։ Min
 
 ### Այլ mod- ներ
 
-[կառուցել աշխատանքային հոսք](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml)-ը ներառում է համապատասխանության ստուգումներ, որոնք ներառում են Polymer, Krypton, PacketFixer, և Fast IP Ping-ը։ Այս ստուգումները ներառում են տարբերակներ և համադրություններ, որոնք ընտրված են աշխատանքային հոսքի կողմից։ Ստուգեք տարբերակի համապատասխան կառուցման արդյունքները, երբ ուսումնասիրում եք հատուկ համադրություն։
+[Այլ mod- ներ · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Մեծ modpack-ում սխալի դեպքում հետևեք [Օգտագործող](#rk-troubleshooting)-ին։ Ձեր զեկույցում ներառեք mod-ի ամբողջական տարբերակները։
 

@@ -127,7 +127,7 @@ Zerver / Velocity / BungeeCord
 
 ### Versijon nit kompatibel!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [Fähle melde](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Wer Mods määt, kann üvver de [Schnettstell för de Paketreihefolg](#rk-mod-in
 - [Downloads](https://github.com/pjscruggs/raknetify2/releases)
 - [Quällcode](https://github.com/pjscruggs/raknetify2)
 - [Fehler mälde](https://github.com/pjscruggs/raknetify2/issues)
-- [Builds un Kompatibilitätstests](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [Angere Mods · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2 steiht unger dä [MIT-Lizenz](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) un behält de ursprüngliche Urhävverrächtshinwies. De Netzwerktechnik baut op Raknetify un [netty-raknet](https://github.com/RelativityMC/netty-raknet) op.
 
@@ -441,9 +441,7 @@ Prööf de Kompatibilität för jenau die Versijon, die de eraffläds. Dä Entwe
 
 ### Minecraft- un Java-Versijone
 
-Lad för Fabric de `compatibility.json` us dä selve Veröffentlichung wie de JAR eraff. Sök ding Minecraft-Versijon unger `gameVersions` un loor em passende Endraach unger `runtimes`, wat unger `depends` verlangk weed. Die JSON-Datei es för nohzeloore un jehürt nit en dä Ordner `mods`.
-
-Loor bei Forge, NeoForge un Spigot/Paper, wat för Versijone de Datei un ihr Download-Sigg verlange. Läuf jet op enem Loader, säht dat nix üvver de andere.
+[Minecraft- un Java-Versijone · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 Raknetify2 jitt de kleinste Java-Versijon aan, die et bruch. Minecraft udder dä Loader künne en neuere Laufziggömjävung bruche. Nemm en Java-Versijon, die all drei Vörussetzunge erföllt.
 
@@ -459,7 +457,7 @@ Raknetify2 üvverdräät dat vorhandene Spillprotokoll vun Minecraft. Öm versch
 
 ### Angere Mods
 
-Dä [Build-Workflow](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) test de Kompatibilität unger anderem met Polymer, Krypton, PacketFixer un Fast IP Ping. De Tests jelle för de Versijone un Kombinatione, die dä Workflow uusjesöök hät. För en bestempte Kombination loor de Build-Erjevniss vun dä jeweilije Veröffentlichung aan.
+[Angere Mods · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Bei enem Fehler en enem jrößere Modpack folg dä [Aaleidung för de Fehlersök](#rk-troubleshooting). Jivv en dä Mäldung de jenaue Versijone vun all de Mods aan.
 

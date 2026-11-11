@@ -127,7 +127,7 @@ Server / Velocity / BungeeCord
 
 ### I lerië lá camaitë!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [Leptenta loimar](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Carindor napanwaron polir yuhta [i yanta i hereno ocombion](#rk-mod-integration)
 - [Cavië i maxarma](https://github.com/pjscruggs/raknetify2/releases)
 - [I tencelë i maxarmava](https://github.com/pjscruggs/raknetify2)
 - [Nyarda i loitieron](https://github.com/pjscruggs/raknetify2/issues)
-- [Carië ar tyastië i camaitiéva](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [Hyana napanwar · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2 yuhta [i lávë MIT](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) ar varya i yessë-tengwi i lávéva i carindoron. I maxarma mentiéva né carina Raknetify ar [netty-raknet](https://github.com/RelativityMC/netty-raknet) nómesser.
 
@@ -441,9 +441,7 @@ Himyalë TCP mára tanë er i tië TCP. Qui RakNet larta tenna i lúmë vanwa, �
 
 ### Leriër Minecrafto ar Java
 
-I Fabric-en, á cavë `compatibility.json` et i imya lérië ar i JAR. Á cesta i lérië Minecraftolya i `gameVersions`, tá á henta i mauri `depends` i camaitë tanwassë `runtimes`. I cómë JSON sina cenien ná. Lá mauya panyalyë sa i pocossë `mods`.
-
-I Forge-n, NeoForge-n ar Spigot/Paper-en, á henta i mauri i lériërion i cómessë ar i parmalassessë yallo cavilyë sa. I camaitië er tulya-napanwaren lá tanë camaitië hyanan.
+[Leriër Minecrafto ar Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 I lérië Java i Raknetify2 maura ná i anpitya. Minecraft hya i tulya-napanwar polë maura vinya lérië. Á cilë lérië Java camaitë i neldë maurin.
 
@@ -459,7 +457,7 @@ Raknetify2 colë i sanyë tië tyalmeva Minecrafto. Himyalë imbi alimya leriër
 
 ### Hyana napanwar
 
-[I tië cariéva](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) tyasta camaitië as Polymer, Krypton, PacketFixer ar Fast IP Ping. I tyastier tuluhtar er i leriër ar i hostor i cilina i tiessë tanomë. Írë cestalyë i loitië i hosto, á henta i tecmer i cariéva i lériëo tana.
+[Hyana napanwar · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Qui bára hosto napanwaron loita, á hilya [i parma cestiéva i loitiëo](#rk-troubleshooting). Á tecë i leriër ilyë napanwaron i nyarielyassë.
 

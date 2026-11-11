@@ -127,7 +127,7 @@ Serwer / Velocity / BungeeCord
 
 ### Spōrno werzyjo!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [Zgłoś feler](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Autory modów mogōm używać [interfejsu porzōndku paketōw](#rk-mod-integrati
 - [Pobraniŏ](https://github.com/pjscruggs/raknetify2/releases)
 - [Kod zdrzōdłowy](https://github.com/pjscruggs/raknetify2)
 - [Zajta zwiōnzanŏ z śledzyniym niyprzileżytości](https://github.com/pjscruggs/raknetify2/issues)
-- [Budowanie i weryfikacyjŏ kōmpatybilności](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [Inksze mody · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2 spotrzebowuje [licyncyjõ MIT](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) i zachowuje ôryginalne cechy praw autōrskich. Jego implymyntacyjŏ necowŏ ôpiyrŏ sie na Raknetify jak tyż [netty-raknet](https://github.com/RelativityMC/netty-raknet).
 
@@ -441,9 +441,7 @@ Wybadej zgodliwość tyj wersyje, kerõ chcesz pobrać. Gałōnź roboczŏ może
 
 ### Wersyje Minecraft i Java
 
-Dlŏ Fabric pobier `compatibility.json` z tego samego wydaniŏ co zbiōr JAR. Znojdź swojã wersyjõ Minecraft w `gameVersions`, dalij ôdczytej wymŏganiŏ `depends` z ôdpednigo wpisu w `runtimes`. Tyn zbiōr JSON suży do wglądu i niy trza go wrażać w katalogu `mods`.
-
-W przipadku Forge, NeoForge jak tyż Spigot / Paper przinŏleży wybadać wymŏganiŏ wersyje ôkryślōne bez artefakt jak tyż jego wykŏz pobrań. Bedynōng na jednym loaderze niy ôznaczŏ bedynōngu na inkszym.
+[Wersyje Minecraft i Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 Wymŏganiŏ Java ôkryślōne bez Raknetify2 sōm minimalne. Minecraft abo loader mogōm wymŏgać nowszyj wersyje runtime. Ôbier wersyjõ Java, kerŏ społniŏ wszyjske trzi wymŏganiŏ.
 
@@ -459,7 +457,7 @@ Raknetify2 ôbsuguje bydōncy protokōł szpilu Minecraft. Połōnczynie roztōm
 
 ### Inksze mody
 
-[Ładówka bauplacu](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) ôbyjmuje wybadowanie kōmpatybilności z użyciym Polymer, Kryptōn, PacketFixer i Fast IP Ping. Te wybadowaniŏ tykajōm wersyje i kōmbinacyji ôbranych bez ładówkę. Przi podszukowaniu kōnkretnyj kōmbinacyje przinŏleży wybadać wyniki zwiōnzane z danym wydaniym.
+[Inksze mody · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 W przipadku awaryje w srogszym modpacku, użyj z [ôkludzŏcza rozwiōnzowaniŏ niyprzileżytości](#rk-troubleshooting). We swojim reporcie zarachuj połne wersyje modów.
 

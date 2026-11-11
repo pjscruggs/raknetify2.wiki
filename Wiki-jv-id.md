@@ -127,7 +127,7 @@ Jaringladi / Velocity / BungeeCord
 
 ### Vèrsi ora mathuk!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [Lapuraké Tetuma](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Penulis mod bisa nggunakake [packet ordering interface](#rk-mod-integration) kan
 - [Unduh](https://github.com/pjscruggs/raknetify2/releases)
 - [Kode sumber](https://github.com/pjscruggs/raknetify2)
 - [Pelacak masalah](https://github.com/pjscruggs/raknetify2/issues)
-- [Ngwangun lan mriksa kecocokan](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [Mod liyane · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2 migunakaké [Lisénsi MIT](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) lan nglestarikaké kabar hak cipta asli. Implementasi jaringané dibangun ing Raknetify lan [netty-raknet](https://github.com/RelativityMC/netty-raknet).
 
@@ -441,9 +441,7 @@ Priksa kompatibilitas kanggo rilis kang diundhuh. Cabang pangembangan bisa ngand
 
 ### Versi Minecraft lan Java
 
-Kanggo Fabric, unduh `compatibility.json` saka rilis kang padha karo JAR. Priksa versi Minecraft ing `gameVersions`, banjur priksa entri sing relevan ing ngisor `runtimes` kanggo syarat `depends`. Fail JSON iki minangka dokumèn referensi lan ora perlu mlebu ing folder `mods`.
-
-Kanggo Forge, NeoForge, lan Spigot/Paper, periksa persyaratan versi kang dideklarasikaké déning artefak lan dhaptar ngundhuh. Dukungan ing siji pamuter ora mbangun dukungan ing liyane.
+[Versi Minecraft lan Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 Persyaratan Java kang dinyatakaké déning Raknetify2 iku minimumé. Minecraft utawa pamuter bisa uga mbutuhaké runtime kang luwih anyar. Pilih versi Java kang memenuhi kateluné.
 
@@ -459,7 +457,7 @@ Raknetify2 duwé protokol game Minecraft kang wis ana. Nggabungake versi Minecra
 
 ### Mod liyane
 
-[mbangun aliran kerja](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) nggabungaké panyetujoni kecocokan kang nglibatakaké Polymer, Krypton, PacketFixer, lan Fast IP Ping. Panyetujoni mau nglumpukaké versi lan kombinasi kang dipilih déning workflow. Priksa asil mbangun sing ana gandhengane karo rilis nalika nyelidiki kombinasi tartamtu.
+[Mod liyane · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Kanggo kegagalan ing modpack kang luwih gedhé, tindakaké [troubleshooting guide](#rk-troubleshooting). Tambahaké versi mod lengkap ing laporanmu.
 

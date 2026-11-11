@@ -127,7 +127,7 @@ Server / Velocity / BungeeCord
 
 ### Neodgovarajuća verzija!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [Prijavite bugove](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Autori modifikacija mogu koristiti [sučelje za naručivanje paketa](#rk-mod-int
 - [Preuzimanja](https://github.com/pjscruggs/raknetify2/releases)
 - [Izvorni kod](https://github.com/pjscruggs/raknetify2)
 - [Tragač za problemima](https://github.com/pjscruggs/raknetify2/issues)
-- [Provjere sastavljanja i kompatibilnosti](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [Ostale modifikacije · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2 koristi [MIT licence](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) i zadržava originalne obavijesti o autorskim pravima, a mrežna implementacija se temelji na Raknetify i [netty-raknet](https://github.com/RelativityMC/netty-raknet).
 
@@ -441,9 +441,7 @@ Provjeri kompatibilnost za određeno izdanje koje preuzimaš. Razvojna grana mo�
 
 ### Minecraft i Java verzije
 
-Za Fabric, preuzmite `compatibility.json` iz istog izdanja kao i JAR. Provjerite svoju Minecraft verziju u `gameVersions`, zatim provjerite relevantni unos pod `runtimes` za njegove `depends` zahtjeve. Ova JSON datoteka je referentni dokument i ne treba da ide u `mods` direktorij.
-
-Za Forge, NeoForge, i Spigot/Paper, provjerite zahtjeve verzije deklarirane od strane artefakta i njegove liste preuzimanja. Podrška na jednom učitavaču ne uspostavlja podršku na drugom.
+[Minecraft i Java verzije · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 Java zahtjev deklariran od strane Raknetify2 je njegov minimum. Minecraft ili učitavač mogu zahtijevati novije runtime. Odaberite Java verziju koja zadovoljava sve tri.
 
@@ -459,7 +457,7 @@ Raknetify2 nosi postojeći Minecraft-ov protokol igre.Povezivanje različitih Mi
 
 ### Ostale modifikacije
 
-[izgraditi radni tok](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) uključuje provjere kompatibilnosti koje uključuju Polymer, Krypton, PacketFixer, i Fast IP Ping. Te provjere pokrivaju verzije i kombinacije odabrane tokom rada. Provjerite rezultate vezane za izgradnju izdanja kada istražujete određenu kombinaciju.
+[Ostale modifikacije · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Za kvar u većem modpacku, pratite [troubleshooting guide](#rk-troubleshooting). Uključite kompletne mod verzije u svoj izvještaj.
 

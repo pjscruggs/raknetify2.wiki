@@ -127,7 +127,7 @@ Mekatlapalēwīlli / Velocity / BungeeCord
 
 ### ¡Tlayankwililistli axtlahtlālilōni!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [Xikīxpānti tlahtlakōlli](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Tlen kichīwah mod welih kitekiwiah [API tlen kitekpāna tlakimilli](#rk-mod-int
 - [Tlatemōwilistli](https://github.com/pjscruggs/raknetify2/releases)
 - [Tlachīwilkōdigoh](https://github.com/pjscruggs/raknetify2)
 - [Tlahtlakōlīxpāntilistli](https://github.com/pjscruggs/raknetify2/issues)
-- [Tlachīwalistli īwān tlayehyēkolistli](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [Sekīnok mod · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2 kitekiwia [licensiah MIT](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) īwān kipiya achto tlahkwilohkāmeh īntlayōlmelāwalis. Ītepostokatsawal onkīsa Raknetify īwān [netty-raknet](https://github.com/RelativityMC/netty-raknet).
 
@@ -441,9 +441,7 @@ Xikitta tlen tekiti īka nē moyankwililistli tlen tiktemōwia. Īpan kōdigoh t
 
 ### Minecraft īwān Java moyankwililistli
 
-Īpan Fabric, xiktemōwi `compatibility.json` san īpan nē moyankwililistli kānin tiksēlih JAR. Xikitta Minecraft moyankwililistli īpan `gameVersions`. Teipan xiktemo īpan `runtimes` tlen mitsāsi īwān xikitta tlen moneki īpan `depends`. Ni JSON tlasemachtilistli san inik tikpōwas. Axmoneki tiktlālīs īpan `mods`.
-
-Īpan Forge, NeoForge īwān Spigot/Paper, xikitta tlen kineki tlasemachtilistli īwān tlen kihtoa āmatl kānin timotemōwi. Tlān tekiti īka sē mod tēmītihkētl, axma tikneltoka īka nē nō tekiti īka sēyok.
+[Minecraft īwān Java moyankwililistli · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 Java moyankwililistli tlen kineki Raknetify2 ya tlen achto tlen moihyōwia. Minecraft so mod tēmītihkētl welis kineki sē yankuik. Xiktlapehpeni sē Java tlen kiihyōwiah nochin ēyi.
 
@@ -459,7 +457,7 @@ Raknetify2 kitītlani tlen Minecraft kitītlani īpan māwiltilistli. Tlān tikn
 
 ### Sekīnok mod
 
-Īpan [tlachīwalistli īwān tlayehyēkolistli](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) moyehyēkoah Polymer, Krypton, PacketFixer īwān Fast IP Ping. Nē tlayehyēkolistli san kinkwitlawia moyankwililistli īwān nelolistli tlen motlapehpenih nopah. Tlān tiktemoa sē nelolistli, xikitta tlayehyēkolistli tlen īāxkā nē moyankwililistli.
+[Sekīnok mod · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Tlān mokwapoloa īpan sē wēyi modpack, xikitta [tlahtlakōltēmōlistli](#rk-troubleshooting). Xitēnēwa nochin mod īwān īnmoyankwililis īpan motēīxpāntilis.
 

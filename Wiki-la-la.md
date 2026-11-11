@@ -127,7 +127,7 @@ Moderatrum / Velocity / BungeeCord
 
 ### Versio obsoleta!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [Menda perscribe](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Auctores modorum per [instrumentum ordinandorum fasciculorum](#rk-mod-integratio
 - [Tabularia deponenda](https://github.com/pjscruggs/raknetify2/releases)
 - [Codex fontanus](https://github.com/pjscruggs/raknetify2)
 - [Index mendorum](https://github.com/pjscruggs/raknetify2/issues)
-- [Constructio et experimenta convenientiae](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [Alii modi · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2 [licentia MIT](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) utitur et pristinas notas iuris auctorum servat. Codex ad rete pertinens operibus Raknetify et [netty-raknet](https://github.com/RelativityMC/netty-raknet) nititur.
 
@@ -441,9 +441,7 @@ Convenientiam illius ipsius versionis quam deponis inspice. Ramus in quo opus el
 
 ### Versiones Minecraft et Java
 
-Si Fabric adhibes, depone `compatibility.json` ex eadem editione ac JAR. In `gameVersions` quaere versionem Minecraft, deinde in `runtimes` sub elemento idoneo lege condiciones in `depends` positas. Hoc tabularium JSON ad consulendum datur. In directorium `mods` ponendum non est.
-
-Pro Forge, NeoForge et Spigot/Paper inspice quas versiones ipsum tabularium et pagina ex qua deponitur postulent. Si unus modorum onerator versionem recipit, non inde sequitur alterum quoque recipere.
+[Versiones Minecraft et Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 Versio Java a Raknetify2 declarata minima est. Minecraft vel modorum onerator potest recentiorem postulare. Elige versionem Java quae omnibus tribus sufficiat.
 
@@ -459,7 +457,7 @@ Raknetify2 ipsum protocollum ludi Minecraft vehit. Ad varias versiones Minecraft
 
 ### Alii modi
 
-In [processu constructionis](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) fiunt experimenta cum Polymer, Krypton, PacketFixer et Fast IP Ping. Probantur versiones et coniunctiones ibi electae. Si de certa coniunctione quaeris, lege exitus experimentorum ad illam editionem pertinentes.
+[Alii modi · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Si mendum in maiore modorum fasciculo occurrit, sequere [praecepta de mendis inveniendis](#rk-troubleshooting). In relatione versiones integras modorum indica.
 

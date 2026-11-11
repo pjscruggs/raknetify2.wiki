@@ -127,7 +127,7 @@ Minecraft клиенттары һәм серверҙары өсөн RakNet аш�
 
 ### Бергә куйһығыҙ нөсхә!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [Хата таптығыҙ?](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Raknetify2 – ishland эшләгән [Raknetify](https://github.com/RelativityM
 - [Күсереп алыу](https://github.com/pjscruggs/raknetify2/releases)
 - [Сығанаҡ код](https://github.com/pjscruggs/raknetify2)
 - [Хаталар исемлеге](https://github.com/pjscruggs/raknetify2/issues)
-- [Йыйыу һәм ярашлылыҡты тикшереү](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [Башҡа модтар · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2 [MIT лицензияһы](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) буйынса таратыла. Баштағы авторлыҡ хоҡуғы тураһындағы яҙмалар һаҡланған. Селтәр өлөшө Raknetify һәм [netty-raknet](https://github.com/RelativityMC/netty-raknet) нигеҙендә эшләнгән.
 
@@ -441,9 +441,7 @@ TCP аша уңышлы инеү TCP юлын ғына раҫлай. RakNet ва
 
 ### Minecraft һәм Java нөсхәләре
 
-Fabric өсөн `compatibility.json` файлын JAR менән бер үк сығарылыштан алығыҙ. Minecraft нөсхәһен `gameVersions` эсендә, ә уға тейешле `runtimes` яҙмаһының талаптарын `depends` эсендә тикшерегеҙ. Был JSON белешмә өсөн генә, уны `mods` папкаһына һалыу кәрәкмәй.
-
-Forge, NeoForge һәм Spigot/Paper өсөн файлдың үҙендә һәм күсереп алыу битендә күрһәтелгән нөсхә талаптарын тикшерегеҙ. Бер йөкләгестә эшләү икенсеһендә лә эшләр тигәнде аңлатмай.
+[Minecraft һәм Java нөсхәләре · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 Raknetify2 Java-ның иң түбән яраҡлы нөсхәһен күрһәтә. Minecraft йә йөкләгес яңыраҡ Java талап итә ала. Өс талапҡа ла яуап биргән нөсхәне һайлағыҙ.
 
@@ -459,7 +457,7 @@ Raknetify2 Minecraft-тың үҙ уйын протоколын тапшыра. �
 
 ### Башҡа модтар
 
-[Йыйыу барышы](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) Polymer, Krypton, PacketFixer һәм Fast IP Ping менән эшләүҙе тикшерә. Был һынауҙар унда һайланған нөсхәләргә һәм ҡушылмаларға ғына ҡағыла. Айырым ҡушылманы тикшергәндә, үҙ сығарылышығыҙҙың йыйыу һөҙөмтәләрен ҡарағыҙ.
+[Башҡа модтар · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Ҙур модтар йыйынтығында хата сыҡһа, [хаталарҙы эҙләү ҡулланмаһын](#rk-troubleshooting) ҡарағыҙ. Хәбәрҙә модтарҙың тулы нөсхәләрен яҙығыҙ.
 

@@ -127,7 +127,7 @@ Server / Velocity / BungeeCord
 
 ### Ühildumatu versioon!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [Teata vigadest](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Mod autorid saavad kasutada [Pakettide tellimise liides](#rk-mod-integration) de
 - [Allalaadimised](https://github.com/pjscruggs/raknetify2/releases)
 - [Lähtekood](https://github.com/pjscruggs/raknetify2)
 - [Väljaande jälgija](https://github.com/pjscruggs/raknetify2/issues)
-- [Järjenduse ja ühilduvuse kontrollimine](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [Muud modid · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2 kasutab [MIT litsents](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE)-d ja säilitab originaalsed autoriõiguse märkused, selle võrgu rakendused põhinevad Raknetify ja [netty-raknet](https://github.com/RelativityMC/netty-raknet)-l.
 
@@ -441,9 +441,7 @@ Kontrolli allalaaditava väljaande ühilduvust. Arendusharu võib sisaldada tuge
 
 ### Minecraft ja Java versioonid
 
-Fabric puhul laadi alla `compatibility.json` samast versioonist kui JAR. Kontrolli oma Minecraft versiooni `gameVersions`-s, seejärel vaata `depends` nõuete kohta vastavat kirje `runtimes` all. See JSON fail on viitedokument ja ei pea minema `mods` kausta.
-
-Forge, NeoForge ja Spigot/Paper puhul kontrollige versiooninõudeid, mis on deklareeritud artefakti ja selle allalaadimise loendi poolt.Ühe laadija tugi ei kehtesta teise laadija tuge.
+[Minecraft ja Java versioonid · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 Raknetify2 poolt deklareeritud Java nõue on minimaalne. Minecraft või laadur võib nõuda uuemat käitusaega. Vali Java versioon, mis vastab kõigile kolmele.
 
@@ -459,7 +457,7 @@ Erinevate Minecraft versioonide ühendamiseks on vaja ühilduvaid protokolli tõ
 
 ### Muud modid
 
-[Töövoo loomine](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) sisaldab ühilduvuskontrolle, mis hõlmavad Polymer, Krypton, PacketFixer ja Fast IP Ping. Need kontrollid hõlmavad töövoo valitud versioone ja kombinatsioone. Kontrollige väljaandega seotud koostamise tulemusi, kui uurite konkreetset kombinatsiooni.
+[Muud modid · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Suurema modpacki ebaõnnestumise korral järgi [Tõrkeotsingu juhend](#rk-troubleshooting)-d ja lisa oma raportisse täielikud mod-ide versioonid.
 

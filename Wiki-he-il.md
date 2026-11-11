@@ -127,7 +127,7 @@
 
 ### גרסת משחק לא תומכת!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [דווח על תקלות](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Raknetify2 הוא פיצול של [Raknetify](https://github.com/RelativityMC/ra
 - [הדפסה](https://github.com/pjscruggs/raknetify2/releases)
 - [קוד מקור](https://github.com/pjscruggs/raknetify2)
 - [מעקב פתרונות](https://github.com/pjscruggs/raknetify2/issues)
-- [בנייה ובדיקות התאמה](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [מודים אחרים · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2 משתמש בהתקן הרישיון [MIT](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) ושומר על ההערות של זכויות היוצרים המקוריות. הביצועים שלו ברשת מבוססים על Raknetify ו- [netty-raknet](https://github.com/RelativityMC/netty-raknet).
 
@@ -441,9 +441,7 @@ Raknetify2 client --UDP--> Velocity או BungeeCord --TCP--> backend server
 
 ### גרסאות Minecraft ו-Java
 
-לגבי Fabric, הורידו את `compatibility.json` מהאותו פרויקט כמו ה-JAR. בדקו את גרסת Minecraft שלכם בקובץ `gameVersions`, ולאחר מכן בדקו את הפרטים הרלוונטיים בקובץ `runtimes` לגבי הדרישות של `depends`. קובץ JSON זה הוא מסמך רשום, ולכן אין צורך להכניס אותו לקבוצה `mods`.
-
-לגבי Forge, NeoForge ו-Spigot/Paper, יש לבדוק את דרישות הגרסה שהצהיבה המוצר ופרסום ההורדה שלו מציינים. תמיכה בלקסר אחד אינה מבטיחה תמיכה בלקסר אחר.
+[גרסאות Minecraft ו-Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 הדרישה של Java שהגדירה Raknetify2 היא הדרישה המינימלית. Minecraft או המארח עשויים לדרוש ביצוע תוכנית בגרסה עדכנית יותר. בחרו גרסה של Java שעונה על כל שלוש הדרישות.
 
@@ -459,7 +457,7 @@ Raknetify2 מכיל את פרוטוקול המשחק הקיים של Minecraft. 
 
 ### מודים אחרים
 
-שגרת העבודה של הבנייה ([build workflow](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml)) כוללת בדיקות התאמה שכוללות את Polymer, Krypton, PacketFixer ו-Fast IP Ping. בדיקות אלו עוסקות בווריאנטים ושילובים שנבחרו על ידי שגרת העבודה. יש לבדוק את תוצאות הבנייה של השקה הרלוונטית כאשר חוקרים שילוב מסוים.
+[מודים אחרים · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 במקרה של כשל במאפסים גדולים, עקבו אחר ההנחיות לתיקון תקלות [ההנחיות לתיקון תקלות](#rk-troubleshooting). ציינו את גרסאות המאפסים המלאות בדיווח שלכם.
 

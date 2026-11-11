@@ -127,7 +127,7 @@ Serveris / Velocity / BungeeCord
 
 ### Nesuderinama versija!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [Pranešti klaidas](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Mod autoriai gali naudoti [paketų užsakymo sąsaja](#rk-mod-integration) dekla
 - [Atsisiuntimai](https://github.com/pjscruggs/raknetify2/releases)
 - [Šaltinio kodas](https://github.com/pjscruggs/raknetify2)
 - [Problemų sekimo priemonė](https://github.com/pjscruggs/raknetify2/issues)
-- [Kompiliavimo ir suderinamumo patikros](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [Kitos mods · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2 naudoja [MIT licencija](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) ir išlaiko originalius autorių teisių pranešimus, o tinklo įgyvendinimas remiasi Raknetify ir [netty-raknet](https://github.com/RelativityMC/netty-raknet).
 
@@ -441,9 +441,7 @@ Patikrinkite suderinamumą su konkrečia laida, kurią atsisiuntėte.Vystymo ša
 
 ### Minecraft ir Java versijos
 
-Fabric, atsisiųskite `compatibility.json` iš tos pačios versijos, kaip ir JAR. Patikrinkite savo Minecraft versiją `gameVersions`, tada patikrinkite atitinkamą įrašą `runtimes`, kad sužinotumėte `depends` reikalavimus. Šis JSON failas yra informacinis dokumentas ir nereikia eiti į `mods` aplanką.
-
-Jei naudojate Forge, NeoForge ir Spigot/Paper, patikrinkite versijos reikalavimus, nurodytus artefakte ir jo atsisiuntimo sąraše.Vieno įkėlėjo palaikymas nenustato kito palaikymo.
+[Minecraft ir Java versijos · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 Java reikalavimai, kuriuos deklaruoja Raknetify2, yra minimalūs. Minecraft arba įkėlėjui gali reikėti naujesnės vykdyklės. Pasirinkite Java versiją, kuri atitinka visus tris reikalavimus.
 
@@ -459,7 +457,7 @@ Raknetify2 naudoja Minecraft žaidimų protokolą, o norint prijungti skirtingas
 
 ### Kitos mods
 
-[sukurti darbo eigą](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) apima suderinamumo patikrinimus, susijusius su Polymer, Krypton, PacketFixer ir Fast IP Ping. Šie patikrinimai apima darbo eigos pasirinktas versijas ir derinius. Patikrinkite išleidimo susijusius kūrimo rezultatus, kai nagrinėjamas tam tikras derinys.
+[Kitos mods · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Dėl gedimo didesniame modpack, sekite [Trikčių šalinimo vadovas](#rk-troubleshooting). Įtraukite visas mod versijas į savo ataskaitą.
 

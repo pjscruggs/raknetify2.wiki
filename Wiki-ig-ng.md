@@ -127,7 +127,7 @@ Njēozī / Velocity / BungeeCord
 
 ### Comdị adabaghị!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [Bipụta mkpọ](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Mod authors nwere ike iji [packet ordering interface](#rk-mod-integration) ka ha
 - [Nbudata](https://github.com/pjscruggs/raknetify2/releases)
 - [Kóòdù isi](https://github.com/pjscruggs/raknetify2)
 - [Nlekọta nsogbu](https://github.com/pjscruggs/raknetify2/issues)
-- [Bipụta na nlekọta n'otu n'otu](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [Mods ndị ọzọ · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2 na-eji [MIT ikikembanye](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) ma na-echekwa ihenhọrọ nke ọbịbịa. Nhazi netwọk ya na-ebubata na Raknetify na [netty-raknet](https://github.com/RelativityMC/netty-raknet).
 
@@ -441,9 +441,7 @@ Nnwale n'ụdị n'ụdị maka mbipụta ọbụla ị na-ebubata. Òtù nke 
 
 ### Minecraft na Java mbido
 
-Maka Fabric, budata `compatibility.json` site n'ike nke ọbụla dị ka JAR. Gbanwee Minecraft nsụgharị gị n'ime `gameVersions`, mgbe ahụ gbanwee nbanye dị mkpa n'okpuru `runtimes` maka mkpa `depends` ya. Faịlụ JSON a bụ ndesịta ozi ahụ ma ọ bụghị mkpa ịga na `mods` nsomebefaịlụ.
-
-Maka Forge, NeoForge, na Spigot/Paper, nyochaa ihenhọrọ nke nsụgharị akọwapụtara site n'artifọgụ na ndebata ndebata ya. Nnyemaka na mbubata ọbụla anaghị egosi nnyemaka na nke ọzọ.
+[Minecraft na Java mbido · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 Java chọrọ akọwapụtara site na Raknetify2 bụ nke dị ala. Minecraft mọọbụ onye na-ebubata nwere ike ịchọrọ runtime ọfụụ. Họrọ ụdị Java nke na-atọ ndị ahụ niile ụtọ.
 
@@ -459,7 +457,7 @@ Raknetify2 na-eburu Minecraft's n'oge ahụ egwuregwu protoọ̀tọ̀ọ̀lụ�
 
 ### Mods ndị ọzọ
 
-[Build workflow](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) na-agụnye nlekọta n'ozuzu nke Polymer, Krypton, PacketFixer, na Fast IP Ping. Nlekọta ndị ahụ na-ekpuchi nsụgharị na nsụgharị nke a họọrọ site n'omume ọrụ. Nlekọta nsonaazụ mbipụta nke na-ejikọta ya na mbipụta mgbe ị na-enyocha nsụgharị nke ọbụla.
+[Mods ndị ọzọ · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Maka mmehie n'ime modpack buru ibu, soro [Nhazi](#rk-troubleshooting). Tinye mmegharị mod zuru ezu n'ime ndesịta ozi gị.
 

@@ -127,7 +127,7 @@ Minecraft क्लाइंट और सर्वर के लिए RakNet �
 
 ### असंगत संस्करण!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [दोष को रिपोर्ट करें](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Raknetify2, [Raknetify](https://github.com/RelativityMC/raknetify) का एक
 - [डाउनलोड](https://github.com/pjscruggs/raknetify2/releases)
 - [स्रोत कोड](https://github.com/pjscruggs/raknetify2)
 - [इश्यू ट्रैकर](https://github.com/pjscruggs/raknetify2/issues)
-- [निर्माण एवं सुसंगतता जाँचें](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [अन्य मॉड्स · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2, [MIT लाइसेंस](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) का उपयोग करता है एवं मूल कॉपीराइट सूचनाओं को बरकरार रखता है। इसका नेटवर्किंग कार्यान्वयन Raknetify एवं [netty-raknet](https://github.com/RelativityMC/netty-raknet) पर आधारित है।
 
@@ -441,9 +441,7 @@ IPv4 राउटर के पीछे होस्टिंग के लि�
 
 ### Minecraft और Java के संस्करण
 
-Fabric के लिए उसी रिलीज़ से `compatibility.json` डाउनलोड करें जिससे आपने JAR लिया था। `gameVersions` में अपना Minecraft संस्करण देखें। फिर `runtimes` में संबंधित प्रविष्टि के अंतर्गत `depends` में दी गई ज़रूरतें जाँचें। यह JSON फ़ाइल केवल जानकारी के लिए है। इसे `mods` फ़ोल्डर में रखने की ज़रूरत नहीं है।
-
-Forge, NeoForge, एवं Spigot/Paper के लिए, आर्टिफैस्ट एवं उसकी डाउनलोड लिस्ट में बताए गए संस्करण आवश्यकताओं को ध्यान में रखें। एक लोडर पर मिलने वाली सहायता, दूसरे लोडर पर भी मिलने वाली सहायता नहीं होगी।
+[Minecraft और Java के संस्करण · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 Raknetify2 द्वारा घोषित जावा आवश्यकताएँ न्यूनतम हैं। Minecraft या लोडर को नए रनटाइम की आवश्यकता हो सकती है। ऐसा जावा संस्करण चुनें जो इन तीनों आवश्यकताओं को पूरा करे।
 
@@ -459,7 +457,7 @@ Raknetify2, Minecraft के मौजूदा गेम प्रोटोक�
 
 ### अन्य मॉड्स
 
-[बिल्ड वर्कफ्लो](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) में पॉलिमर, क्रिप्टॉन, पैकेटफिक्सर एवं फास्ट आईपी पिंग से संबंधित संगतता जाँचें शामिल हैं। ये जाँचें वर्कफ्लो द्वारा चुने गए संस्करणों एवं संयोजनों को शामिल करती हैं। किसी विशेष संयोजन की जाँच करते समय किसी रिलीज़ से संबंधित बिल्ड परिणामों की जाँच करें।
+[अन्य मॉड्स · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 बड़े मॉडपैक में किसी खराबी के मामले में, [ट्रबलशूटिंग गाइड](#rk-troubleshooting) का अनुसरण करें। अपनी रिपोर्ट में सभी मॉड संस्करणों का उल्लेख करें।
 

@@ -127,7 +127,7 @@
 
 ### إصدار غير متوافق!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [الإبلاغ عن أخطاء](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Raknetify2 فرع مستقل الصيانة من [Raknetify](https://github.com/
 - [التحميلات](https://github.com/pjscruggs/raknetify2/releases)
 - [الكود الأصلي](https://github.com/pjscruggs/raknetify2)
 - [متابعة القضايا](https://github.com/pjscruggs/raknetify2/issues)
-- [البناء وفحص التوافق](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [الإعدادات الأخرى · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 يستخدم Raknetify2 رخصة [MIT](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) ويحتفظ بإشعارات حقوق النشر الأصلية. يعتمد تنفيذه الشبكي على Raknetify و[netty-raknet](https://github.com/RelativityMC/netty-raknet).
 
@@ -441,9 +441,7 @@ Spigot / Paper ≥ [0.1.0-beta.1.431](https://github.com/pjscruggs/raknetify2/re
 
 ### إصدارات Minecraft وجافا
 
-بالنسبة لبرنامج Fabric، قم بتنزيل ملف `compatibility.json` من نفس الإصدار الذي تم تنزيل ملف JAR منه. تحقق من إصدار Minecraft الخاص بك في ملف `gameVersions`، ثم تحقق من البيانات المتعلقة بمتطلبات `depends` في ملف `runtimes`. هذا الملف JSON هو وثيقة مرجعية، ولا حاجة لوضعه في مجلد `mods`.
-
-بالنسبة إلى Forge وNeoForge وSpigot/Paper، تحقّق من الإصدارات المطلوبة في بيانات الملف وفي صفحة تنزيله. عمل التعديل مع محمّل تعديلات معيّن لا يضمن عمله مع محمّل آخر.
+[إصدارات Minecraft وجافا · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 متطلبات Java التي حددها Raknetify2 هي الحد الأدنى. قد يتطلب Minecraft أو برنامج التحميل إصدارًا أحدث من Java. اختر إصدار Java يلبي جميع المتطلبات الثلاثة.
 
@@ -459,7 +457,7 @@ Spigot / Paper ≥ [0.1.0-beta.1.431](https://github.com/pjscruggs/raknetify2/re
 
 ### الإعدادات الأخرى
 
-يختبر [سير عمل البناء](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) التوافق مع Polymer وKrypton وPacketFixer وFast IP Ping. تغطي الاختبارات الإصدارات والتركيبات التي اختيرت في سير العمل. عند فحص تركيبة محددة، راجع نتائج البناء المرتبطة بالإصدار الذي تستخدمه.
+[الإعدادات الأخرى · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 إذا حدث الخلل في حزمة تعديلات أكبر، فاتبع [دليل استكشاف الأخطاء وإصلاحها](#rk-troubleshooting). اذكر أرقام إصدارات التعديلات كاملةً في البلاغ.
 

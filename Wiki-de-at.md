@@ -127,7 +127,7 @@ Server / Velocity / BungeeCord
 
 ### Inkompatible Version!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [Fehla möden](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Wer Mods entwickelt, ko üba de [Schnittstell fia de Paketreihnfolg](#rk-mod-int
 - [Downloads](https://github.com/pjscruggs/raknetify2/releases)
 - [Quellcode](https://github.com/pjscruggs/raknetify2)
 - [Föhla mödn](https://github.com/pjscruggs/raknetify2/issues)
-- [Builds und Kompatibilitätstests](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [Andere Mods · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2 steht unta da [MIT-Lizenz](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE). De ursprünglichen Urheberrechtshinweis bleibn erholtn. De Netzwearkimplementierung baut auf Raknetify und [netty-raknet](https://github.com/RelativityMC/netty-raknet) auf.
 
@@ -441,9 +441,7 @@ Prüf de Kompatibilität fia genau de Version, dest obaladst. Im Entwicklungszwe
 
 ### Minecraft- und Java-Versionen
 
-Lad fia Fabric de `compatibility.json` aus da söbn Veröffentlichung wia de JAR oba. Suach dei Minecraft-Version unta `gameVersions` und schau im passenden Eintrag unta `runtimes`, wos unta `depends` verlangt wird. De JSON-Datei is zum Nochschaugn und gheart nit in den Ordner `mods`.
-
-Prüf bei Forge, NeoForge und Spigot/Paper de Versionsanforderungen vo da jeweiligen Datei und ihrer Downloadseitn. Wann wos auf oan Loader geht, gilt des nit automatisch a fian andern.
+[Minecraft- und Java-Versionen · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 De Java-Version, de Raknetify2 angibt, is des Minimum. Minecraft oda da Loader kennan a neuere Laufzeitumgebung brauchn. Nimm a Java-Version, de olle drei Anforderungen erfüllt.
 
@@ -459,7 +457,7 @@ Raknetify2 übatrogts bestehende Spüprotokoll vo Minecraft. Fia vaschiedene Min
 
 ### Andere Mods
 
-Da [Build-Workflow](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) prüft de Kompatibilität unter anderm mit Polymer, Krypton, PacketFixer und Fast IP Ping. De Tests götn fia de Versionen und Kombinationen, de im Workflow ausgewählt san. Schau fia a bestimmte Kombination de Build-Ergebnisse vo da jeweiligen Veröffentlichung an.
+[Andere Mods · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Bei an Föhla in an größeren Modpack folg da [Anleitung zur Föhlasuche](#rk-troubleshooting). Gib in da Möldung de genauen Versionen vo olle Mods an.
 

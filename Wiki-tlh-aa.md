@@ -127,7 +127,7 @@ turwI&#x27; / Velocity / BungeeCord
 
 ### Ghu&#x27;vam lughajlu&#x27;!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [QaghvaD ja&#x27;](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Quj choHwI' chenmoHwI'pu'vaD lI' [De' veyHom patlhmoHmeH rarwI'](#rk-mod-integra
 - [lI'meH](https://github.com/pjscruggs/raknetify2/releases)
 - [nIqHom chenmoHmeH ngoq](https://github.com/pjscruggs/raknetify2)
 - [Qaghmey tetlh](https://github.com/pjscruggs/raknetify2/issues)
-- [chenmoHmeH, patmey waHmeH je](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [latlh Quj choHwI'mey · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 [MIT chaw'](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) lo' Raknetify2. qonwI'pu' wa'DIch DIbmey bopbogh De' pol. Raknetify [netty-raknet](https://github.com/RelativityMC/netty-raknet) je De' ngeHmeH ngoq lo'.
 
@@ -441,9 +441,7 @@ DalI'bogh Segh neH yInuD. chenmoHwI'pu' ngoqDaq tu'lu'bogh DuH chu' HutlhlaH Seg
 
 ### Minecraft Segh Java Segh je
 
-Fabric Dalo'chugh `compatibility.json` yIlI'. JAR noblu'bogh Seghvo' yISuq. `gameVersions`Daq Minecraft SeghlIj yInej. ghIq `runtimes`Daq 'ay' qar yInej 'ej `depends`Daq poQbogh Dochmey tInuD. laDlu'meH neH JSON ta. `mods` ta'a'Daq Dalan 'utbe'.
-
-Forge, NeoForge, Spigot/Paper ghap Dalo'chugh, taDaq, lI'meH navDaq je Seghmey poQlu'bogh tInuD. wa' taghmoHwI'Daq Qapchugh, latlhDaq Qap 'e' tobbe'.
+[Minecraft Segh Java Segh je · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 Java Segh Dalo'nISbogh 'ej Raknetify2 maqbogh Segh'e' 'oH rav'e'. Segh chu'qu' poQlaH Minecraft pagh taghmoHwI'. Hoch wej DochvaD Qapbogh Java Segh yIwIv.
 
@@ -459,7 +457,7 @@ Minecraft Quj mIw motlh lo'bogh De' qeng Raknetify2. Minecraft Segh pIm rar 'e' 
 
 ### latlh Quj choHwI'mey
 
-[chenmoHmeH mIw](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml)Daq Polymer, Krypton, PacketFixer, Fast IP Ping je waHlu'. wIvlu'bogh Seghmey ghom je neH waHlu'. wa' ghom DanuDDI', Seghvetlh chenmoHmeH ta yIlaD.
+[latlh Quj choHwI'mey · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Quj choHwI' vey tInDaq Qagh Daghochchugh, [Qagh SammeH nav](#rk-troubleshooting) yIpab. Hoch choHwI' Segh mI' tIghItlh.
 

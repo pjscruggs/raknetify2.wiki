@@ -127,7 +127,7 @@ Minecraft кардарлары жана серверлери үчүн RakNet а�
 
 ### Туура келбеген версия!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [Ката үчүн](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Raknetify2 – ishland түзгөн [Raknetify](https://github.com/RelativityMC/
 - [Жүктөп алуу](https://github.com/pjscruggs/raknetify2/releases)
 - [Баштапкы код](https://github.com/pjscruggs/raknetify2)
 - [Каталар тууралуу билдирүүлөр](https://github.com/pjscruggs/raknetify2/issues)
-- [Долбоорду чогултуу жана шайкештикти текшерүү](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [Башка моддор · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2 [MIT лицензиясы](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) менен тарайт. Баштапкы авторлордун автордук укук жөнүндөгү билдирүүлөрү сакталган. Тармак кодунун негизинде Raknetify жана [netty-raknet](https://github.com/RelativityMC/netty-raknet) жатат.
 
@@ -441,9 +441,7 @@ TCP туташуусунун ийгилиги TCP жолун гана ыраст
 
 ### Minecraft жана Java версиялары
 
-Fabric үчүн `compatibility.json` файлын JAR алынган чыгарылыштан жүктөңүз. Minecraft версияңызды `gameVersions` бөлүмүнөн таап, `runtimes` ичиндеги тиешелүү жазуунун `depends` талаптарын текшериңиз. Бул JSON файл маалымат үчүн берилген, аны `mods` папкасына салуу зарыл эмес.
-
-Forge, NeoForge жана Spigot/Paper үчүн файлда жана анын жүктөө барагында көрсөтүлгөн версия талаптарын караңыз. Бир жүктөгүчтө иштегени башка жүктөгүчтө да иштей турганын далилдебейт.
+[Minecraft жана Java версиялары · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 Raknetify2 көрсөткөн Java версиясы – эң төмөнкү талап. Minecraft же жүктөгүч жаңыраак Java талап кылышы мүмкүн. Үчөөнүн тең талаптарына жооп берген версияны тандаңыз.
 
@@ -459,7 +457,7 @@ Raknetify2 Minecraft оюнунун азыркы протоколундагы м
 
 ### Башка моддор
 
-[Чогултуу процесси](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) Polymer, Krypton, PacketFixer жана Fast IP Ping менен шайкештикти текшерет. Сыноо ошол процессте тандалган версияларга жана айкалыштарга тиешелүү. Белгилүү бир айкалышты иликтеп жатсаңыз, чыгарылышка тиешелүү чогултуунун жыйынтыгын караңыз.
+[Башка моддор · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Чоң мод жыйнагында көйгөй чыкса, [көйгөйдү издөө нускамасын](#rk-troubleshooting) аткарыңыз. Билдирүүгө бардык моддордун так версияларын кошуңуз.
 

@@ -127,7 +127,7 @@ Servilo / Velocity / BungeeCord
 
 ### Malkongrua versio!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [Raporti cimojn](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Mod aŭtoroj povas uzi la [packet ordering interface](#rk-mod-integration) por d
 - [Elŝutoj](https://github.com/pjscruggs/raknetify2/releases)
 - [Fontkodo](https://github.com/pjscruggs/raknetify2)
 - [Erarospurado](https://github.com/pjscruggs/raknetify2/issues)
-- [Konstru- kaj kongrueckontroloj](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [Aliaj moduloj · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2 uzas la [MIT licenco](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) kaj konservas la originalajn kopirajtajn notojn. Ĝia reta realigo baziĝas sur Raknetify kaj [netty-raknet](https://github.com/RelativityMC/netty-raknet).
 
@@ -441,9 +441,7 @@ Kontrolu kongruecon por la specifa eldono kiun vi elŝutas. La evoluiga branĉo 
 
 ### Minecraft kaj Java versioj
 
-Por Fabric, elŝutu `compatibility.json` el la sama eldono kiel la JAR. Kontrolu vian Minecraft- version en `gameVersions`, poste kontrolu la koncernan eron sub `runtimes` por ĝiaj `depends`- postuloj. Tiu JSON- dosiero estas referencdokumento kaj ne necesas iri en la `mods`- dosierujon.
-
-Por Forge, NeoForge, kaj Spigot/Paper, kontrolu la versiajn postulojn deklaritajn de la artefakto kaj ties elŝuta listo. Subteno de unu ŝargilo ne establas subtenon de alia.
+[Minecraft kaj Java versioj · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 La Ĝavo- postulo deklarita de Raknetify2 estas minimuma. Minecraft aŭ la ŝargilo eble bezonas pli novan rultempon. Elektu Ĝavo- version, kiu kontentigas ĉiujn tri.
 
@@ -459,7 +457,7 @@ Raknetify2 portas la ekzistantan ludprotokolon de Minecraft. Konektado de malsam
 
 ### Aliaj moduloj
 
-La [konstrui laborfluon](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) inkluzivas kongrueckontrolojn implikantajn Polymer, Krypton, PacketFixer, kaj Fast IP Ping. Tiuj kontroloj kovras la versiojn kaj kombinaĵojn elektitajn de la laborfluo. Kontrolu la asociitajn konstrurezultojn de eldono kiam esplorante apartan kombinaĵon.
+[Aliaj moduloj · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Por malsukceso en pli granda modpakaĵo, sekvu la [Troubleshooting Guide](#rk-troubleshooting). Inkludu la kompletajn mod-versiojn en via raporto.
 

@@ -127,7 +127,7 @@
 
 ### Μη συμβατή έκδοση!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [Αναφορά Σφαλμάτων](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@
 - [Λήψεις](https://github.com/pjscruggs/raknetify2/releases)
 - [Πηγαίος κώδικας](https://github.com/pjscruggs/raknetify2)
 - [Παρακολούθηση θεμάτων](https://github.com/pjscruggs/raknetify2/issues)
-- [Έλεγχοι κατασκευής και συμβατότητας](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [Άλλες τροποποιήσεις · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Ο Raknetify2 χρησιμοποιεί τον [Άδεια MIT](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) και διατηρεί τις αρχικές σημειώσεις πνευματικών δικαιωμάτων, ενώ η δικτύωσή του βασίζεται στον Raknetify και στον [netty-raknet](https://github.com/RelativityMC/netty-raknet).
 
@@ -441,9 +441,7 @@ Raknetify2 · Πελάτης --UDP--> Velocity / BungeeCord --TCP--> Διακο�
 
 ### Εκδόσεις Minecraft και Java
 
-Για Fabric, κατεβάστε το `compatibility.json` από την ίδια έκδοση με το JAR. Ελέγξτε την έκδοση Minecraft σας στο `gameVersions`, στη συνέχεια ελέγξτε την σχετική καταχώρηση κάτω από το `runtimes` για τις απαιτήσεις του `depends`. Αυτό το αρχείο JSON είναι ένα ανα referential έγγραφο και δεν χρειάζεται να τοποθετηθεί στον φάκελο `mods`.
-
-Για Forge, NeoForge, και Spigot/Paper, ελέγξτε τις απαιτήσεις έκδοσης που δηλώνονται από το τεχνούργημα και τη λίστα λήψης του.Η υποστήριξη σε ένα πρόγραμμα φόρτωσης δεν δημιουργεί υποστήριξη σε άλλο.
+[Εκδόσεις Minecraft και Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 Η απαίτηση που δηλώνεται από Raknetify2 είναι το ελάχιστο του. Minecraft ή ο φορτωτής μπορεί να απαιτεί νεότερο Επιλέξτε μια έκδοση που ικανοποιεί και τα τρία.
 
@@ -459,7 +457,7 @@ Raknetify2 · Πελάτης --UDP--> Velocity / BungeeCord --TCP--> Διακο�
 
 ### Άλλες τροποποιήσεις
 
-Ο [build workflow](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) περιλαμβάνει ελέγχους συμβατότητας που αφορούν το Polymer, το Krypton, το PacketFixer και το Fast IP Ping. Αυτοί οι έλεγχοι καλύπτουν τις εκδόσεις και τις συνδυασμούς που επιλέγει ο workflow. Ελέγξτε τα αποτελέσματα κατασκευής που σχετίζονται με μια έκδοση κατά την διερεύνηση μιας συγκεκριμένης συνδυασμού.
+[Άλλες τροποποιήσεις · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Για μια αποτυχία σε ένα μεγαλύτερο πακέτο, ακολουθήστε τα παρακάτω βήματα: [Οδηγός αντιμετώπισης προβλημάτων](#rk-troubleshooting). Συμπεριλάβετε τις πλήρεις εκδόσεις στην αναφορά σας.
 

@@ -127,7 +127,7 @@
 
 ### ເວີຊັ່ນເຂົ້າກັນບໍ່ໄດ້!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [ລາຍງານຂໍ້ຜິດພາດ](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Raknetify2 ແຍກອອກມາຈາກ [Raknetify](https://github.com/Rela
 - [ດາວໂຫຼດ](https://github.com/pjscruggs/raknetify2/releases)
 - [ລະຫັດຕົ້ນສະບັບ](https://github.com/pjscruggs/raknetify2)
 - [ບ່ອນແຈ້ງບັນຫາ](https://github.com/pjscruggs/raknetify2/issues)
-- [ສ້າງໂປຣແກຣມ ແລະ ທົດສອບຄວາມເຂົ້າກັນໄດ້](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [ມອດອື່ນໆ · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2 ໃຊ້ [ສັນຍາອະນຸຍາດ MIT](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) ແລະ ເກັບແຈ້ງການລິຂະສິດເດີມໄວ້. ລະບົບເຄືອຂ່າຍຂອງມັນພັດທະນາຕໍ່ຈາກ Raknetify ແລະ [netty-raknet](https://github.com/RelativityMC/netty-raknet).
 
@@ -441,9 +441,7 @@ Simple Voice Chat ໃຊ້ປລັກອິນພຣັອກຊີ ແລະ 
 
 ### ລຸ້ນ Minecraft ແລະ Java
 
-ສຳລັບ Fabric ໃຫ້ດາວໂຫຼດ `compatibility.json` ຈາກລຸ້ນດຽວກັບ JAR. ກວດລຸ້ນ Minecraft ໃນ `gameVersions`, ແລ້ວເບິ່ງລາຍການທີ່ກົງກັນໃນ `runtimes` ວ່າ `depends` ຕ້ອງການຫຍັງ. ໄຟລ໌ JSON ນີ້ໃຊ້ໄວ້ອ້າງອີງ, ບໍ່ຕ້ອງໃສ່ໃນໂຟນເດີ `mods`.
-
-ສຳລັບ Forge, NeoForge ແລະ Spigot/Paper, ກວດລຸ້ນທີ່ໄຟລ໌ ແລະ ໜ້າດາວໂຫຼດຂອງມັນລະບຸ. ການໃຊ້ໄດ້ໃນຕົວໂຫຼດໜຶ່ງບໍ່ໄດ້ຢືນຢັນວ່າໃຊ້ໄດ້ໃນອີກຕົວໜຶ່ງ.
+[ລຸ້ນ Minecraft ແລະ Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 ລຸ້ນ Java ທີ່ Raknetify2 ລະບຸແມ່ນຂັ້ນຕ່ຳ. Minecraft ຫຼື ຕົວໂຫຼດອາດຕ້ອງໃຊ້ລຸ້ນໃໝ່ກວ່າ. ເລືອກ Java ທີ່ກົງກັບຂໍ້ກຳນົດທັງສາມ.
 
@@ -459,7 +457,7 @@ Raknetify2 ຂົນສົ່ງຂໍ້ມູນຕາມໂປຣໂຕຄອ
 
 ### ມອດອື່ນໆ
 
-[ຂັ້ນຕອນສ້າງໂປຣແກຣມ](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) ທົດສອບກັບ Polymer, Krypton, PacketFixer ແລະ Fast IP Ping. ຜົນໃຊ້ໄດ້ກັບລຸ້ນ ແລະ ຊຸດທີ່ຂັ້ນຕອນນັ້ນເລືອກທົດສອບ. ເມື່ອກວດຊຸດມອດໃດໜຶ່ງ ໃຫ້ເບິ່ງຜົນທົດສອບຂອງລຸ້ນນັ້ນ.
+[ມອດອື່ນໆ · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 ຖ້າເກີດບັນຫາໃນຊຸດມອດໃຫຍ່ ໃຫ້ເຮັດຕາມ [ຄູ່ມືຊອກຫາສາເຫດ](#rk-troubleshooting). ລະບຸລຸ້ນເຕັມຂອງມອດທຸກອັນໃນລາຍງານ.
 

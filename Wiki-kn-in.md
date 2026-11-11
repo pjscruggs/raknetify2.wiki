@@ -127,7 +127,7 @@ Minecraft ಕ್ಲೈಂಟ್‌ಗಳು ಮತ್ತು ಸರ್ವರ್�
 
 ### ಹೊಂದಾಣಿಕೆಯಾಗದ ಆವೃತ್ತಿ!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [ವರದಿ ದೋಷಗಳು](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ mod ಲೇಖಕರು [ಪ್ಯಾಕೇಟ್ ಆದೇಶನ ಸಂಪರ್
 - [Downloads](https://github.com/pjscruggs/raknetify2/releases)
 - [ಆಕರ ಕೋಡ್](https://github.com/pjscruggs/raknetify2)
 - [ಸಮಸ್ಯೆ ಪತ್ತೆಗಾರ](https://github.com/pjscruggs/raknetify2/issues)
-- [ನಿರ್ಮಾಣ ಮತ್ತು ಹೊಂದಾಣಿಕೆಯ ಪರಿಶೀಲನೆಗಳು](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [ಇತರೆ ಮಾಡ್ಗಳು · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2 [MIT ಪರವಾನಗಿ](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) ಅನ್ನು ಬಳಸುತ್ತದೆ ಹಾಗು ಮೂಲ ಕಾಪಿರೈಟ್ ಸೂಚನೆಗಳನ್ನು ಉಳಿಸಿಕೊಳ್ಳುತ್ತದೆ. ಇದರ ಜಾಲಬಂಧ ಅನುಷ್ಠಾನವು Raknetify ಹಾಗು [netty-raknet](https://github.com/RelativityMC/netty-raknet) ಅನ್ನು ಆಧರಿಸಿದೆ.
 
@@ -441,9 +441,7 @@ IPv4 ಫಾರ್ವರ್ಡಿಂಗ್ ಸಂಪರ್ಕಕಿಂಡಿ ಸ�
 
 ### Minecraft ಹಾಗು ಜಾವಾ ಆವೃತ್ತಿಗಳು
 
-Fabric ಗಾಗಿ, JAR ನಂತೆಯೇ `compatibility.json` ಅನ್ನು JAR ನಿಂದ ನಕಲಿಳಿಸು. `gameVersions` ನಲ್ಲಿ ನಿಮ್ಮ Minecraft ಆವೃತ್ತಿಯನ್ನು ಪರಿಶೀಲಿಸಿ, ನಂತರ `depends` ಅಗತ್ಯಗಳಿಗಾಗಿ `runtimes` ನಲ್ಲಿ ಸಂಬಂಧಿತ ನಮೂದನ್ನು ಪರಿಶೀಲಿಸಿ. ಈ JSON ಕಡತವು ಒಂದು ಉಲ್ಲೇಖ ದಸ್ತಾವೇಜಾಗಿದ್ದು `mods` ಕಡತಕೋಶದಲ್ಲಿ ಇರಬೇಕಾಗಿಲ್ಲ.
-
-Forge, NeoForge, ಹಾಗು Spigot/Paper ಗಳಿಗೆ, ಆರ್ಟ್‍ಫ್ಯಾಕ್ಟ್ ಮತ್ತು ಅದರ ನಕಲಿಳಿಸು ಪಟ್ಟಿಯಿಂದ ಘೋಷಿಸಲಾದ ಆವೃತ್ತಿ ಅಗತ್ಯಗಳನ್ನು ಪರಿಶೀಲಿಸಿ. ಒಂದು ಲೋಡರ್ ಮೇಲೆ ಬೆಂಬಲವು ಇನ್ನೊಂದರ ಮೇಲೆ ಬೆಂಬಲವನ್ನು ಸ್ಥಾಪಿಸುವುದಿಲ್ಲ.
+[Minecraft ಹಾಗು ಜಾವಾ ಆವೃತ್ತಿಗಳು · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 Raknetify2 ನಿಂದ ಘೋಷಿಸಲಾದ Java ಅಗತ್ಯತೆಗಳು ಕನಿಷ್ಠವಾಗಿರುತ್ತವೆ. Minecraft ಅಥವ ಲೋಡರ್ ಗೆ ಹೊಸದೊಂದು ರನ್ ಟೈಮ್ ಅಗತ್ಯವಿರಬಹುದು. ಮೂರನ್ನೂ ಪೂರೈಸುವ ಒಂದು Java ಆವೃತ್ತಿಯನ್ನು ಆರಿಸಿ.
 
@@ -459,7 +457,7 @@ Raknetify2 ಈಗಿರುವ Minecraft ನ ಆಟದ ಪ್ರೋಟೋಕಾ�
 
 ### ಇತರೆ ಮಾಡ್ಗಳು
 
-[ಕೆಲಸದ ಹಾದಿಯನ್ನು ನಿರ್ಮಿಸು](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) ನಲ್ಲಿ Polymer, Krypton, PacketFixer, ಮತ್ತು Fast IP Ping ಅನ್ನು ಒಳಗೊಂಡಿರುವ ಹೊಂದಾಣಿಕೆಯ ಪರಿಶೀಲನೆಗಳನ್ನು ಒಳಗೊಂಡಿದೆ. ಆ ಪರಿಶೀಲನೆಗಳು ವರ್ಕ್ ಫ್ಲೂ ಮೂಲಕ ಆಯ್ಕೆ ಮಾಡಲಾದ ಆವೃತ್ತಿಗಳು ಮತ್ತು ಸಂಯೋಜನೆಗಳನ್ನು ಒಳಗೊಂಡಿವೆ. ಒಂದು ನಿರ್ದಿಷ್ಟ ಸಂಯೋಜನೆಯನ್ನು ಪರಿಶೀಲಿಸುವಾಗ ಒಂದು ಬಿಡುಗಡೆಯ ಸಂಬಂಧಿತ ನಿರ್ಮಾಣ ಫಲಿತಾಂಶಗಳನ್ನು ಪರಿಶೀಲಿಸಿ.
+[ಇತರೆ ಮಾಡ್ಗಳು · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 ಒಂದು ದೊಡ್ಡ modpack ನಲ್ಲಿನ ವಿಫಲತೆಗೆ, [ದೋಷ ನಿವಾರಕ](#rk-troubleshooting) ಅನ್ನು ಅನುಸರಿಸಿ. ನಿಮ್ಮ ವರದಿಯಲ್ಲಿ ಪೂರ್ಣ mod ಆವೃತ್ತಿಗಳನ್ನು ಒಳಗೊಂಡಿರು.
 

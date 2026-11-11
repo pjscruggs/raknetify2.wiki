@@ -127,7 +127,7 @@ Nettengingar um RakNet fyrir biðlara og þjóna í Minecraft.
 
 ### Ósamhæf útgáfa!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [Tilkynna villur](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Mod höfundar geta notað [Pakkapöntunarviðmót](#rk-mod-integration) til að 
 - [Niðurhal](https://github.com/pjscruggs/raknetify2/releases)
 - [Upprunakóði](https://github.com/pjscruggs/raknetify2)
 - [Útgáfa](https://github.com/pjscruggs/raknetify2/issues)
-- [Byggja og eindrægni skoðanir](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [Önnur mods · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2 notar [MIT leyfi](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) og heldur upprunalegu höfundarréttartilkynningunum en netkerfi þess byggir á Raknetify og [netty-raknet](https://github.com/RelativityMC/netty-raknet).
 
@@ -441,9 +441,7 @@ Athugaðu eindrægni fyrir tiltekna útgáfu sem þú sækir. Þróunargreinin g
 
 ### Minecraft og Java útgáfur
 
-Fyrir Fabric, sækja `compatibility.json` frá sömu útgáfu og JAR. Athugaðu Minecraft útgáfu þína í `gameVersions`, athugaðu síðan viðeigandi færslu undir `runtimes` fyrir `depends` kröfur. Þessi JSON skrá er tilvísunarskjal og þarf ekki að fara í `mods` möppuna.
-
-Fyrir Forge, NeoForge og Spigot/Paper, athugaðu útgáfukröfurnar sem lýst er yfir af artifact og niðurhalslistanum. Stuðningur við einn hleðslutæki skapar ekki stuðning við annan.
+[Minecraft og Java útgáfur · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 Java kröfur sem Raknetify2 lýsir yfir eru lágmarkskröfur. Minecraft eða hleðsluforritið gæti þurft nýrri keyrslutíma. Veldu útgáfu Java sem uppfyllir allar þrjár kröfurnar.
 
@@ -459,7 +457,7 @@ Raknetify2 ber núverandi leikreglur Minecraft. Tengja mismunandi Minecraft útg
 
 ### Önnur mods
 
-[Byggja vinnuflæði](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) inniheldur eindrægni skoðun sem felur í sér Polymer, Krypton, PacketFixer og Fast IP Ping. Þessar skoðanir ná yfir útgáfur og samsetningar sem eru valdar af vinnuflæðinu. Athugaðu byggingar niðurstöður sem tengjast útgáfu þegar þú skoðar tiltekna samsetningu.
+[Önnur mods · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Fyrir bilun í stærri modpack, fylgdu [Leiðbeiningar um úrræðaleit](#rk-troubleshooting). Inniheldur heill mod útgáfur í skýrslunni þinni.
 

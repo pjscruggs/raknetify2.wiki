@@ -127,7 +127,7 @@ Siervier / Velocity / BungeeCord
 
 ### Niesumiaščalnaja viersija!
 
-- Fabric · [`compatibility.json`](https://github.com/pjscruggs/raknetify2/releases) · `gameVersions` / `runtimes` / `depends`
+- [Fabric · Minecraft / Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 - Forge / NeoForge / Spigot / Paper · [GitHub Releases](https://github.com/pjscruggs/raknetify2/releases)
 
 [Znajšli pamyłku?](https://github.com/pjscruggs/raknetify2/issues)
@@ -172,7 +172,7 @@ Aŭtary modaŭ mohuć vykarystoŭvać [Interfiejs pastaŭki pakietaŭ](#rk-mod-i
 - [Sciahvanni](https://github.com/pjscruggs/raknetify2/releases)
 - [Krynica](https://github.com/pjscruggs/raknetify2)
 - [Prahrama dla vyjaŭlennia prablem](https://github.com/pjscruggs/raknetify2/issues)
-- [Pravieryć sumiaščalnasć](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
+- [Inšyja mody · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Raknetify2 vykarystoŭvaje [Licenzija MIT](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) i zachoŭvaje aryhinalnyja paviedamlenni ab aŭtarskich pravach. Jaho sietkavaja realizacyja pabudavana na Raknetify i [netty-raknet](https://github.com/RelativityMC/netty-raknet).
 
@@ -441,9 +441,7 @@ Praviercie sumiaščalnasć dla vyznačanaha vydannia, jakoje vy zahružajecie. 
 
 ### Viersii Minecraft i Java
 
-Dla Fabric, zahruzicie `compatibility.json` z toj ža viersii, što i JAR. Praviercie vašu viersiju Minecraft u `gameVersions`, zatym praviercie adpaviedny zapis u `runtimes` dla patrabavanniaŭ `depends`. Hety fajł JSON z' jaŭlaiecca dakumientam spasyłki i nie pavinien być u tečcy `mods`.
-
-Dla Forge, NeoForge i Spigot/ Paper praviercie patrabavanni da viersii, abvieščanyja artefaktam i jaho spisam spampoŭvannia. Padtrymka adnaho zahruzčyka nie ŭstaloŭvaje padtrymku inšaha.
+[Viersii Minecraft i Java · English](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions)
 
 Zapatrabavannie Java, abvieščanaje Raknetify2, z' jaŭlaiecca minimalnym. Minecraft abo zahruzčyk mohuć patrabavać bolš novaj viersii prahramy. Vybierycie viersiju Java, jakaja zadavalniaie ŭsie try.
 
@@ -459,7 +457,7 @@ Raknetify2 padtrymlivaje isnujučy hulniavy pratakoł Minecraft. Padłučennie r
 
 ### Inšyja mody
 
-Zmianić [Praces stvarennia](https://github.com/pjscruggs/raknetify2/blob/main/.github/workflows/build.yml) uklučaje pravierki sumiaščalnasci, jakija ŭklučajuć Polymer, Krypton, PacketFixer, i Fast IP Ping. Hetyja pravierki achoplivajuć viersii i kambinacyi, vybranyja pracesam pracy. Praviercie vyniki zbudavannia, zviazanyja z vydanniem, kali vy praviarajecie peŭnuju kambinacyju.
+[Inšyja mody · English](https://github.com/pjscruggs/raknetify2/wiki/Tested-mods-and-plugins)
 
 Dla zvarotu ŭ vialiki modpak, sudoŭcie [pavučennie pa vypraŭlenni prablem ](#rk-troubleshooting). Uklučycie poŭnyja viersii modaŭ u svoj spravazdaču.
 
