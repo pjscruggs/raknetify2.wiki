@@ -9,3 +9,5 @@
 - [Simple Voice Chat](https://github.com/pjscruggs/raknetify2/wiki/Simple-Voice-Chat)
 - [Troubleshooting](https://github.com/pjscruggs/raknetify2/wiki/Troubleshooting)
 - [Mod integration](https://github.com/pjscruggs/raknetify2/wiki/Mod-integration)
+
+- [Language](https://github.com/pjscruggs/raknetify2/wiki/Languages)
