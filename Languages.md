@@ -1,3 +1,7 @@
+# Choose your language
+
+Installation, configuration and troubleshooting guides are available in all 145 Minecraft languages.
+
 - [Afrikaans (Suid-Afrika)](https://github.com/pjscruggs/raknetify2/wiki/Wiki-af-za)
 - [Andalûh (Andaluçía)](https://github.com/pjscruggs/raknetify2/wiki/Wiki-esan)
 - [Anglish (Oned Riches)](https://github.com/pjscruggs/raknetify2/wiki/Wiki-enp)

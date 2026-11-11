@@ -1,5 +1,7 @@
 # Raknetify2
 
+**[Read the wiki in your language (145 languages)](https://github.com/pjscruggs/raknetify2/wiki/Languages)**
+
 Raknetify2 uses RakNet over UDP for Minecraft multiplayer. It separates traffic into ordering channels so that packet loss on one channel can leave unrelated traffic flowing. This can keep interactions responsive while the connection is recovering missing data or transferring chunks.
 
 Raknetify2 is an independently maintained fork of [Raknetify](https://github.com/RelativityMC/raknetify), originally developed by ishland. The fork adds support for newer Minecraft versions and maintains the transport, platform integrations, and compatibility tests.
@@ -29,5 +31,3 @@ Mod authors can use the [packet ordering interface](https://github.com/pjscruggs
 - [Build and compatibility checks](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml)
 
 Raknetify2 uses the [MIT license](https://github.com/pjscruggs/raknetify2/blob/main/LICENSE) and retains the original copyright notices. Its networking implementation builds on Raknetify and [netty-raknet](https://github.com/RelativityMC/netty-raknet).
-
-[Language](https://github.com/pjscruggs/raknetify2/wiki/Languages)

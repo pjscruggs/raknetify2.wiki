@@ -1,3 +1,5 @@
+- **[Choose your language (145 languages)](https://github.com/pjscruggs/raknetify2/wiki/Languages)**
+
 - [Home](https://github.com/pjscruggs/raknetify2/wiki/Home)
 - [Installation](https://github.com/pjscruggs/raknetify2/wiki/Installation)
 - [Velocity and BungeeCord](https://github.com/pjscruggs/raknetify2/wiki/Velocity-and-BungeeCord)
@@ -9,5 +11,3 @@
 - [Simple Voice Chat](https://github.com/pjscruggs/raknetify2/wiki/Simple-Voice-Chat)
 - [Troubleshooting](https://github.com/pjscruggs/raknetify2/wiki/Troubleshooting)
 - [Mod integration](https://github.com/pjscruggs/raknetify2/wiki/Mod-integration)
-
-- [Language](https://github.com/pjscruggs/raknetify2/wiki/Languages)
