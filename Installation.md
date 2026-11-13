@@ -48,6 +48,14 @@ On Spigot/Paper, the UDP listener keeps the Minecraft TCP listener's local bind 
 
 A router or UDP proxy can also expose a different public UDP port and forward it to the existing listener without changing the server's Java arguments.
 
+If TCP and RakNet listen on different ports, you can still give players one hostname. For example, publish this DNS SRV record to send `raknet;play.example.com` to UDP port 25570:
+
+```dns
+_raknetify._udp.play.example.com. 300 IN SRV 0 0 25570 udp.example.com.
+```
+
+Give the target hostname an A or AAAA record and allow UDP on its advertised port. An address with an explicit port, including `:25565`, uses that port. Without a RakNet SRV record, prefixed addresses fall back to Minecraft’s normal lookup. Unprefixed addresses continue to use TCP.
+
 ## Development builds
 
 Open a successful `main` run in [GitHub Actions](https://github.com/pjscruggs/raknetify2/actions/workflows/build.yml) and download its `Artifacts` archive. GitHub requires an account to download workflow artifacts. Use the installation table above to choose a JAR from the archive.

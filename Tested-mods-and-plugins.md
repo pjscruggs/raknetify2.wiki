@@ -1,4 +1,4 @@
-**Released build: Raknetify2 0.1.0-beta.1.468. Last verified: November 11, 2026.**
+The original compatibility matrix was tested with **Raknetify2 0.1.0-beta.1.468** on November 11, 2026. Later checks are dated separately.
 
 [Minecraft and loader support](https://github.com/pjscruggs/raknetify2/wiki/Compatibility#minecraft-and-java-versions) · [All tested mod versions](https://github.com/pjscruggs/raknetify2/wiki/Tested-mod-versions) · [Larger combined mod set](https://github.com/pjscruggs/raknetify2/wiki/Tested-mod-set)
 
@@ -37,6 +37,28 @@ These rows cover **Minecraft 26.3**. Results for 1.21.11 and older versions are 
 | Polymer + PacketFixer + Krypton | 1.21.11 and 26.3 | Default | Resource-pack HTTP and larger encrypted packets on the same tested setup. |
 
 These rows use the mod versions listed for each Minecraft release in the [version table](https://github.com/pjscruggs/raknetify2/wiki/Tested-mod-versions). Combining passing rows into a different mod set needs its own check.
+
+## Trains, contraptions and schematic placement
+
+Checked November 13, 2026 on Minecraft **1.20.1**. Create was installed unmodified on the server and both clients. No Create configuration or packet-order registration was needed.
+
+| Setup | What the clients and server verified |
+| --- | --- |
+| Create Fabric 6.0.8.1 build 1744, Fabric API 0.92.12 | One client watched over TCP; the other joined the advertised RakNet UDP port through DNS. With delayed and reordered datagrams, both saw the same two-block train assemble, move, and stop without derailing or losing its attached blocks. Both saw the same eight-block mechanical bearing assemble. This is a release CI check. |
+| Create 6.0.8, Forge 47.4.28 | The same train and bearing checks passed on the Forge edition, including the UDP hostname and the TCP control. |
+
+The train checks exercised multichannel mode with one carriage and one stationary observer on each connection. They do not cover every Create add-on or train design.
+
+On Fabric 1.20.1, Litematica 0.15.4 and MaLiLib 0.16.3 passed a separate Easy Place test with Carpet 1.4.112 and Carpet Extra 1.4.115. Starting with dirt selected, the player placed red and blue concrete from a schematic. Both observers and the server saw the intended blocks, and exactly one of each color was consumed. The test passed in multichannel and ordered modes.
+
+## Velocity login with LimboAPI and LimboAuth
+
+Checked November 13, 2026 with a Minecraft 1.20.1 client. The results depend on the exact proxy and plugin versions.
+
+| Setup | What worked |
+| --- | --- |
+| Velocity 3.3.0 build 436, LimboAPI 1.1.26, LimboAuth 1.1.14, Raknetify2 0.1.0-beta.1.485 | With `save-uncompressed-packets: true` in LimboAPI, players could leave before registering, reconnect to register, reach the backend and receive a chat message from it. Previously registered players could reconnect and receive the message again. Both `raknet;` and `raknetl;` passed. |
+| Velocity 4.3.1 build 45, LimboAPI 1.2.0, LimboAuth 1.1.14 | With LimboAPI compatibility mode and uncompressed packet caching enabled, TCP and both RakNet prefixes could enter the login world, disconnect and enter it again. Registration failed on TCP too: this LimboAuth build calls a method missing from this Velocity version. See [the LimboAuth report](https://github.com/Elytrium/LimboAuth/issues/208). |
 
 ## Mod data and HUDs
 
