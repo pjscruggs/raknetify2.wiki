@@ -40,12 +40,13 @@ These rows use the mod versions listed for each Minecraft release in the [versio
 
 ## Trains, contraptions and schematic placement
 
-Checked November 13, 2026 on Minecraft **1.20.1**. Create was installed unmodified on the server and both clients. No Create configuration or packet-order registration was needed.
+Checked November 13, 2026 with Raknetify2 **0.1.0-beta.1.485**. Create was installed unmodified on the server and both clients. No Create configuration or packet-order registration was needed.
 
 | Setup | What the clients and server verified |
 | --- | --- |
-| Create Fabric 6.0.8.1 build 1744, Fabric API 0.92.12 | One client watched over TCP; the other joined the advertised RakNet UDP port through DNS. With delayed and reordered datagrams, both saw the same two-block train assemble, move, and stop without derailing or losing its attached blocks. Both saw the same eight-block mechanical bearing assemble. This is a release CI check. |
-| Create 6.0.8, Forge 47.4.28 | The same train and bearing checks passed on the Forge edition, including the UDP hostname and the TCP control. |
+| Minecraft 1.20.1, Create Fabric 6.0.8.1 build 1744, Fabric API 0.92.12 | One client watched over TCP; the other joined the advertised RakNet UDP port through DNS. With delayed and reordered datagrams, both saw the same two-block train assemble, move, and stop without derailing or losing its attached blocks. Both saw the same eight-block mechanical bearing assemble. This is a release CI check. |
+| Minecraft 1.20.1, Create 6.0.8, Forge 47.4.28 | The same train and bearing checks passed on the Forge edition, including the UDP hostname and the TCP control. |
+| Minecraft 1.21.1, Create 6.0.8, NeoForge 21.1.266 | Both clients saw the same intact carriage move and stop at the server position, then saw the assembled bearing. The RakNet client used the advertised UDP port with delayed and reordered datagrams. |
 
 The train checks exercised multichannel mode with one carriage and one stationary observer on each connection. They do not cover every Create add-on or train design.
 
